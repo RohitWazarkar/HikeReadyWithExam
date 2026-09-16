@@ -1,0 +1,18 @@
+// GET /api/auth/me — the current logged-in user (or null). Safe fields only.
+import { getCurrentUser } from "@/lib/auth";
+
+export async function GET() {
+  const user = await getCurrentUser();
+  if (!user) return Response.json({ user: null });
+  return Response.json({
+    user: {
+      id: user.id,
+      name: user.name,
+      email: user.email,
+      role: user.role,
+      domain: user.domain ?? null,
+      subjects: user.subjects ?? [],
+      interests: user.interests ?? [],
+    },
+  });
+}

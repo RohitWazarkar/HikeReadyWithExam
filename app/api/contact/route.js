@@ -22,7 +22,7 @@ async function sendContactEmail({ name, email, subject, message }) {
   }
   try {
     const resend = new Resend(apiKey);
-    await resend.emails.send({
+    const { error } = await resend.emails.send({
       // Free tier: this shared sender works without verifying a domain.
       from: "HikeReady Contact <onboarding@resend.dev>",
       to: [to],
@@ -40,6 +40,11 @@ async function sendContactEmail({ name, email, subject, message }) {
       `,
       text: `New contact message\n\nName: ${name}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}`,
     });
+    // The Resend SDK does NOT throw on failure — it returns { error }.
+    if (error) {
+      console.error("[/api/contact] Resend returned error:", error.message || error);
+      return false;
+    }
     return true;
   } catch (err) {
     console.error("[/api/contact] email send failed:", err?.message || err);
