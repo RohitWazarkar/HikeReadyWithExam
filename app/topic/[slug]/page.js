@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTopicBySlug } from "@/lib/queries";
 import { QuestionAccordion } from "@/components/QuestionAccordion";
+import { LessonView } from "@/components/LessonView";
 import { SITE } from "@/lib/site";
 
 // Turn Markdown-ish answer text into a plain, trimmed snippet for SEO/JSON-LD.
@@ -42,9 +43,13 @@ export default async function TopicPage({ params }) {
 
   if (!topic) notFound();
 
+  // Tutorials read like a formatted document (lessons), not Q&A.
+  const isTutorial = topic.section?.kind === "tutorials";
+
   // JSON-LD FAQ structured data — helps Google show these as Q&A rich results.
+  // Skipped for tutorials since those aren't a Q&A page.
   const faqLd =
-    topic.questions.length > 0
+    !isTutorial && topic.questions.length > 0
       ? {
           "@context": "https://schema.org",
           "@type": "FAQPage",
@@ -94,15 +99,25 @@ export default async function TopicPage({ params }) {
         </h1>
         <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
           {topic.questions.length}{" "}
-          {topic.questions.length === 1 ? "question" : "questions"}
+          {isTutorial
+            ? topic.questions.length === 1
+              ? "lesson"
+              : "lessons"
+            : topic.questions.length === 1
+            ? "question"
+            : "questions"}
         </p>
       </header>
 
-      {/* Questions list */}
+      {/* Content: lessons (tutorials) read as a document; else Q&A accordion. */}
       {topic.questions.length === 0 ? (
         <p className="mt-8 rounded-lg border border-dashed border-zinc-300 p-8 text-center text-zinc-500 dark:border-zinc-700">
-          No published questions in this topic yet.
+          {isTutorial
+            ? "No lessons in this tutorial yet."
+            : "No published questions in this topic yet."}
         </p>
+      ) : isTutorial ? (
+        <LessonView lessons={topic.questions} />
       ) : (
         <QuestionAccordion questions={topic.questions} />
       )}

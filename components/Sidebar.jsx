@@ -102,7 +102,7 @@ function MenuLink({ href, icon: Icon, label, active, onNavigate }) {
 //   - Home                         -> general menu (Contact / About / Settings / Sign up)
 //   - /interview (domain picker)   -> domain menu (IT / Medical Coding)
 //   - inside a domain/category/topic -> the browse tree (subjects + topics)
-export function SidebarContent({ nav, domains = [], onNavigate }) {
+export function SidebarContent({ nav, navAll, domains = [], onNavigate }) {
   const pathname = usePathname();
 
   // Decide the sidebar "mode" from the path.
@@ -114,6 +114,33 @@ export function SidebarContent({ nav, domains = [], onNavigate }) {
     pathname.startsWith("/topic/") ||
     pathname.startsWith("/section/") ||
     pathname === "/practice";
+
+  // Which section's subjects should the browse tree show? Derive it from the
+  // current path so, e.g., /section/tutorials shows only tutorial subjects
+  // (not the interview subjects). Falls back to the provided `nav` when we
+  // can't resolve a section (keeps interview behaviour by default).
+  const all = Array.isArray(navAll) ? navAll : [];
+  let browseNav = nav;
+  if (all.length > 0) {
+    let sectionSlug = null;
+    if (pathname.startsWith("/section/")) {
+      sectionSlug = pathname.split("/")[2] || null;
+    } else if (pathname.startsWith("/category/")) {
+      const catSlug = pathname.split("/")[2];
+      sectionSlug = all.find((c) => c.slug === catSlug)?.sectionSlug ?? null;
+    } else if (pathname.startsWith("/topic/")) {
+      const topicSlug = pathname.split("/")[2];
+      sectionSlug =
+        all.find((c) => c.topics.some((t) => t.slug === topicSlug))
+          ?.sectionSlug ?? null;
+    } else if (pathname.startsWith("/interview") || pathname === "/practice") {
+      sectionSlug = "interview";
+    }
+
+    if (sectionSlug) {
+      browseNav = all.filter((c) => c.sectionSlug === sectionSlug);
+    }
+  }
 
   // --- Home: general menu ---------------------------------------------------
   if (isHome || (!isDomainPicker && !isBrowse)) {
@@ -169,7 +196,7 @@ export function SidebarContent({ nav, domains = [], onNavigate }) {
         Browse
       </p>
       <ul className="space-y-1">
-        {nav.map((c) => (
+        {browseNav.map((c) => (
           <CategoryGroup
             key={c.id}
             category={c}
@@ -178,7 +205,7 @@ export function SidebarContent({ nav, domains = [], onNavigate }) {
           />
         ))}
       </ul>
-      {nav.length === 0 && (
+      {browseNav.length === 0 && (
         <p className="px-3 text-sm text-zinc-500">No subjects here yet.</p>
       )}
 

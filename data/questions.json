@@ -12407,5 +12407,145 @@
     "id": "q_ff535c2f",
     "createdAt": "2026-09-16T12:21:36.496Z",
     "updatedAt": "2026-09-16T12:21:36.496Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "1. What is a Prompt & Why Prompt Engineering Matters",
+    "slug": "genai-pe-01-what-is-a-prompt-why-prompt-engineering-matters",
+    "bodyMd": "# Lesson 1 — What is a Prompt & Why It Matters\n\n## What is a prompt?\nA **prompt** is the instruction or input you give to a language model (ChatGPT, Gemini, Claude) to generate a response. It is your way of communicating with the model — asking a question, giving a task, or requesting specific behavior.\n\n> Example: \"What is Artificial Intelligence?\" is a prompt.\n\n## The restaurant analogy\nWalk into a restaurant and say *\"Get me food.\"* — the waiter is confused. Veg or non-veg? Spicy or mild? Starter or main?\n\nNow say: *\"I'd like a spicy paneer tikka starter, served hot, and a glass of lemon soda. Make sure it's not too salty.\"* — the waiter knows exactly what to bring.\n\nLLMs behave the same way:\n- *\"Explain photosynthesis.\"* -> a basic textbook definition.\n- *\"Explain photosynthesis like I'm 12, using emojis and a simple story.\"* -> a fun, engaging explanation.\n\n## So what is Prompt Engineering?\n**Prompt Engineering** is the craft of writing smart, structured, and context-aware instructions that guide AI models to produce high-quality, useful, and creative outputs. It's not just about *asking* — it's about knowing **how to ask, what to include, and how to guide** the model to your intent.\n\n## Why it matters\nNo matter how powerful an LLM is, its output depends on your input. Two people using the same model:\n\n- *\"Tell me something about climate change.\"* -> a general, surface-level answer.\n- *\"Act as an environmental journalist. Write a 200-word report explaining the recent rise in global temperatures, with statistics and real examples.\"* -> a detailed, focused, high-quality answer.\n\nSame model, completely different outcomes — because of **how the prompt was written**. You're not changing the model, just the way you talk to it.\n\n---\n\n> **Key takeaway:** A prompt is how you talk to an LLM. The same model gives wildly different answers depending on how you ask — so the quality of your input drives the quality of the output.",
+    "answerMd": "## Key takeaway\nA prompt is how you talk to an LLM. The same model gives wildly different answers depending on how you ask — so the quality of your input drives the quality of the output.",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_aaae0943",
+    "createdAt": "2026-09-16T13:38:16.370Z",
+    "updatedAt": "2026-09-16T13:38:16.370Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "2. The 4 Prompt Components (Role, Instruction, Input, Output Format)",
+    "slug": "genai-pe-02-the-4-prompt-components-role-instruction-input-output-format",
+    "bodyMd": "# Lesson 2 — Prompt Structuring: The Building Blocks\n\nA prompt is a set of instructions. AI models perform best when those instructions are **clear, complete, and well-organized**. Most great prompts include **4 essential components**.\n\n## a. Role — Who should the AI be?\nDefining a clear role helps the model \"get into character.\" Say *\"You are a senior UX designer,\"* and the model adopts that lens.\n\n- \"You are a travel blogger who writes short Instagram captions.\"\n- \"You are a strict grammar teacher correcting essays.\"\n- \"Act like a Sherlock Holmes-style detective solving a case.\"\n\n## b. Instruction — What should the AI do?\nThis is the heart of your prompt: the specific task or goal.\n\n- \"Summarize this text in two lines.\"\n- \"Translate this paragraph into Spanish.\"\n- \"Write a thank-you email to a recruiter.\"\n\n## c. Input — What information does it need?\nLLMs work on patterns in context. **No input = no context = poor output.**\n\n- \"Here's the resume: [paste content]\"\n- \"This is the paragraph I wrote: [paste] — improve its tone.\"\n- \"Based on this job description: [paste JD], write a cover letter.\"\n\n> \"The better your input, the better your output.\"\n\n## d. Output Format — How should the answer look?\nDefine tone, length, format, or structure so you get exactly what you need.\n\n- \"Reply in bullet points under 100 words.\"\n- \"Write it as a tweet, under 280 characters.\"\n- \"Present it in JSON format.\"\n\n## Putting it all together\n> \"You are a professional career coach with 10+ years of experience. Review the following resume and suggest improvements that would make it more appealing for product management roles. Resume: [Insert resume text here]. Provide your feedback in bullet points, under 150 words, and use a friendly, constructive tone.\"\n\n- **Role** -> career coach\n- **Instruction** -> review and suggest improvements\n- **Input** -> the resume\n- **Output Format** -> bullet points, under 150 words, friendly tone\n\n---\n\n> **Key takeaway:** Great prompts usually have four parts: Role (who the AI should be), Instruction (what to do), Input (the context/data), and Output Format (how the answer should look).",
+    "answerMd": "## Key takeaway\nGreat prompts usually have four parts: Role (who the AI should be), Instruction (what to do), Input (the context/data), and Output Format (how the answer should look).",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_04a887a5",
+    "createdAt": "2026-09-16T13:38:16.518Z",
+    "updatedAt": "2026-09-16T13:38:16.518Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "3. Loss in the Middle: Where You Place Information Matters",
+    "slug": "genai-pe-03-loss-in-the-middle-where-you-place-information-matters",
+    "bodyMd": "# Lesson 3 — Loss in the Middle\n\nEven a well-structured prompt can fail if key information sits in the wrong place. Like skimming the middle of a long WhatsApp message, LLMs pay the most attention to:\n\n- **The start** (where instructions usually are)\n- **The end** (where examples or final tasks are)\n\nAnything in the **middle** risks being ignored — this is called **\"Loss in the Middle.\"** It happens because models process input token by token and weight the beginning and end more heavily.\n\n## How to structure prompts to reduce it\n\n### 1. Place critical instructions early\nInstead of: *\"Let's write a blog. It should be about mental health. Use a friendly tone. Use emojis. Keep it under 200 words.\"*\n\nDo this: *\"Write a short (under 200 words), friendly blog post about mental health using emojis.\"*\n\n### 2. Repeat key points at the end (recency bias)\n> \"Summarize the following article in 3 bullet points... [long article] — Reminder: Summarize in just 3 short bullet points.\"\n\n### 3. Use clear formatting\nNumbered steps, bullets, and bold text highlight what matters:\n1. Translate the text to French\n2. Keep the tone casual\n3. Output only the translation\n\n### 4. Break long prompts into smaller calls\nInstead of one overloaded prompt, chain smaller ones:\n- **Prompt 1:** \"Summarize this article in 3 bullet points.\"\n- **Prompt 2:** \"Based on that summary, write a tweet in a friendly tone.\"\n- **Prompt 3:** \"Now explain in 2 lines why this topic is important.\"\n\nEach task is handled clearly and step-by-step -> better control, cleaner output.\n\n---\n\n> **Key takeaway:** LLMs pay most attention to the start and end of a prompt and can miss the middle. Put critical instructions early, restate them at the end, use clear formatting, and break long prompts into smaller calls.",
+    "answerMd": "## Key takeaway\nLLMs pay most attention to the start and end of a prompt and can miss the middle. Put critical instructions early, restate them at the end, use clear formatting, and break long prompts into smaller calls.",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_1a56dfc3",
+    "createdAt": "2026-09-16T13:38:16.568Z",
+    "updatedAt": "2026-09-16T13:38:16.568Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "4. Prompt Crafting Techniques: The Art of Wording",
+    "slug": "genai-pe-04-prompt-crafting-techniques-the-art-of-wording",
+    "bodyMd": "# Lesson 4 — Prompt Crafting Techniques\n\nStructure alone isn't enough — a well-structured prompt still needs thoughtful **crafting**: how you phrase, tone, and guide the model. It's not just *what* you ask, but *how* you ask it.\n\n## a. Clarity & Conciseness\nBe clear, be direct, remove ambiguity. Use active language and focus on intent.\n\n- Poor: \"Tell me something helpful.\"\n- Better: \"Give me 3 quick tips to stay focused while studying for exams.\"\n\n## b. Specificity\nAdd context — who, what, why, how, and for whom. Mention the audience, use-case, and format.\n\n- Poor: \"Write a message.\"\n- Better: \"Write a birthday message for my manager in a professional tone.\"\n\n## c. Tone & Style\nControl how the model sounds — fun, serious, formal, technical.\n\n- \"Explain machine learning like I'm 10 years old.\"\n- \"Summarize this privacy policy in a formal tone.\"\n- \"Describe our app in a fun, informal style for a Gen Z audience.\"\n\n## d. Depth & Constraints\nControl how much detail and how it's formatted: number of points, word/character limits, paragraph count, step-by-step, do's and don'ts.\n\n- \"List 5 pros and cons of electric cars, each under 20 words.\"\n- \"Give a step-by-step explanation of how blockchain works — in under 100 words.\"\n\n## e. Intent Framing\nGuide *how* the model should approach the task, not just what to do.\n\n- \"You are brainstorming, not finalizing.\"\n- \"Give constructive but kind feedback.\"\n- \"Act like a critical reviewer.\"\n\nThis sets expectations for the AI's behavior — especially useful for creative or conversational tasks.\n\n---\n\n> **Key takeaway:** Beyond structure, craft your wording: be clear and concise, be specific, control tone and style, set depth and constraints, and frame the intent (how the model should think).",
+    "answerMd": "## Key takeaway\nBeyond structure, craft your wording: be clear and concise, be specific, control tone and style, set depth and constraints, and frame the intent (how the model should think).",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_ec62edf1",
+    "createdAt": "2026-09-16T13:38:16.646Z",
+    "updatedAt": "2026-09-16T13:38:16.646Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "5. Core Prompting Techniques: Zero-Shot, One-Shot, Few-Shot & Role-Based",
+    "slug": "genai-pe-05-core-prompting-techniques-zero-shot-one-shot-few-shot-role-based",
+    "bodyMd": "# Lesson 5 — Core Prompting Techniques\n\nCrafting fine-tunes *how the model talks*. Sometimes you need to teach it *how to think*. Relate it to teaching a math problem:\n\n1. Just give the problem -> **Zero-Shot**\n2. Give one solved example first -> **One-Shot**\n3. Show multiple examples -> **Few-Shot**\n4. Tell them to act like a teacher -> **Role-Based**\n\n(Advanced techniques — Chain-of-Thought, ReAct, Self-Consistency, Tree of Thought — build on these.)\n\n## 1. Zero-Shot Prompting\nGive the model a task with **no examples**, relying on its pretrained knowledge. Like telling a new employee \"Reply to this customer email\" with no training.\n\n> \"Translate the following English sentence to French: 'The weather is nice today.'\" -> *\"Il fait beau aujourd'hui.\"*\n\n- **Advantages:** simple, needs no extra data, flexible.\n- **Limitations:** unpredictable on complex tasks; depends on what the model already knows.\n\n## 2. One-Shot Prompting\nProvide **one** example input-output pair before the real task, so the model learns the format and style.\n\n> Convert to passive voice.\n> Example — Input: \"The chef cooked the meal.\" Output: \"The meal was cooked by the chef.\"\n> Now try: \"The teacher praised the student.\"\n\n- **Advantages:** saves time/data, fast to deploy, works across many tasks.\n- **Limitations:** can inherit biases; may fall short on complex reasoning.\n\n## 3. Few-Shot Prompting\nInclude **2-5** example pairs, then a new input. Helps the model learn the pattern, generalize, and handle subtle tasks. Like showing 3-4 sample Instagram captions before asking for the next one.\n\n## 4. Role-Based Prompting\nAssign the AI a **role** (doctor, teacher, lawyer, chef) to shape tone, style, and knowledge depth. Ask three people to \"explain this medical report\" and the doctor, teacher, and parent each answer differently.\n\n> \"You are a professional career counselor. Suggest suitable job roles for someone with a background in mechanical engineering and good communication skills.\"\n\n## Few-Shot vs Role-Based\n\n| Aspect | Few-Shot | Role-Based |\n|--------|----------|------------|\n| Purpose | Teach with a few examples | Guide behavior via a role |\n| Style | Example-driven | Persona-driven |\n| Best for | Clear patterns (translation, classification) | Expert advice, tone, simulations |\n| Strength | Learns structure & formatting | Adds depth, context, realism |\n| Combine? | Yes — role + examples is powerful | Yes |\n\n---\n\n> **Key takeaway:** Zero-Shot = task with no examples. One-Shot = one example first. Few-Shot = 2-5 examples to teach a pattern. Role-Based = assign the AI a persona. Few-Shot teaches format; Role-Based adds depth and tone — and they combine well.",
+    "answerMd": "## Key takeaway\nZero-Shot = task with no examples. One-Shot = one example first. Few-Shot = 2-5 examples to teach a pattern. Role-Based = assign the AI a persona. Few-Shot teaches format; Role-Based adds depth and tone — and they combine well.",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_39df9ab0",
+    "createdAt": "2026-09-16T13:38:16.693Z",
+    "updatedAt": "2026-09-16T13:38:16.693Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "6. Dynamic Prompting: Making Prompts Smarter with Context",
+    "slug": "genai-pe-06-dynamic-prompting-making-prompts-smarter-with-context",
+    "bodyMd": "# Lesson 6 — Dynamic Prompting\n\nStatic prompts don't scale. What if the prompt needs to change with user input, pull in a document, or use one response to build the next? That's **Dynamic Prompting**.\n\nLike a waiter adapting to each customer (a couple celebrating, a family with kids, someone in a rush), dynamic prompting **automatically adjusts, generates, or modifies** prompts based on real-time input instead of fixed instructions.\n\n## How it works\n- Read user input\n- Extract context, intent, or preferences\n- Generate a new prompt from that\n\nTypically done with code logic (JavaScript, Python) plus templates + dynamic data.\n\n```text\nTemplate: \"Summarize the following ${topic} in ${style} style for a ${audience} audience:\"\n\ntopic = \"budget report\"\nstyle = \"concise\"\naudience = \"non-finance\"\n```\n\n## Where it's used\n1. **Chatbots & virtual assistants** — the prompt is generated from the user's previous message.\n2. **Personalized experiences** — recommendation engines and resume coaches fill prompts with user history/preferences.\n3. **Multi-step tasks & chaining** — one prompt's output feeds the next:\n   1. \"Summarize this resume.\"\n   2. \"Now, based on that summary, write a cover letter.\"\n   3. \"Suggest 3 interview questions based on the resume.\"\n4. **Prompt templates in apps** — variables filled from user selections:\n   > \"You are a [role]. Based on this [input], write a [format] that achieves [goal].\"\n\nDynamic prompting is how modern GenAI systems work behind the scenes — prompts are rarely static, they adapt.\n\n---\n\n> **Key takeaway:** Dynamic prompting builds prompts on the fly from real-time input using templates and variables. It powers chatbots, personalized experiences, and multi-step prompt chaining in real GenAI apps.",
+    "answerMd": "## Key takeaway\nDynamic prompting builds prompts on the fly from real-time input using templates and variables. It powers chatbots, personalized experiences, and multi-step prompt chaining in real GenAI apps.",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_d5b4b40c",
+    "createdAt": "2026-09-16T13:38:16.733Z",
+    "updatedAt": "2026-09-16T13:38:16.733Z"
+  },
+  {
+    "topicId": "top_ada2c8c9",
+    "title": "7. Key Takeaways: Prompt Engineering Basics",
+    "slug": "genai-pe-07-key-takeaways-prompt-engineering-basics",
+    "bodyMd": "# Lesson 7 — Key Takeaways\n\n1. **Prompts are the language of AI.** How you speak to a model directly affects the output. Clear, structured prompts = better, more relevant results.\n2. **Understand the components before crafting.** A great prompt has a clear role, precise instructions, relevant input, and a well-defined output format.\n3. **Structure enhances clarity.** Formatting, instruction-first placement, and bullet points reduce confusion and boost performance.\n4. **Crafting techniques add finesse.** Clarity, specificity, tone, and style turn a basic response into a polished one — small phrasing tweaks matter.\n5. **Prompting techniques shape output powerfully.** Zero-Shot, One-Shot, Few-Shot, and Role-Based prompting give flexibility by task complexity — and combine for stronger results.\n\n> Next up: advanced techniques — Chain-of-Thought, ReAct, Self-Consistency, and Tree of Thought.\n\n---\n\n> **Key takeaway:** Prompts are the language of AI. Understand the components, structure for clarity, craft your wording, and pick the right prompting technique for the task.",
+    "answerMd": "## Key takeaway\nPrompts are the language of AI. Understand the components, structure for clarity, craft your wording, and pick the right prompting technique for the task.",
+    "difficulty": "Easy",
+    "tags": [
+      "gen-ai",
+      "prompt-engineering",
+      "tutorial",
+      "llm"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "id": "q_b19c8f31",
+    "createdAt": "2026-09-16T13:38:16.770Z",
+    "updatedAt": "2026-09-16T13:38:16.770Z"
   }
 ]

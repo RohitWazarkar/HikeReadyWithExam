@@ -52,5 +52,22 @@
     "domainId": "dom_it",
     "id": "cat_b5a83c39",
     "createdAt": "2026-09-16T12:13:38.594Z"
+  },
+  {
+    "name": "Gen AI Development",
+    "slug": "gen-ai-development",
+    "description": "Generative AI development: LLMs, prompt engineering, RAG, embeddings, vector databases, agents & building AI-powered apps.",
+    "sectionId": "sec_interview",
+    "domainId": "dom_it",
+    "id": "cat_a0ecac14",
+    "createdAt": "2026-09-16T13:21:40.011Z"
+  },
+  {
+    "name": "GEN AI DEV",
+    "slug": "genai-dev",
+    "description": "Learn Generative AI development from scratch — starting with Prompt Engineering: prompt structure, crafting, and core prompting techniques.",
+    "sectionId": "sec_tutorials",
+    "id": "cat_420837a1",
+    "createdAt": "2026-09-16T13:30:29.809Z"
   }
 ]

@@ -278,5 +278,12 @@
     "slug": "dbms-sql-g11-analytical-business-questions-interpret-query",
     "id": "top_711ce52e",
     "createdAt": "2026-09-16T12:21:36.168Z"
+  },
+  {
+    "categoryId": "cat_420837a1",
+    "name": "Prompt Engineering",
+    "slug": "genai-prompt-engineering",
+    "id": "top_ada2c8c9",
+    "createdAt": "2026-09-16T13:30:29.825Z"
   }
 ]
