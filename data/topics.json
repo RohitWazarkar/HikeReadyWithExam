@@ -152,5 +152,131 @@
     "name": "Event loop, async, Express, errors",
     "slug": "rn-event-loop-async-express-errors",
     "createdAt": "2026-09-07T06:22:45.987Z"
+  },
+  {
+    "categoryId": "cat_3589b5f6",
+    "name": "Strings",
+    "slug": "dsa-strings",
+    "id": "top_a15a248f",
+    "createdAt": "2026-09-16T11:56:27.323Z"
+  },
+  {
+    "categoryId": "cat_b5a83c39",
+    "name": "Phase 1 - Conditional Thinking",
+    "slug": "lb-phase-1-conditional-thinking",
+    "id": "top_2dd58fa4",
+    "createdAt": "2026-09-16T12:13:38.602Z"
+  },
+  {
+    "categoryId": "cat_b5a83c39",
+    "name": "Phase 2 - Looping & Patterns",
+    "slug": "lb-phase-2-looping-patterns",
+    "id": "top_5dc51780",
+    "createdAt": "2026-09-16T12:13:39.121Z"
+  },
+  {
+    "categoryId": "cat_b5a83c39",
+    "name": "Phase 3 - Recursion",
+    "slug": "lb-phase-3-recursion",
+    "id": "top_95965a6d",
+    "createdAt": "2026-09-16T12:13:39.547Z"
+  },
+  {
+    "categoryId": "cat_b5a83c39",
+    "name": "Phase 4 - Basic Arrays",
+    "slug": "lb-phase-4-basic-arrays",
+    "id": "top_a8df2e4c",
+    "createdAt": "2026-09-16T12:13:39.945Z"
+  },
+  {
+    "categoryId": "cat_b5a83c39",
+    "name": "Phase 5 - Strings",
+    "slug": "lb-phase-5-strings",
+    "id": "top_4f1d6857",
+    "createdAt": "2026-09-16T12:13:40.489Z"
+  },
+  {
+    "categoryId": "cat_b5a83c39",
+    "name": "Phase 6 - Mixed Logical Challenges",
+    "slug": "lb-phase-6-mixed-logical-challenges",
+    "id": "top_1c388c33",
+    "createdAt": "2026-09-16T12:13:41.030Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 1. Simple: SELECT, WHERE, ORDER BY, basic filters",
+    "slug": "dbms-sql-g1-simple-select-where-order-by-basic-filters",
+    "id": "top_b9f31d82",
+    "createdAt": "2026-09-16T12:21:34.436Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 2. Pattern matching & alphabetical ranges (LIKE / BETWEEN on text)",
+    "slug": "dbms-sql-g2-pattern-matching-alphabetical-ranges-like-between-on-text",
+    "id": "top_57070926",
+    "createdAt": "2026-09-16T12:21:34.788Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 3. Aggregates (COUNT, SUM, AVG, MAX, MIN)",
+    "slug": "dbms-sql-g3-aggregates-count-sum-avg-max-min",
+    "id": "top_ca5f498c",
+    "createdAt": "2026-09-16T12:21:34.842Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 4. GROUP BY & HAVING (per-group calculations)",
+    "slug": "dbms-sql-g4-group-by-having-per-group-calculations",
+    "id": "top_19d16791",
+    "createdAt": "2026-09-16T12:21:34.979Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 5. JOINs (combining tables)",
+    "slug": "dbms-sql-g5-joins-combining-tables",
+    "id": "top_90d5c8e3",
+    "createdAt": "2026-09-16T12:21:35.187Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 6. Self-joins (join a table to itself)",
+    "slug": "dbms-sql-g6-self-joins-join-a-table-to-itself",
+    "id": "top_df121824",
+    "createdAt": "2026-09-16T12:21:35.393Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 7. Subqueries (a query inside a query)",
+    "slug": "dbms-sql-g7-subqueries-a-query-inside-a-query",
+    "id": "top_bc172371",
+    "createdAt": "2026-09-16T12:21:35.512Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 8. ANY / ALL / EXISTS",
+    "slug": "dbms-sql-g8-any-all-exists",
+    "id": "top_cc4c61ac",
+    "createdAt": "2026-09-16T12:21:35.869Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 9. Correlated subqueries (inner query depends on outer row)",
+    "slug": "dbms-sql-g9-correlated-subqueries-inner-query-depends-on-outer-row",
+    "id": "top_69c412c4",
+    "createdAt": "2026-09-16T12:21:36.041Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 10. Query analysis / \"what is the output\" (logic understanding)",
+    "slug": "dbms-sql-g10-query-analysis-what-is-the-output-logic-understanding",
+    "id": "top_f543d6bb",
+    "createdAt": "2026-09-16T12:21:36.102Z"
+  },
+  {
+    "categoryId": "cat_deda995b",
+    "name": "SQL 11. Analytical / \"business\" questions (interpret + query)",
+    "slug": "dbms-sql-g11-analytical-business-questions-interpret-query",
+    "id": "top_711ce52e",
+    "createdAt": "2026-09-16T12:21:36.168Z"
   }
 ]

@@ -43,5 +43,14 @@
     "sectionId": "sec_interview",
     "domainId": "dom_it",
     "createdAt": "2026-09-07T06:22:22.002Z"
+  },
+  {
+    "name": "Logic Building",
+    "slug": "logic-building",
+    "description": "Build core programming logic before DSA: conditionals, loops, recursion, arrays, strings & mixed challenges (practice set by CodeWithNishchal).",
+    "sectionId": "sec_interview",
+    "domainId": "dom_it",
+    "id": "cat_b5a83c39",
+    "createdAt": "2026-09-16T12:13:38.594Z"
   }
 ]

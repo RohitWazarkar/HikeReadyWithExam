@@ -32,6 +32,21 @@ export default async function CategoryPage({ params }) {
 
   if (!category) notFound();
 
+  // Split topics into a "Practice Solved Queries" section (the SQL g1..g11
+  // practice track, slug prefix "dbms-sql-g") and everything else. This keeps
+  // the long practice list tucked into its own section and orders it 1 -> 11
+  // numerically instead of alphabetically (1, 10, 11, 2, ...).
+  const practiceGroupNum = (slug) => {
+    const m = slug.match(/-g(\d+)-/);
+    return m ? parseInt(m[1], 10) : Number.MAX_SAFE_INTEGER;
+  };
+  const practiceTopics = category.topics
+    .filter((t) => t.slug.startsWith("dbms-sql-g"))
+    .sort((a, b) => practiceGroupNum(a.slug) - practiceGroupNum(b.slug));
+  const mainTopics = category.topics.filter(
+    (t) => !t.slug.startsWith("dbms-sql-g")
+  );
+
   return (
     <main className="mx-auto max-w-5xl px-6 py-10">
       {/* Breadcrumb */}
@@ -63,13 +78,13 @@ export default async function CategoryPage({ params }) {
         Topics
       </h2>
 
-      {category.topics.length === 0 ? (
+      {mainTopics.length === 0 ? (
         <p className="mt-6 rounded-lg border border-dashed border-zinc-300 p-8 text-center text-zinc-500 dark:border-zinc-700">
           No topics in this category yet.
         </p>
       ) : (
         <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
-          {category.topics.map((t, i) => (
+          {mainTopics.map((t, i) => (
             <LinkCard
               key={t.id}
               index={i}
@@ -82,6 +97,32 @@ export default async function CategoryPage({ params }) {
           ))}
         </div>
       )}
+
+      {/* Practice Solved Queries — the SQL g1..g11 practice track */}
+      {practiceTopics.length > 0 ? (
+        <section className="mt-12">
+          <h2 className="text-xl font-semibold text-zinc-900 dark:text-white">
+            Practice Solved Queries
+          </h2>
+          <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+            A guided set of solved SQL queries, ordered from beginner to
+            advanced.
+          </p>
+          <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
+            {practiceTopics.map((t, i) => (
+              <LinkCard
+                key={t.id}
+                index={i}
+                href={`/topic/${t.slug}`}
+                title={t.name}
+                meta={`${t.questionCount} ${
+                  t.questionCount === 1 ? "question" : "questions"
+                }`}
+              />
+            ))}
+          </div>
+        </section>
+      ) : null}
     </main>
   );
 }
