@@ -1,8 +1,8 @@
-// POST /api/auth/register — start registration: validate, create an OTP that
-// carries the pending profile, and email the code. User is created on verify.
-import { db, enums } from "@/lib/db";
-import { createOtp } from "@/lib/auth";
-import { sendOtpEmail } from "@/lib/email";
+// POST /api/auth/register — create the user directly in the database (no OTP,
+// no email verification) and start a session. All profile info is saved on
+// create, and the user is immediately logged in.
+import { db, enums, DbError } from "@/lib/db";
+import { setSession, hashPassword } from "@/lib/auth";
 
 const isEmail = (s) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s || "");
 const inEnum = (list, v) => (list.includes(v) ? v : undefined);
@@ -17,20 +17,26 @@ export async function POST(request) {
 
   const name = (body?.name || "").toString().trim();
   const email = (body?.email || "").toString().trim().toLowerCase();
+  const password = (body?.password || "").toString();
 
   if (name.length < 2) return Response.json({ error: "Enter your full name." }, { status: 400 });
   if (!isEmail(email)) return Response.json({ error: "Enter a valid email." }, { status: 400 });
+  if (password.length < 6)
+    return Response.json({ error: "Password must be at least 6 characters." }, { status: 400 });
   if (!body?.agreedToTerms)
     return Response.json({ error: "Please accept the terms to continue." }, { status: 400 });
 
-  // Already registered?
+  // Email already registered -> block (don't silently log in / overwrite).
   const existing = await db.users.findUnique({ email });
-  if (existing?.emailVerified) {
-    return Response.json({ error: "This email is already registered. Please log in." }, { status: 409 });
+  if (existing) {
+    return Response.json(
+      { error: "An account with this email already exists. Please log in." },
+      { status: 409 }
+    );
   }
 
-  // Build the pending profile (only whitelisted fields).
-  const pending = {
+  // Build the profile (only whitelisted fields).
+  const profile = {
     name,
     email,
     gender: inEnum(enums.Gender, body?.gender),
@@ -49,15 +55,27 @@ export async function POST(request) {
     heardFrom: (body?.heardFrom || "").toString().trim() || undefined,
     agreedToTerms: true,
     marketingOptIn: !!body?.marketingOptIn,
+    // No email step — mark verified so the login flow treats the account as active.
+    emailVerified: true,
+    role: "Learner",
+    lastLoginAt: new Date().toISOString(),
+    passwordHash: hashPassword(password),
   };
+  // Drop undefined values so the schema validator doesn't complain.
+  Object.keys(profile).forEach((k) => profile[k] === undefined && delete profile[k]);
 
-  const code = await createOtp(email, "register", pending);
-  const result = await sendOtpEmail(email, code, "register");
+  try {
+    const user = await db.users.create(profile);
 
-  return Response.json({
-    ok: true,
-    emailSent: result.sent,
-    // Dev fallback: only present when email couldn't send (blocked network / no key).
-    devCode: result.devCode ?? null,
-  });
+    await setSession(user.id);
+    return Response.json(
+      { ok: true, user: { id: user.id, name: user.name, email: user.email } },
+      { status: 201 }
+    );
+  } catch (err) {
+    if (err instanceof DbError) {
+      return Response.json({ error: err.message, code: err.code }, { status: 400 });
+    }
+    throw err;
+  }
 }

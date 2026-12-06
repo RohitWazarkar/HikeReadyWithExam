@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getSectionBySlug, getDomainsForSection } from "@/lib/queries";
+import { requireUser } from "@/lib/auth";
 import { ArrowRightIcon, LayersIcon } from "@/components/icons";
 
 export const metadata = {
@@ -19,8 +20,15 @@ const DOMAIN_IMAGES = {
 };
 
 export default async function InterviewPage() {
+  const user = await requireUser();
   const section = await getSectionBySlug("interview");
-  const domains = section ? await getDomainsForSection(section.id) : [];
+  const allDomains = section ? await getDomainsForSection(section.id) : [];
+
+  // Scope to the logged-in user's domain. A Medical Coding user only sees the
+  // Medical Coding domain; IT users and anonymous visitors see everything.
+  const domains = user?.domain
+    ? allDomains.filter((d) => d.slug === user.domain)
+    : allDomains;
 
   return (
     <main className="mx-auto max-w-5xl px-6 py-10">

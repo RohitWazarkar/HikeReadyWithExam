@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { getTopicBySlug } from "@/lib/queries";
+import { notFound, redirect } from "next/navigation";
+import { getTopicBySlug, getDomainSlugForCategory } from "@/lib/queries";
+import { requireUser } from "@/lib/auth";
 import { QuestionAccordion } from "@/components/QuestionAccordion";
 import { LessonView } from "@/components/LessonView";
 import { SITE } from "@/lib/site";
@@ -42,6 +43,17 @@ export default async function TopicPage({ params }) {
   const topic = await getTopicBySlug(slug);
 
   if (!topic) notFound();
+
+  // Must be logged in; also scope to the user's domain (a Medical Coding user
+  // can't open an IT topic and vice versa). Only enforced for interview-section
+  // topics; tutorials and other sections stay open.
+  const user = await requireUser();
+  if (user?.domain && (topic.section?.id ?? "sec_interview") === "sec_interview") {
+    const catDomain = await getDomainSlugForCategory(topic.category);
+    if (catDomain && catDomain !== user.domain) {
+      redirect(`/interview/${user.domain}`);
+    }
+  }
 
   // Tutorials read like a formatted document (lessons), not Q&A.
   const isTutorial = topic.section?.kind === "tutorials";

@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "dotnet",
+    "title": ".NET",
+    "description": "Learn .NET & C# from slide decks and reference PDFs. New material appears here automatically when files are added to the folder.",
+    "image": "/DotNet.png",
+    "order": 1
+  },
+  {
+    "slug": "GenAI",
+    "title": "Generative AI",
+    "description": "Generative AI materials, organized by module. Starting with Prompt Engineering: foundations, techniques, LLM APIs, tool integration, and evaluating outputs.",
+    "order": 2
+  }
+]

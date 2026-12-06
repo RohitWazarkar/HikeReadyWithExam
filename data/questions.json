@@ -12547,5 +12547,3588 @@
     "id": "q_b19c8f31",
     "createdAt": "2026-09-16T13:38:16.770Z",
     "updatedAt": "2026-09-16T13:38:16.770Z"
+  },
+  {
+    "id": "q_mc_4787980f",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "01. Introduction to Medical Coding — Overview",
+    "slug": "mc-introduction-to-medical-coding-overview",
+    "bodyMd": "",
+    "answerMd": "**Medical coding** is the process of converting a patient's diagnoses, procedures, services, and equipment from the doctor's written notes into **standard alphanumeric codes**. These codes are used for billing insurance companies, record-keeping, and healthcare statistics.\n\n### Medical Coding Workflow\n\n1. The provider (doctor) examines the patient and **documents** everything in the medical record.\n2. The **coder reads** the documentation (diagnoses, procedures, tests).\n3. The coder **assigns the correct codes** (ICD-10-CM for diagnoses, CPT/HCPCS for procedures/services).\n4. Codes go to the **billing** team, who creates a **claim**.\n5. The claim is sent to the **insurance company (payer)**.\n6. The payer **reviews and pays** or **denies** the claim.\n\n### Types of Medical Coding\n\n- **Diagnosis coding** – ICD-10-CM (what is wrong with the patient).\n- **Procedure/service coding** – CPT (what the provider did).\n- **Supplies/equipment/other services** – HCPCS Level II.\n- By setting: **outpatient**, **inpatient** (inpatient hospital procedures in the US use **ICD-10-PCS**), **professional (physician)**, and **facility** coding.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3255ec7c",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "02. What is medical coding?",
+    "slug": "mc-introduction-to-medical-coding-1-what-is-medical-coding",
+    "bodyMd": "",
+    "answerMd": "Converting medical diagnoses, procedures, and services from documentation into **standard codes** (ICD-10-CM, CPT, HCPCS) used for billing and records.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_201a29e7",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "03. What is medical billing?",
+    "slug": "mc-introduction-to-medical-coding-2-what-is-medical-billing",
+    "bodyMd": "",
+    "answerMd": "The process of **creating claims** from codes, submitting them to insurance, and following up on payments and denials.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_cd389a2a",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "04. Difference between medical coding and medical billing?",
+    "slug": "mc-introduction-to-medical-coding-3-difference-between-medical-coding-and-medical-bill",
+    "bodyMd": "",
+    "answerMd": "**Coding** = turning documentation into codes. **Billing** = using those codes to get the provider paid. Coding comes first; billing follows.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_07896b02",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "05. Why is medical coding important?",
+    "slug": "mc-introduction-to-medical-coding-4-why-is-medical-coding-important",
+    "bodyMd": "",
+    "answerMd": "It ensures **accurate billing**, **correct reimbursement**, **legal compliance**, and reliable **health statistics**. Wrong codes cause claim denials or compliance problems.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6d02e32b",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "06. What are the responsibilities of a medical coder?",
+    "slug": "mc-introduction-to-medical-coding-5-what-are-the-responsibilities-of-a-medical-coder",
+    "bodyMd": "",
+    "answerMd": "Read documentation, assign accurate ICD-10-CM/CPT/HCPCS codes, follow official guidelines, maintain accuracy and productivity, protect patient data (**HIPAA**), and query the provider when documentation is unclear.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a590937b",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "07. What are the different types of medical codes?",
+    "slug": "mc-introduction-to-medical-coding-6-what-are-the-different-types-of-medical-codes",
+    "bodyMd": "",
+    "answerMd": "**ICD-10-CM** (diagnoses), **CPT** (procedures/services), **HCPCS Level II** (supplies, drugs, equipment), and **ICD-10-PCS** (US inpatient hospital procedures).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6bfb2720",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "08. What is ICD-10-CM?",
+    "slug": "mc-introduction-to-medical-coding-7-what-is-icd-10-cm",
+    "bodyMd": "",
+    "answerMd": "**International Classification of Diseases, 10th Revision, Clinical Modification** – the US diagnosis code set maintained by **CDC/NCHS**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_0d756b93",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "09. What is CPT?",
+    "slug": "mc-introduction-to-medical-coding-8-what-is-cpt",
+    "bodyMd": "",
+    "answerMd": "**Current Procedural Terminology** – procedure/service codes owned and maintained by the **American Medical Association (AMA)**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8c6f3f39",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "10. What is HCPCS?",
+    "slug": "mc-introduction-to-medical-coding-9-what-is-hcpcs",
+    "bodyMd": "",
+    "answerMd": "**Healthcare Common Procedure Coding System** – includes **Level I (CPT)** and **Level II** (supplies, drugs, equipment, ambulance), maintained by **CMS**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8f94952b",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "11. Difference between ICD-10-CM, CPT, and HCPCS?",
+    "slug": "mc-introduction-to-medical-coding-10-difference-between-icd-10-cm-cpt-and-hcpcs",
+    "bodyMd": "",
+    "answerMd": "See the table in [Section 11](#11-important-differences-comparison-tables). Short version: ICD-10-CM = **why** (diagnosis), CPT = **what** (procedure), HCPCS Level II = **supplies/other**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a7460b55",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "12. What is a medical record?",
+    "slug": "mc-introduction-to-medical-coding-11-what-is-a-medical-record",
+    "bodyMd": "",
+    "answerMd": "The complete documentation of a patient's care – history, exams, tests, diagnoses, treatments.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8be3c762",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "13. What is a diagnosis code?",
+    "slug": "mc-introduction-to-medical-coding-12-what-is-a-diagnosis-code",
+    "bodyMd": "",
+    "answerMd": "A code (ICD-10-CM) that describes the patient's **condition or reason** for the visit.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_16ec8a4f",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "14. What is a procedure code?",
+    "slug": "mc-introduction-to-medical-coding-13-what-is-a-procedure-code",
+    "bodyMd": "",
+    "answerMd": "A code (CPT/HCPCS) that describes the **service or procedure** performed.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8401e070",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "15. What is medical terminology?",
+    "slug": "mc-introduction-to-medical-coding-14-what-is-medical-terminology",
+    "bodyMd": "",
+    "answerMd": "The standard language of medicine built from **prefixes, root words, and suffixes** (e.g., _cardi/o_ = heart).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_25f99ffc",
+    "topicId": "top_mc_ae1b4c41",
+    "title": "16. What is the role of a medical coder in healthcare?",
+    "slug": "mc-introduction-to-medical-coding-15-what-is-the-role-of-a-medical-coder-in-healthcare",
+    "bodyMd": "",
+    "answerMd": "A link between **clinical documentation** and **billing/data** – ensuring services are coded accurately for payment, compliance, and reporting.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_c69e42dc",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "01. Human Anatomy & Physiology — Overview",
+    "slug": "mc-human-anatomy-and-physiology-overview",
+    "bodyMd": "",
+    "answerMd": "**Anatomy** = the **structure** of the body (parts and where they are). **Physiology** = the **function** (how the parts work). The human body has **11 major organ systems**.\n\n### System-by-System\n\n### Cardiovascular System\n\n- **Definition:** Transports blood, oxygen, nutrients, and waste.\n- **Main organs:** Heart, blood vessels (arteries, veins, capillaries), blood.\n- **Functions:** Pumps and circulates blood; delivers oxygen; removes carbon dioxide.\n- **Common diseases:** Hypertension, myocardial infarction (heart attack), arrhythmia, heart failure.\n- **Terminology:** _cardi/o_ (heart), _vas/o_ (vessel), _tachycardia_ (fast heart rate), _bradycardia_ (slow heart rate).\n\n### Respiratory System\n\n- **Definition:** Brings oxygen in and removes carbon dioxide.\n- **Main organs:** Nose, pharynx, larynx, trachea, bronchi, lungs.\n- **Functions:** Breathing (gas exchange).\n- **Common diseases:** Asthma, pneumonia, COPD, bronchitis.\n- **Terminology:** _pneum/o_ / _pulmon/o_ (lung), _dyspnea_ (difficult breathing).\n\n### Digestive System\n\n- **Definition:** Breaks down food into nutrients.\n- **Main organs:** Mouth, esophagus, stomach, small/large intestine, liver, pancreas, gallbladder.\n- **Functions:** Digestion, absorption, waste elimination.\n- **Common diseases:** Gastritis, ulcer, hepatitis, appendicitis.\n- **Terminology:** _gastr/o_ (stomach), _hepat/o_ (liver), _enter/o_ (intestine).\n\n### Nervous System\n\n- **Definition:** Controls and coordinates body activities.\n- **Main organs:** Brain, spinal cord, nerves.\n- **Functions:** Sends/receives signals; controls movement, senses, thinking.\n- **Common diseases:** Stroke, epilepsy, Parkinson's, neuropathy.\n- **Terminology:** _neur/o_ (nerve), _encephal/o_ (brain), _cerebr/o_ (cerebrum).\n\n### Musculoskeletal System\n\n- **Definition:** Provides structure, support, and movement.\n- **Main organs:** Bones, muscles, joints, tendons, ligaments.\n- **Functions:** Movement, support, protection, blood cell production (bone marrow).\n- **Common diseases:** Arthritis, osteoporosis, fracture, sprain/strain.\n- **Terminology:** _oste/o_ (bone), _arthr/o_ (joint), _my/o_ (muscle).\n\n### Urinary System\n\n- **Definition:** Filters blood and removes liquid waste.\n- **Main organs:** Kidneys, ureters, bladder, urethra.\n- **Functions:** Produces urine, balances fluids and electrolytes.\n- **Common diseases:** UTI, kidney stones, renal failure.\n- **Terminology:** _nephr/o_ / _ren/o_ (kidney), _cyst/o_ (bladder), _ur/o_ (urine).\n\n### Endocrine System\n\n- **Definition:** Produces hormones that regulate body functions.\n- **Main organs:** Pituitary, thyroid, adrenal glands, pancreas (islets).\n- **Functions:** Controls metabolism, growth, blood sugar.\n- **Common diseases:** Diabetes mellitus, hypothyroidism, hyperthyroidism.\n- **Terminology:** _endo-_ (within), _-crine_ (to secrete), _thyr/o_ (thyroid).\n\n### Reproductive System\n\n- **Definition:** Responsible for producing offspring.\n- **Main organs:** (Female) ovaries, uterus, vagina; (Male) testes, prostate, penis.\n- **Functions:** Reproduction, hormone production.\n- **Common diseases:** Infertility, prostatitis, endometriosis.\n- **Terminology:** _gynec/o_ (female), _orchi/o_ (testis), _hyster/o_ (uterus).\n\n### Integumentary System\n\n- **Definition:** The body's outer covering.\n- **Main organs:** Skin, hair, nails, sweat glands.\n- **Functions:** Protection, temperature control, sensation.\n- **Common diseases:** Dermatitis, burns, skin cancer.\n- **Terminology:** _derm/o_ / _dermat/o_ (skin), _-the skin is the largest organ of the body_.\n\n### Immune and Lymphatic Systems\n\n- **Definition:** Defends against infection and manages fluid balance.\n- **Main organs:** Lymph nodes, spleen, thymus, tonsils, white blood cells.\n- **Functions:** Fights infection, drains excess fluid, absorbs fats.\n- **Common diseases:** Lymphoma, HIV/AIDS, lymphedema.\n- **Terminology:** _lymph/o_ (lymph), _immun/o_ (protection).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9eb613f7",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "02. What is anatomy?",
+    "slug": "mc-human-anatomy-and-physiology-16-what-is-anatomy",
+    "bodyMd": "",
+    "answerMd": "The study of body **structure**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9da5efb4",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "03. What is physiology?",
+    "slug": "mc-human-anatomy-and-physiology-17-what-is-physiology",
+    "bodyMd": "",
+    "answerMd": "The study of body **function**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_bb4a4b5f",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "04. Difference between anatomy and physiology?",
+    "slug": "mc-human-anatomy-and-physiology-18-difference-between-anatomy-and-physiology",
+    "bodyMd": "",
+    "answerMd": "Anatomy = structure (what/where); physiology = function (how it works).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6c9d6fe6",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "05. How many systems are in the human body?",
+    "slug": "mc-human-anatomy-and-physiology-19-how-many-systems-are-in-the-human-body",
+    "bodyMd": "",
+    "answerMd": "**11** major organ systems.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f749496a",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "06. What are the major organs?",
+    "slug": "mc-human-anatomy-and-physiology-20-what-are-the-major-organs",
+    "bodyMd": "",
+    "answerMd": "Heart, lungs, brain, liver, kidneys, stomach, intestines, skin, etc.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_c81dab9d",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "07. Function of the heart?",
+    "slug": "mc-human-anatomy-and-physiology-21-function-of-the-heart",
+    "bodyMd": "",
+    "answerMd": "Pumps blood throughout the body.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a227bcd4",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "08. Function of the lungs?",
+    "slug": "mc-human-anatomy-and-physiology-22-function-of-the-lungs",
+    "bodyMd": "",
+    "answerMd": "Gas exchange – take in oxygen, remove carbon dioxide.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_fa8fcf2e",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "09. Function of the kidneys?",
+    "slug": "mc-human-anatomy-and-physiology-23-function-of-the-kidneys",
+    "bodyMd": "",
+    "answerMd": "Filter blood, make urine, balance fluids/electrolytes.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a17558e4",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "10. Function of the liver?",
+    "slug": "mc-human-anatomy-and-physiology-24-function-of-the-liver",
+    "bodyMd": "",
+    "answerMd": "Detoxifies, produces bile, stores energy, processes nutrients.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7a8148ff",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "11. Function of the pancreas?",
+    "slug": "mc-human-anatomy-and-physiology-25-function-of-the-pancreas",
+    "bodyMd": "",
+    "answerMd": "Produces digestive enzymes and hormones (**insulin**, glucagon).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_68cbbc18",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "12. Function of the brain?",
+    "slug": "mc-human-anatomy-and-physiology-26-function-of-the-brain",
+    "bodyMd": "",
+    "answerMd": "Controls thought, movement, senses, and body functions.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_31238f55",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "13. What is the digestive system?",
+    "slug": "mc-human-anatomy-and-physiology-27-what-is-the-digestive-system",
+    "bodyMd": "",
+    "answerMd": "Breaks down food and absorbs nutrients.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5fb40560",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "14. What is the respiratory system?",
+    "slug": "mc-human-anatomy-and-physiology-28-what-is-the-respiratory-system",
+    "bodyMd": "",
+    "answerMd": "Handles breathing and gas exchange.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_55fb9f6e",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "15. What is the cardiovascular system?",
+    "slug": "mc-human-anatomy-and-physiology-29-what-is-the-cardiovascular-system",
+    "bodyMd": "",
+    "answerMd": "Circulates blood through heart and vessels.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_598d71f1",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "16. What is the nervous system?",
+    "slug": "mc-human-anatomy-and-physiology-30-what-is-the-nervous-system",
+    "bodyMd": "",
+    "answerMd": "Controls and coordinates body activities via brain, spinal cord, nerves.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_fe34e710",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "17. What is the musculoskeletal system?",
+    "slug": "mc-human-anatomy-and-physiology-31-what-is-the-musculoskeletal-system",
+    "bodyMd": "",
+    "answerMd": "Bones and muscles providing support and movement.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e9246296",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "18. What is the endocrine system?",
+    "slug": "mc-human-anatomy-and-physiology-32-what-is-the-endocrine-system",
+    "bodyMd": "",
+    "answerMd": "Glands producing hormones to regulate the body.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a9117c70",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "19. What is the urinary system?",
+    "slug": "mc-human-anatomy-and-physiology-33-what-is-the-urinary-system",
+    "bodyMd": "",
+    "answerMd": "Filters blood and removes liquid waste as urine.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_263be23b",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "20. What is the immune system?",
+    "slug": "mc-human-anatomy-and-physiology-34-what-is-the-immune-system",
+    "bodyMd": "",
+    "answerMd": "Protects the body against infection and disease.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8369edb6",
+    "topicId": "top_mc_4b6f2b92",
+    "title": "21. What is the largest organ in the human body?",
+    "slug": "mc-human-anatomy-and-physiology-35-what-is-the-largest-organ-in-the-human-body",
+    "bodyMd": "",
+    "answerMd": "The **skin**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9d052361",
+    "topicId": "top_mc_3abd173a",
+    "title": "01. Medical Terminology — Overview",
+    "slug": "mc-medical-terminology-overview",
+    "bodyMd": "",
+    "answerMd": "Medical words are built from **prefix + root + suffix**. Example: _peri-_ (around) + _card_ (heart) + _-itis_ (inflammation) = **pericarditis** = inflammation around the heart.\n\n### Common Prefixes\n\n| Prefix     | Meaning           | Example                            |\n| ---------- | ----------------- | ---------------------------------- |\n| **hypo-**  | below/low         | hypoglycemia (low blood sugar)     |\n| **hyper-** | above/high        | hypertension (high blood pressure) |\n| **tachy-** | fast              | tachycardia (fast heart rate)      |\n| **brady-** | slow              | bradycardia (slow heart rate)      |\n| **peri-**  | around            | pericardium                        |\n| **inter-** | between           | intercostal (between ribs)         |\n| **a-/an-** | without           | anemia (lack of blood)             |\n| **dys-**   | difficult/painful | dyspnea (difficult breathing)      |\n\n### Common Suffixes\n\n| Suffix      | Meaning          | Example      |\n| ----------- | ---------------- | ------------ |\n| **-itis**   | inflammation     | arthritis    |\n| **-ectomy** | surgical removal | appendectomy |\n| **-ology**  | study of         | cardiology   |\n| **-emia**   | blood condition  | anemia       |\n| **-pnea**   | breathing        | dyspnea      |\n| **-oma**    | tumor/mass       | carcinoma    |\n| **-pathy**  | disease          | neuropathy   |\n| **-megaly** | enlargement      | cardiomegaly |\n\n### Common Root Words\n\n| Root            | Meaning |\n| --------------- | ------- |\n| cardi/o         | heart   |\n| hepat/o         | liver   |\n| nephr/o / ren/o | kidney  |\n| neur/o          | nerve   |\n| oste/o          | bone    |\n| gastr/o         | stomach |\n| derm/o          | skin    |\n| pneum/o         | lung    |\n\n### Anatomical Directions & Positions\n\n| Term          | Meaning                 |\n| ------------- | ----------------------- |\n| **Anterior**  | front                   |\n| **Posterior** | back                    |\n| **Superior**  | above                   |\n| **Inferior**  | below                   |\n| **Medial**    | toward the middle       |\n| **Lateral**   | toward the side         |\n| **Proximal**  | nearer the center       |\n| **Distal**    | farther from the center |\n| **Supine**    | lying face up           |\n| **Prone**     | lying face down         |\n\n### Common Disease Terms\n\n| Term                  | Simple Meaning                                 |\n| --------------------- | ---------------------------------------------- |\n| **Hypertension**      | High blood pressure                            |\n| **Diabetes mellitus** | High blood sugar due to insulin problems       |\n| **Anemia**            | Low red blood cells / hemoglobin               |\n| **Pneumonia**         | Lung infection with inflammation               |\n| **Asthma**            | Airway narrowing causing breathing difficulty  |\n| **Arthritis**         | Joint inflammation                             |\n| **Fracture**          | Broken bone                                    |\n| **Inflammation**      | Body's response: redness, swelling, heat, pain |\n| **Infection**         | Invasion by harmful organisms                  |\n| **Edema**             | Swelling from fluid buildup                    |\n| **Tachycardia**       | Fast heart rate                                |\n| **Bradycardia**       | Slow heart rate                                |\n| **Dyspnea**           | Difficult/labored breathing                    |",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_11c36a87",
+    "topicId": "top_mc_3abd173a",
+    "title": "02. What is hypertension?",
+    "slug": "mc-medical-terminology-36-what-is-hypertension",
+    "bodyMd": "",
+    "answerMd": "Persistently high blood pressure.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_0d17ab36",
+    "topicId": "top_mc_3abd173a",
+    "title": "03. What is diabetes mellitus?",
+    "slug": "mc-medical-terminology-37-what-is-diabetes-mellitus",
+    "bodyMd": "",
+    "answerMd": "A condition of high blood sugar from insulin deficiency or resistance.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9d40222c",
+    "topicId": "top_mc_3abd173a",
+    "title": "04. What is anemia?",
+    "slug": "mc-medical-terminology-38-what-is-anemia",
+    "bodyMd": "",
+    "answerMd": "Low red blood cells or hemoglobin, reducing oxygen delivery.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_2668b50a",
+    "topicId": "top_mc_3abd173a",
+    "title": "05. What is pneumonia?",
+    "slug": "mc-medical-terminology-39-what-is-pneumonia",
+    "bodyMd": "",
+    "answerMd": "Infection and inflammation of the lungs.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3ba7ae0c",
+    "topicId": "top_mc_3abd173a",
+    "title": "06. What is asthma?",
+    "slug": "mc-medical-terminology-40-what-is-asthma",
+    "bodyMd": "",
+    "answerMd": "A chronic condition causing airway narrowing and breathing difficulty.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_ba66dba2",
+    "topicId": "top_mc_3abd173a",
+    "title": "07. What is arthritis?",
+    "slug": "mc-medical-terminology-41-what-is-arthritis",
+    "bodyMd": "",
+    "answerMd": "Inflammation of a joint.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_23e67b1c",
+    "topicId": "top_mc_3abd173a",
+    "title": "08. What is osteoporosis?",
+    "slug": "mc-medical-terminology-42-what-is-osteoporosis",
+    "bodyMd": "",
+    "answerMd": "Weak, brittle bones from loss of bone density.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_33c7a06c",
+    "topicId": "top_mc_3abd173a",
+    "title": "09. What is a fracture?",
+    "slug": "mc-medical-terminology-43-what-is-a-fracture",
+    "bodyMd": "",
+    "answerMd": "A broken bone.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_31fc6207",
+    "topicId": "top_mc_3abd173a",
+    "title": "10. What is inflammation?",
+    "slug": "mc-medical-terminology-44-what-is-inflammation",
+    "bodyMd": "",
+    "answerMd": "Body's protective response – redness, swelling, heat, pain.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_74c0bdf8",
+    "topicId": "top_mc_3abd173a",
+    "title": "11. What is infection?",
+    "slug": "mc-medical-terminology-45-what-is-infection",
+    "bodyMd": "",
+    "answerMd": "Invasion and multiplication of harmful microorganisms.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_be2b1e55",
+    "topicId": "top_mc_3abd173a",
+    "title": "12. What is edema?",
+    "slug": "mc-medical-terminology-46-what-is-edema",
+    "bodyMd": "",
+    "answerMd": "Swelling caused by excess fluid in tissues.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3214e2ea",
+    "topicId": "top_mc_3abd173a",
+    "title": "13. What is tachycardia?",
+    "slug": "mc-medical-terminology-47-what-is-tachycardia",
+    "bodyMd": "",
+    "answerMd": "Abnormally fast heart rate.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_61dbb3b9",
+    "topicId": "top_mc_3abd173a",
+    "title": "14. What is bradycardia?",
+    "slug": "mc-medical-terminology-48-what-is-bradycardia",
+    "bodyMd": "",
+    "answerMd": "Abnormally slow heart rate.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_38f3553a",
+    "topicId": "top_mc_3abd173a",
+    "title": "15. What is dyspnea?",
+    "slug": "mc-medical-terminology-49-what-is-dyspnea",
+    "bodyMd": "",
+    "answerMd": "Difficult or labored breathing.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_ccecec19",
+    "topicId": "top_mc_3abd173a",
+    "title": "16. Difference between signs and symptoms?",
+    "slug": "mc-medical-terminology-50-difference-between-signs-and-symptoms",
+    "bodyMd": "",
+    "answerMd": "A **sign** is observed by others (e.g., fever measured); a **symptom** is felt by the patient (e.g., pain).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_ab8cb1c8",
+    "topicId": "top_mc_3abd173a",
+    "title": "17. Difference between acute and chronic diseases?",
+    "slug": "mc-medical-terminology-51-difference-between-acute-and-chronic-diseases",
+    "bodyMd": "",
+    "answerMd": "**Acute** = sudden, short-term; **chronic** = long-lasting, ongoing.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_2d56bff7",
+    "topicId": "top_mc_3abd173a",
+    "title": "18. Difference between benign and malignant tumors?",
+    "slug": "mc-medical-terminology-52-difference-between-benign-and-malignant-tumors",
+    "bodyMd": "",
+    "answerMd": "**Benign** = non-cancerous, does not spread; **malignant** = cancerous, can spread (metastasize).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5b7e55c4",
+    "topicId": "top_mc_3abd173a",
+    "title": "19. Difference between a sprain and a strain?",
+    "slug": "mc-medical-terminology-53-difference-between-a-sprain-and-a-strain",
+    "bodyMd": "",
+    "answerMd": "**Sprain** = ligament injury; **strain** = muscle/tendon injury.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_fddcdd56",
+    "topicId": "top_mc_3abd173a",
+    "title": "20. Difference between a virus and bacteria?",
+    "slug": "mc-medical-terminology-54-difference-between-a-virus-and-bacteria",
+    "bodyMd": "",
+    "answerMd": "Bacteria are living single-cell organisms (treated with antibiotics); viruses need a host and are not treated with antibiotics.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_689fa4f1",
+    "topicId": "top_mc_3abd173a",
+    "title": "21. What do hypo- and hyper- mean?",
+    "slug": "mc-medical-terminology-55-what-do-hypo-and-hyper-mean",
+    "bodyMd": "",
+    "answerMd": "**hypo-** = low/below; **hyper-** = high/above.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f2c05bb4",
+    "topicId": "top_mc_3abd173a",
+    "title": "22. What do -itis and -ectomy mean?",
+    "slug": "mc-medical-terminology-56-what-do-itis-and-ectomy-mean",
+    "bodyMd": "",
+    "answerMd": "**-itis** = inflammation; **-ectomy** = surgical removal.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_26fb6603",
+    "topicId": "top_mc_3abd173a",
+    "title": "23. What does tachy- mean?",
+    "slug": "mc-medical-terminology-57-what-does-tachy-mean",
+    "bodyMd": "",
+    "answerMd": "Fast.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_468fb662",
+    "topicId": "top_mc_3abd173a",
+    "title": "24. What does -ology mean?",
+    "slug": "mc-medical-terminology-58-what-does-ology-mean",
+    "bodyMd": "",
+    "answerMd": "Study of.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_049cd06e",
+    "topicId": "top_mc_3abd173a",
+    "title": "25. What does bilateral mean?",
+    "slug": "mc-medical-terminology-59-what-does-bilateral-mean",
+    "bodyMd": "",
+    "answerMd": "Affecting **both** sides.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_30777006",
+    "topicId": "top_mc_3abd173a",
+    "title": "26. What does unilateral mean?",
+    "slug": "mc-medical-terminology-60-what-does-unilateral-mean",
+    "bodyMd": "",
+    "answerMd": "Affecting **one** side.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3641abed",
+    "topicId": "top_mc_3abd173a",
+    "title": "27. What does -emia mean?",
+    "slug": "mc-medical-terminology-61-what-does-emia-mean",
+    "bodyMd": "",
+    "answerMd": "A blood condition.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_83540064",
+    "topicId": "top_mc_3abd173a",
+    "title": "28. What does cardi/o refer to?",
+    "slug": "mc-medical-terminology-62-what-does-cardi-o-refer-to",
+    "bodyMd": "",
+    "answerMd": "The heart.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_18147eac",
+    "topicId": "top_mc_3abd173a",
+    "title": "29. What does nephr/o refer to?",
+    "slug": "mc-medical-terminology-63-what-does-nephr-o-refer-to",
+    "bodyMd": "",
+    "answerMd": "The kidney.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_13d1efe8",
+    "topicId": "top_mc_3abd173a",
+    "title": "30. What does -oma mean?",
+    "slug": "mc-medical-terminology-64-what-does-oma-mean",
+    "bodyMd": "",
+    "answerMd": "A tumor or mass.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e84ffff4",
+    "topicId": "top_mc_3abd173a",
+    "title": "31. What does dys- mean?",
+    "slug": "mc-medical-terminology-65-what-does-dys-mean",
+    "bodyMd": "",
+    "answerMd": "Difficult or painful.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_fa1fd943",
+    "topicId": "top_mc_9bc20af3",
+    "title": "01. ICD-10-CM — Overview",
+    "slug": "mc-icd-10-cm-overview",
+    "bodyMd": "",
+    "answerMd": "**ICD-10-CM** = **International Classification of Diseases, 10th Revision, Clinical Modification**. It is the **US diagnosis** code set, maintained by **CDC/NCHS**. Purpose: to describe **why** a patient was seen (the condition/diagnosis).\n\n### Structure of an ICD-10-CM Code\n\n- **3 to 7 characters**, alphanumeric.\n- **First character** = a letter; **second** = a number; characters **3–7** = letters or numbers.\n- A **decimal point** is placed after the 3rd character.\n- Format example (illustrative): `A00.0` → category `A00`, with further detail after the decimal.\n- The first 3 characters are the **category**; characters after the decimal add **detail** (site, laterality, severity, encounter).\n\n> **Verify in the current ICD-10-CM:** the exact number of characters and whether a 7th character is required **depends on the specific category**. Do not assume all codes need 7 characters.\n\n### Alphabetic Index vs Tabular List\n\n- **Alphabetic Index:** Look up the condition by its **main term** to find a possible code.\n- **Tabular List:** The numerical list where you **verify** the code and read all notes/instructions.\n- **Rule:** Always start in the **Index**, then **confirm in the Tabular List** before assigning. Never code from the Index alone.\n\n### Key ICD-10-CM Concepts\n\n- **Placeholder character \"X\":** Used to fill empty positions so a required 7th character lands in the correct spot (e.g., certain poisoning/injury codes).\n- **7th character:** For certain categories (e.g., injuries), it shows the **encounter type** – commonly `A` (initial), `D` (subsequent), `S` (sequela). The required values depend on the category.\n- **Excludes1:** \"**NOT coded here**\" – the two conditions can **never** be reported together.\n- **Excludes2:** \"**Not included here**\" – the condition is separate and **may be coded together** if the patient has both.\n- **Combination code:** A single code that captures **two diagnoses**, or a diagnosis **with** a complication/manifestation.\n- **Laterality:** Many codes specify **right, left, or bilateral**.\n- **Signs and symptoms:** Code symptoms only when **no definitive diagnosis** is confirmed. If a confirmed diagnosis exists, code the diagnosis, not the symptom (for outpatient coding).\n- **Primary vs secondary diagnosis:** **Primary/first-listed** = main reason for the visit; **secondary** = coexisting conditions that affect care.\n- **Sequencing:** The order of codes matters; the first-listed condition is usually the main reason for the encounter.\n- **Initial / Subsequent / Sequela:** **Initial (A)** = active treatment; **Subsequent (D)** = healing/recovery phase; **Sequela (S)** = a condition resulting _after_ the acute phase (e.g., scar from a burn).\n\n### Practical Example (illustrative – verify in current code set)\n\nA patient has **essential (primary) hypertension**. The coder:\n\n1. Looks up \"Hypertension\" in the **Alphabetic Index**.\n2. Finds the suggested category.\n3. **Verifies in the Tabular List**, reads any notes.\n4. Assigns the confirmed code.\n   _(Confirm the exact code against the current ICD-10-CM; do not memorize codes that may change.)_",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_afe6535f",
+    "topicId": "top_mc_9bc20af3",
+    "title": "02. What does ICD stand for?",
+    "slug": "mc-icd-10-cm-66-what-does-icd-stand-for",
+    "bodyMd": "",
+    "answerMd": "International Classification of Diseases.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_54a72874",
+    "topicId": "top_mc_9bc20af3",
+    "title": "03. Purpose of ICD-10-CM?",
+    "slug": "mc-icd-10-cm-67-purpose-of-icd-10-cm",
+    "bodyMd": "",
+    "answerMd": "To code **diagnoses/conditions** for US healthcare.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_c73769c6",
+    "topicId": "top_mc_9bc20af3",
+    "title": "04. How many characters can an ICD-10-CM code have?",
+    "slug": "mc-icd-10-cm-68-how-many-characters-can-an-icd-10-cm-code-have",
+    "bodyMd": "",
+    "answerMd": "**3 to 7**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e7bed5d5",
+    "topicId": "top_mc_9bc20af3",
+    "title": "05. Difference between a diagnosis and a symptom?",
+    "slug": "mc-icd-10-cm-69-difference-between-a-diagnosis-and-a-symptom",
+    "bodyMd": "",
+    "answerMd": "A diagnosis is a **confirmed condition**; a symptom is what the patient **feels** before/without confirmation.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_de77a74e",
+    "topicId": "top_mc_9bc20af3",
+    "title": "06. What is a primary diagnosis?",
+    "slug": "mc-icd-10-cm-70-what-is-a-primary-diagnosis",
+    "bodyMd": "",
+    "answerMd": "The **main reason** for the encounter (first-listed).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_70429a22",
+    "topicId": "top_mc_9bc20af3",
+    "title": "07. What is a secondary diagnosis?",
+    "slug": "mc-icd-10-cm-71-what-is-a-secondary-diagnosis",
+    "bodyMd": "",
+    "answerMd": "A **coexisting** condition affecting care.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8e467603",
+    "topicId": "top_mc_9bc20af3",
+    "title": "08. What is a combination code?",
+    "slug": "mc-icd-10-cm-72-what-is-a-combination-code",
+    "bodyMd": "",
+    "answerMd": "One code covering **two conditions** or a condition with a complication/manifestation.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f0a64684",
+    "topicId": "top_mc_9bc20af3",
+    "title": "09. What is the placeholder \"X\"?",
+    "slug": "mc-icd-10-cm-73-what-is-the-placeholder-x",
+    "bodyMd": "",
+    "answerMd": "A filler to hold a position so a required 7th character is placed correctly.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_d7195982",
+    "topicId": "top_mc_9bc20af3",
+    "title": "10. What is an Excludes1 note?",
+    "slug": "mc-icd-10-cm-74-what-is-an-excludes1-note",
+    "bodyMd": "",
+    "answerMd": "Two conditions that can **never** be coded together.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_edc34791",
+    "topicId": "top_mc_9bc20af3",
+    "title": "11. What is an Excludes2 note?",
+    "slug": "mc-icd-10-cm-75-what-is-an-excludes2-note",
+    "bodyMd": "",
+    "answerMd": "A separate condition that **may** be coded together if present.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_d6425a85",
+    "topicId": "top_mc_9bc20af3",
+    "title": "12. What is a coding convention?",
+    "slug": "mc-icd-10-cm-76-what-is-a-coding-convention",
+    "bodyMd": "",
+    "answerMd": "Standard rules/symbols/notes that guide code selection.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_14632b3c",
+    "topicId": "top_mc_9bc20af3",
+    "title": "13. What is the Alphabetic Index?",
+    "slug": "mc-icd-10-cm-77-what-is-the-alphabetic-index",
+    "bodyMd": "",
+    "answerMd": "The index to look up conditions by main term.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_88f13d85",
+    "topicId": "top_mc_9bc20af3",
+    "title": "14. What is the Tabular List?",
+    "slug": "mc-icd-10-cm-78-what-is-the-tabular-list",
+    "bodyMd": "",
+    "answerMd": "The numeric list used to **verify** and finalize a code.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6649d533",
+    "topicId": "top_mc_9bc20af3",
+    "title": "15. Why verify in the Tabular List?",
+    "slug": "mc-icd-10-cm-79-why-verify-in-the-tabular-list",
+    "bodyMd": "",
+    "answerMd": "To read notes (Excludes, 7th-character, laterality) and confirm the most accurate code.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_be7eac5f",
+    "topicId": "top_mc_9bc20af3",
+    "title": "16. Importance of coding guidelines?",
+    "slug": "mc-icd-10-cm-80-importance-of-coding-guidelines",
+    "bodyMd": "",
+    "answerMd": "They ensure **consistent, accurate, compliant** coding across coders.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5a8a169c",
+    "topicId": "top_mc_9bc20af3",
+    "title": "17. What is a sequela?",
+    "slug": "mc-icd-10-cm-81-what-is-a-sequela",
+    "bodyMd": "",
+    "answerMd": "A **late effect** that remains after the acute condition has resolved (7th character `S`).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_25ce9019",
+    "topicId": "top_mc_9bc20af3",
+    "title": "18. What is an initial encounter?",
+    "slug": "mc-icd-10-cm-82-what-is-an-initial-encounter",
+    "bodyMd": "",
+    "answerMd": "Encounter during **active treatment** (often 7th character `A`).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_56684c2c",
+    "topicId": "top_mc_9bc20af3",
+    "title": "19. What is a subsequent encounter?",
+    "slug": "mc-icd-10-cm-83-what-is-a-subsequent-encounter",
+    "bodyMd": "",
+    "answerMd": "Encounter during **healing/recovery** (often 7th character `D`).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_0e4d3c2c",
+    "topicId": "top_mc_9bc20af3",
+    "title": "20. Complete vs incomplete medical record?",
+    "slug": "mc-icd-10-cm-84-complete-vs-incomplete-medical-record",
+    "bodyMd": "",
+    "answerMd": "Complete = all needed documentation present; incomplete = missing details needed to code accurately.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_88ee2f52",
+    "topicId": "top_mc_9bc20af3",
+    "title": "21. Importance of accurate documentation?",
+    "slug": "mc-icd-10-cm-85-importance-of-accurate-documentation",
+    "bodyMd": "",
+    "answerMd": "Codes must be **supported** by documentation; \"if it isn't documented, it wasn't done.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_30136a1f",
+    "topicId": "top_mc_9bc20af3",
+    "title": "22. What is laterality?",
+    "slug": "mc-icd-10-cm-86-what-is-laterality",
+    "bodyMd": "",
+    "answerMd": "Specifying **right/left/bilateral** site.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_dffdf5df",
+    "topicId": "top_mc_9bc20af3",
+    "title": "23. When do you code signs/symptoms?",
+    "slug": "mc-icd-10-cm-87-when-do-you-code-signs-symptoms",
+    "bodyMd": "",
+    "answerMd": "Only when **no confirmed diagnosis** exists.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_22f4d76c",
+    "topicId": "top_mc_9bc20af3",
+    "title": "24. What is sequencing?",
+    "slug": "mc-icd-10-cm-88-what-is-sequencing",
+    "bodyMd": "",
+    "answerMd": "The **order** in which codes are listed; the primary condition comes first.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f04f3653",
+    "topicId": "top_mc_9bc20af3",
+    "title": "25. Can you code from the Index alone?",
+    "slug": "mc-icd-10-cm-89-can-you-code-from-the-index-alone",
+    "bodyMd": "",
+    "answerMd": "**No** – always verify in the Tabular List.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_1c49a986",
+    "topicId": "top_mc_9bc20af3",
+    "title": "26. Does every code need a 7th character?",
+    "slug": "mc-icd-10-cm-90-does-every-code-need-a-7th-character",
+    "bodyMd": "",
+    "answerMd": "**No** – only certain categories require it.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_55570054",
+    "topicId": "top_mc_f6c30a79",
+    "title": "01. ICD-10-CM Official Guidelines — Overview",
+    "slug": "mc-icd-10-cm-official-guidelines-overview",
+    "bodyMd": "",
+    "answerMd": "> The **ICD-10-CM Official Guidelines for Coding and Reporting** are the rulebook\n> every US coder must follow. They are published yearly by the **CDC/NCHS** and\n> approved by the four **Cooperating Parties** (NCHS, CMS, AHA, AHIMA). Interviewers\n> love these because they test whether you code by **rules**, not by guessing.\n\n### The 4 Parts of the Official Guidelines\n1. **Section I – Conventions, General Coding Guidelines, and Chapter-Specific Guidelines**\n   (the symbols/notes, overall rules, and rules for each body-system chapter).\n2. **Section II – Selection of Principal Diagnosis** (mainly inpatient).\n3. **Section III – Reporting Additional Diagnoses** (mainly inpatient).\n4. **Section IV – Diagnostic Coding and Reporting Guidelines for Outpatient Services**\n   (the part most relevant to **outpatient/BPO** coding).\n\n### Coding Conventions (symbols & notes you must know)\n| Convention | Meaning |\n|------------|---------|\n| **NEC** (Not Elsewhere Classifiable) | \"Other specified\" – documentation is specific, but no exact code exists |\n| **NOS** (Not Otherwise Specified) | \"Unspecified\" – documentation lacks detail |\n| **[ ] Brackets** | Synonyms, alternate wording, or (in Tabular) manifestation codes |\n| **( ) Parentheses** | Nonessential modifiers (extra words that don't change the code) |\n| **: Colon** | Used in the Tabular with \"code also/includes\" notes |\n| **Code first** | A note telling you to code the **underlying cause first** |\n| **Use additional code** | A note telling you to add a code for a **manifestation/related condition** |\n| **\"And\"** | Means **and/or** in ICD-10-CM |\n| **\"With\"** | Means \"associated with\"/\"due to\"; links two conditions in the Index |\n| **\"See\" / \"See also\"** | Index cross-references pointing you to the correct main term |\n\n### Most Frequently Asked Guideline Rules\n\n**1. Etiology / Manifestation (\"code first / use additional code\").**\nSome diseases have an **underlying cause (etiology)** and a **manifestation** (how it shows up). The guideline says: code the **underlying condition first**, then the manifestation. The Tabular shows a **\"code first\"** note on the etiology and a **\"use additional code\"** note on the manifestation.\n*Example (illustrative):* a disease that causes an eye or nerve manifestation — code the disease first, then the manifestation. Verify in the current code set.\n\n**2. \"With\" convention.**\nWhen the word **\"with\"** connects two conditions in the Alphabetic Index, they are assumed to be **related** unless documentation says otherwise.\n*Example:* \"diabetes **with** neuropathy\" — the Index links them, so you use the combination code even if the doctor didn't explicitly say \"due to.\"\n\n**3. Signs & symptoms vs confirmed diagnosis.**\nCode **symptoms** only when there's no confirmed diagnosis. Do **not** code symptoms that are **integral** (a normal part) of a confirmed disease; **do** code symptoms that are **not** routinely part of it.\n\n**4. Outpatient \"first-listed\" diagnosis.**\nIn outpatient coding there's no \"principal diagnosis\"; instead you choose the **first-listed diagnosis** = the main reason for the encounter. Chronic conditions can be coded as long as they affect care.\n\n**5. \"Probable / suspected / rule out\" (outpatient rule).**\nIn **outpatient** coding, do **NOT** code uncertain diagnoses as if confirmed. Code the **signs/symptoms** instead. (Inpatient rules differ — uncertain diagnoses *can* be coded as if present at discharge.)\n\n**6. Acute and chronic, same condition.**\nIf a condition is documented as **both acute and chronic** and the Index lists separate entries, code **both**, with the **acute** code sequenced first.\n\n**7. Combination codes.**\nUse a single **combination code** when one code fully captures two diagnoses, or a diagnosis with its complication/manifestation. Don't use two codes when one combination code exists.\n\n**8. Laterality.**\nAssign right/left/bilateral when the code offers it and documentation supports it. If \"bilateral\" has no code, assign separate right and left codes.\n\n**9. Sequela (late effects).**\nCode the **condition/nature of the sequela first**, then the **sequela code** (7th character `S` where applicable). The late effect is coded, not the original acute injury.\n\n**10. \"Code also\" note.**\nTells you two codes **may be required**; sequencing depends on the circumstances of the encounter.\n\n**11. Level of specificity.**\nAlways assign the **most specific** code available (full number of required characters). An unspecified code is only acceptable when documentation truly doesn't support more detail.\n\n**12. Documentation & provider query.**\nIf documentation is **ambiguous, conflicting, or incomplete**, you must **query the provider** — never assume.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_cb404394",
+    "topicId": "top_mc_f6c30a79",
+    "title": "02. Etiology / Manifestation (\"code first / use additional code\").",
+    "slug": "mc-icd-10-cm-official-guidelines-1-etiology-manifestation-code-first-use-additional-c",
+    "bodyMd": "",
+    "answerMd": "Some diseases have an **underlying cause (etiology)** and a **manifestation** (how it shows up). The guideline says: code the **underlying condition first**, then the manifestation. The Tabular shows a **\"code first\"** note on the etiology and a **\"use additional code\"** note on the manifestation.\n*Example (illustrative):* a disease that causes an eye or nerve manifestation — code the disease first, then the manifestation. Verify in the current code set.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_90e1ec47",
+    "topicId": "top_mc_f6c30a79",
+    "title": "03. \"With\" convention.",
+    "slug": "mc-icd-10-cm-official-guidelines-2-with-convention",
+    "bodyMd": "",
+    "answerMd": "When the word **\"with\"** connects two conditions in the Alphabetic Index, they are assumed to be **related** unless documentation says otherwise.\n*Example:* \"diabetes **with** neuropathy\" — the Index links them, so you use the combination code even if the doctor didn't explicitly say \"due to.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9bed6be2",
+    "topicId": "top_mc_f6c30a79",
+    "title": "04. Signs & symptoms vs confirmed diagnosis.",
+    "slug": "mc-icd-10-cm-official-guidelines-3-signs-and-symptoms-vs-confirmed-diagnosis",
+    "bodyMd": "",
+    "answerMd": "Code **symptoms** only when there's no confirmed diagnosis. Do **not** code symptoms that are **integral** (a normal part) of a confirmed disease; **do** code symptoms that are **not** routinely part of it.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_c8a808df",
+    "topicId": "top_mc_f6c30a79",
+    "title": "05. Outpatient \"first-listed\" diagnosis.",
+    "slug": "mc-icd-10-cm-official-guidelines-4-outpatient-first-listed-diagnosis",
+    "bodyMd": "",
+    "answerMd": "In outpatient coding there's no \"principal diagnosis\"; instead you choose the **first-listed diagnosis** = the main reason for the encounter. Chronic conditions can be coded as long as they affect care.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9768fc8e",
+    "topicId": "top_mc_f6c30a79",
+    "title": "06. \"Probable / suspected / rule out\" (outpatient rule).",
+    "slug": "mc-icd-10-cm-official-guidelines-5-probable-suspected-rule-out-outpatient-rule",
+    "bodyMd": "",
+    "answerMd": "In **outpatient** coding, do **NOT** code uncertain diagnoses as if confirmed. Code the **signs/symptoms** instead. (Inpatient rules differ — uncertain diagnoses *can* be coded as if present at discharge.)",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3279558e",
+    "topicId": "top_mc_f6c30a79",
+    "title": "07. Acute and chronic, same condition.",
+    "slug": "mc-icd-10-cm-official-guidelines-6-acute-and-chronic-same-condition",
+    "bodyMd": "",
+    "answerMd": "If a condition is documented as **both acute and chronic** and the Index lists separate entries, code **both**, with the **acute** code sequenced first.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_ef98ddf6",
+    "topicId": "top_mc_f6c30a79",
+    "title": "08. Combination codes.",
+    "slug": "mc-icd-10-cm-official-guidelines-7-combination-codes",
+    "bodyMd": "",
+    "answerMd": "Use a single **combination code** when one code fully captures two diagnoses, or a diagnosis with its complication/manifestation. Don't use two codes when one combination code exists.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_69e7765a",
+    "topicId": "top_mc_f6c30a79",
+    "title": "09. Laterality.",
+    "slug": "mc-icd-10-cm-official-guidelines-8-laterality",
+    "bodyMd": "",
+    "answerMd": "Assign right/left/bilateral when the code offers it and documentation supports it. If \"bilateral\" has no code, assign separate right and left codes.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e1d9e816",
+    "topicId": "top_mc_f6c30a79",
+    "title": "10. Sequela (late effects).",
+    "slug": "mc-icd-10-cm-official-guidelines-9-sequela-late-effects",
+    "bodyMd": "",
+    "answerMd": "Code the **condition/nature of the sequela first**, then the **sequela code** (7th character `S` where applicable). The late effect is coded, not the original acute injury.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7e6fc146",
+    "topicId": "top_mc_f6c30a79",
+    "title": "11. \"Code also\" note.",
+    "slug": "mc-icd-10-cm-official-guidelines-10-code-also-note",
+    "bodyMd": "",
+    "answerMd": "Tells you two codes **may be required**; sequencing depends on the circumstances of the encounter.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6a5c7805",
+    "topicId": "top_mc_f6c30a79",
+    "title": "12. Level of specificity.",
+    "slug": "mc-icd-10-cm-official-guidelines-11-level-of-specificity",
+    "bodyMd": "",
+    "answerMd": "Always assign the **most specific** code available (full number of required characters). An unspecified code is only acceptable when documentation truly doesn't support more detail.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_26f2f0a7",
+    "topicId": "top_mc_f6c30a79",
+    "title": "13. Documentation & provider query.",
+    "slug": "mc-icd-10-cm-official-guidelines-12-documentation-and-provider-query",
+    "bodyMd": "",
+    "answerMd": "If documentation is **ambiguous, conflicting, or incomplete**, you must **query the provider** — never assume.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_07eb39e0",
+    "topicId": "top_mc_f6c30a79",
+    "title": "14. Who publishes the ICD-10-CM Official Guidelines?",
+    "slug": "mc-icd-10-cm-official-guidelines-g1-who-publishes-the-icd-10-cm-official-guidelines",
+    "bodyMd": "",
+    "answerMd": "The **CDC/NCHS** and **CMS**, approved by the four Cooperating Parties: **NCHS, CMS, AHA, AHIMA**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_92818280",
+    "topicId": "top_mc_f6c30a79",
+    "title": "15. How many sections do the guidelines have?",
+    "slug": "mc-icd-10-cm-official-guidelines-g2-how-many-sections-do-the-guidelines-have",
+    "bodyMd": "",
+    "answerMd": "**Four:** (I) Conventions & general/chapter rules, (II) Principal diagnosis, (III) Additional diagnoses, (IV) Outpatient guidelines.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9428358e",
+    "topicId": "top_mc_f6c30a79",
+    "title": "16. Which section matters most for outpatient/BPO coders?",
+    "slug": "mc-icd-10-cm-official-guidelines-g3-which-section-matters-most-for-outpatient-bpo-code",
+    "bodyMd": "",
+    "answerMd": "**Section IV** – outpatient diagnostic coding and reporting.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6f41ceae",
+    "topicId": "top_mc_f6c30a79",
+    "title": "17. What is the difference between NEC and NOS?",
+    "slug": "mc-icd-10-cm-official-guidelines-g4-what-is-the-difference-between-nec-and-nos",
+    "bodyMd": "",
+    "answerMd": "**NEC** = \"other specified\" (specific info but no exact code). **NOS** = \"unspecified\" (not enough info).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_865dd276",
+    "topicId": "top_mc_f6c30a79",
+    "title": "18. What does a \"Code first\" note mean?",
+    "slug": "mc-icd-10-cm-official-guidelines-g5-what-does-a-code-first-note-mean",
+    "bodyMd": "",
+    "answerMd": "Code the **underlying cause first**, then the current condition/manifestation.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_486770e0",
+    "topicId": "top_mc_f6c30a79",
+    "title": "19. What does \"Use additional code\" mean?",
+    "slug": "mc-icd-10-cm-official-guidelines-g6-what-does-use-additional-code-mean",
+    "bodyMd": "",
+    "answerMd": "Add a **second code** for a manifestation or related condition, after the main code.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_46cd7018",
+    "topicId": "top_mc_f6c30a79",
+    "title": "20. What is etiology/manifestation coding?",
+    "slug": "mc-icd-10-cm-official-guidelines-g7-what-is-etiology-manifestation-coding",
+    "bodyMd": "",
+    "answerMd": "Coding a disease (cause) **and** how it shows up (manifestation), in the correct order — cause first.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_870c3958",
+    "topicId": "top_mc_f6c30a79",
+    "title": "21. What does the convention \"with\" mean?",
+    "slug": "mc-icd-10-cm-official-guidelines-g8-what-does-the-convention-with-mean",
+    "bodyMd": "",
+    "answerMd": "It links two conditions as **related** in the Index, so you use the linked/combination code unless documentation states otherwise.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_b8db3abd",
+    "topicId": "top_mc_f6c30a79",
+    "title": "22. Can you code \"probable\" or \"suspected\" diagnoses in outpatient coding?",
+    "slug": "mc-icd-10-cm-official-guidelines-g9-can-you-code-probable-or-suspected-diagnoses-in-ou",
+    "bodyMd": "",
+    "answerMd": "**No.** Code the **symptoms** instead. (Inpatient allows uncertain diagnoses at discharge.)",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e41d08f1",
+    "topicId": "top_mc_f6c30a79",
+    "title": "23. How do you sequence acute and chronic forms of the same condition?",
+    "slug": "mc-icd-10-cm-official-guidelines-g10-how-do-you-sequence-acute-and-chronic-forms-of-the",
+    "bodyMd": "",
+    "answerMd": "Code **both**; sequence the **acute** form **first**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a5da03f5",
+    "topicId": "top_mc_f6c30a79",
+    "title": "24. What is the \"first-listed diagnosis\"?",
+    "slug": "mc-icd-10-cm-official-guidelines-g11-what-is-the-first-listed-diagnosis",
+    "bodyMd": "",
+    "answerMd": "In outpatient coding, the **main reason** for the encounter (there's no \"principal diagnosis\" in outpatient).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_4e3335d1",
+    "topicId": "top_mc_f6c30a79",
+    "title": "25. What is the rule on specificity?",
+    "slug": "mc-icd-10-cm-official-guidelines-g12-what-is-the-rule-on-specificity",
+    "bodyMd": "",
+    "answerMd": "Always use the **most specific** valid code; use unspecified only when documentation truly lacks detail.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_02f406c6",
+    "topicId": "top_mc_f6c30a79",
+    "title": "26. What do brackets [ ] and parentheses ( ) mean?",
+    "slug": "mc-icd-10-cm-official-guidelines-g13-what-do-brackets-and-parentheses-mean",
+    "bodyMd": "",
+    "answerMd": "Brackets = synonyms/alternate terms (or manifestation codes in Tabular). Parentheses = **nonessential modifiers** (extra words that don't change the code).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7a4720c3",
+    "topicId": "top_mc_f6c30a79",
+    "title": "27. When must you query the provider?",
+    "slug": "mc-icd-10-cm-official-guidelines-g14-when-must-you-query-the-provider",
+    "bodyMd": "",
+    "answerMd": "When documentation is **unclear, conflicting, or incomplete**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_04272615",
+    "topicId": "top_mc_f6c30a79",
+    "title": "28. Are the guidelines updated? How often?",
+    "slug": "mc-icd-10-cm-official-guidelines-g15-are-the-guidelines-updated-how-often",
+    "bodyMd": "",
+    "answerMd": "**Yes — annually** (US fiscal year, effective **October 1**). Coders must use the current year's guidelines and codes.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_0a8da0ea",
+    "topicId": "top_mc_8b579435",
+    "title": "01. CPT Coding — Overview",
+    "slug": "mc-cpt-coding-overview",
+    "bodyMd": "",
+    "answerMd": "**CPT** = **Current Procedural Terminology**, owned by the **AMA**. It describes **what the provider did** – procedures, surgeries, tests, and visits. CPT codes are **5 characters** (mostly 5-digit numeric; Category II/III have a trailing letter).\n\n> **Copyright note:** CPT descriptions are AMA copyrighted. These notes explain concepts **in our own words** and do not reproduce official descriptors.\n\n### CPT Categories\n\n- **Category I:** Main procedure/service codes (5-digit), grouped into sections:\n  - **Evaluation and Management (E/M)** – office visits, consultations, hospital visits.\n  - **Anesthesia**\n  - **Surgery**\n  - **Radiology** – X-ray, CT, MRI, ultrasound.\n  - **Pathology and Laboratory** – lab tests.\n  - **Medicine** – vaccines, dialysis, other services.\n- **Category II:** Optional **tracking/performance** codes (end in `F`).\n- **Category III:** **Temporary** codes for new/emerging technology (end in `T`).\n\n### CPT Modifiers\n\n- **Modifiers** are 2-character add-ons that give **extra detail** without changing the base code – e.g., that a procedure was **bilateral**, **repeated**, or **distinct** from another.\n- **Why used:** to explain special circumstances, prevent incorrect denials, and show that services were separate.\n\n### Bundling vs Unbundling\n\n- **Bundling:** Several related steps are included in **one** comprehensive code.\n- **Unbundling:** Wrongly billing those steps **separately** to get more money – this is **non-compliant** and can be fraud.\n\n### Basic Code-Selection Principles\n\n1. Read the full documentation.\n2. Identify the **main procedure/service**.\n3. Select the most **specific** CPT code that matches.\n4. Apply **modifiers** only when supported.\n5. Ensure the service is **medically necessary** and documented.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_1a269855",
+    "topicId": "top_mc_8b579435",
+    "title": "02. What does CPT stand for?",
+    "slug": "mc-cpt-coding-91-what-does-cpt-stand-for",
+    "bodyMd": "",
+    "answerMd": "Current Procedural Terminology.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_d7f4f8b4",
+    "topicId": "top_mc_8b579435",
+    "title": "03. Main categories of CPT codes?",
+    "slug": "mc-cpt-coding-92-main-categories-of-cpt-codes",
+    "bodyMd": "",
+    "answerMd": "Category I, II, and III.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e861bb0d",
+    "topicId": "top_mc_8b579435",
+    "title": "04. What is a CPT modifier?",
+    "slug": "mc-cpt-coding-93-what-is-a-cpt-modifier",
+    "bodyMd": "",
+    "answerMd": "A 2-character add-on giving extra detail about a service.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e0018d2f",
+    "topicId": "top_mc_8b579435",
+    "title": "05. Why are modifiers used?",
+    "slug": "mc-cpt-coding-94-why-are-modifiers-used",
+    "bodyMd": "",
+    "answerMd": "To describe special circumstances and avoid incorrect denials.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6d757e57",
+    "topicId": "top_mc_8b579435",
+    "title": "06. What are the Category I sections?",
+    "slug": "mc-cpt-coding-95-what-are-the-category-i-sections",
+    "bodyMd": "",
+    "answerMd": "E/M, Anesthesia, Surgery, Radiology, Pathology/Lab, Medicine.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_beb0553d",
+    "topicId": "top_mc_8b579435",
+    "title": "07. What are Category II codes?",
+    "slug": "mc-cpt-coding-96-what-are-category-ii-codes",
+    "bodyMd": "",
+    "answerMd": "Optional performance-tracking codes (end in F).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_b780c6ce",
+    "topicId": "top_mc_8b579435",
+    "title": "08. What are Category III codes?",
+    "slug": "mc-cpt-coding-97-what-are-category-iii-codes",
+    "bodyMd": "",
+    "answerMd": "Temporary codes for new technology (end in T).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_abdd51b3",
+    "topicId": "top_mc_8b579435",
+    "title": "09. What is bundling?",
+    "slug": "mc-cpt-coding-98-what-is-bundling",
+    "bodyMd": "",
+    "answerMd": "Combining related steps into one code.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_48cc5ab0",
+    "topicId": "top_mc_8b579435",
+    "title": "10. What is unbundling?",
+    "slug": "mc-cpt-coding-99-what-is-unbundling",
+    "bodyMd": "",
+    "answerMd": "Improperly billing bundled steps separately (non-compliant).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a64e9467",
+    "topicId": "top_mc_8b579435",
+    "title": "11. Difference between a procedure and a diagnosis?",
+    "slug": "mc-cpt-coding-100-difference-between-a-procedure-and-a-diagnosis",
+    "bodyMd": "",
+    "answerMd": "Procedure = what was **done** (CPT); diagnosis = what is **wrong** (ICD-10-CM).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_55678225",
+    "topicId": "top_mc_8b579435",
+    "title": "12. Why select the correct procedure code?",
+    "slug": "mc-cpt-coding-101-why-select-the-correct-procedure-code",
+    "bodyMd": "",
+    "answerMd": "For correct payment and compliance; wrong codes cause denials or audits.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7eca5b6b",
+    "topicId": "top_mc_8b579435",
+    "title": "13. How many characters is a CPT code?",
+    "slug": "mc-cpt-coding-102-how-many-characters-is-a-cpt-code",
+    "bodyMd": "",
+    "answerMd": "**5**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7c4fcb86",
+    "topicId": "top_mc_8b579435",
+    "title": "14. What is the E/M section?",
+    "slug": "mc-cpt-coding-103-what-is-the-e-m-section",
+    "bodyMd": "",
+    "answerMd": "Codes for evaluation and management visits (office, hospital, consults).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_1d4c1fbc",
+    "topicId": "top_mc_8b579435",
+    "title": "15. What is medical necessity in CPT?",
+    "slug": "mc-cpt-coding-104-what-is-medical-necessity-in-cpt",
+    "bodyMd": "",
+    "answerMd": "The service must be **reasonable and necessary** for the diagnosis.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_89e6bf16",
+    "topicId": "top_mc_8b579435",
+    "title": "16. Can modifiers be used without documentation?",
+    "slug": "mc-cpt-coding-105-can-modifiers-be-used-without-documentation",
+    "bodyMd": "",
+    "answerMd": "No – modifiers must be **supported** by the record.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a6cd5d02",
+    "topicId": "top_mc_8938fd4f",
+    "title": "01. HCPCS Coding — Overview",
+    "slug": "mc-hcpcs-coding-overview",
+    "bodyMd": "",
+    "answerMd": "**HCPCS** = **Healthcare Common Procedure Coding System** (maintained by **CMS**). It has two levels:\n\n- **Level I = CPT** (the AMA procedure codes above).\n- **Level II = alphanumeric codes** (start with a letter A–V) for items **not in CPT**:\n  - **Durable medical equipment (DME)** – wheelchairs, walkers, oxygen equipment.\n  - **Medical supplies** – dressings, orthotics.\n  - **Ambulance services.**\n  - **Certain drugs** (injectables) and other services.\n\n### CPT vs HCPCS Level II\n\n- **CPT (Level I):** physician procedures/services.\n- **HCPCS Level II:** supplies, equipment, drugs, transportation – things CPT doesn't cover.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e88fdf10",
+    "topicId": "top_mc_8938fd4f",
+    "title": "02. What does HCPCS stand for?",
+    "slug": "mc-hcpcs-coding-106-what-does-hcpcs-stand-for",
+    "bodyMd": "",
+    "answerMd": "Healthcare Common Procedure Coding System.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_ecc09f3b",
+    "topicId": "top_mc_8938fd4f",
+    "title": "03. What are the levels of HCPCS?",
+    "slug": "mc-hcpcs-coding-107-what-are-the-levels-of-hcpcs",
+    "bodyMd": "",
+    "answerMd": "Level I (CPT) and Level II (alphanumeric).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_98973b52",
+    "topicId": "top_mc_8938fd4f",
+    "title": "04. What does HCPCS Level II cover?",
+    "slug": "mc-hcpcs-coding-108-what-does-hcpcs-level-ii-cover",
+    "bodyMd": "",
+    "answerMd": "Supplies, DME, drugs, ambulance, and other non-CPT services.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e228bad9",
+    "topicId": "top_mc_8938fd4f",
+    "title": "05. What is DME?",
+    "slug": "mc-hcpcs-coding-109-what-is-dme",
+    "bodyMd": "",
+    "answerMd": "Durable Medical Equipment – reusable items like wheelchairs and oxygen equipment.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_07a81bfa",
+    "topicId": "top_mc_8938fd4f",
+    "title": "06. Give examples of Level II items.",
+    "slug": "mc-hcpcs-coding-110-give-examples-of-level-ii-items",
+    "bodyMd": "",
+    "answerMd": "Wheelchairs, walkers, dressings, injectable drugs, ambulance transport.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_da1cc22d",
+    "topicId": "top_mc_8938fd4f",
+    "title": "07. Difference between CPT and HCPCS Level II?",
+    "slug": "mc-hcpcs-coding-111-difference-between-cpt-and-hcpcs-level-ii",
+    "bodyMd": "",
+    "answerMd": "CPT = physician procedures; Level II = supplies/equipment/drugs/transport.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_189c0e62",
+    "topicId": "top_mc_8938fd4f",
+    "title": "08. Who maintains HCPCS Level II?",
+    "slug": "mc-hcpcs-coding-112-who-maintains-hcpcs-level-ii",
+    "bodyMd": "",
+    "answerMd": "**CMS**.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9aab5cff",
+    "topicId": "top_mc_8938fd4f",
+    "title": "09. How do HCPCS Level II codes start?",
+    "slug": "mc-hcpcs-coding-113-how-do-hcpcs-level-ii-codes-start",
+    "bodyMd": "",
+    "answerMd": "With a **letter** (A–V) followed by digits.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_baa2ba3d",
+    "topicId": "top_mc_8938fd4f",
+    "title": "10. Are ambulance services coded in CPT or HCPCS?",
+    "slug": "mc-hcpcs-coding-114-are-ambulance-services-coded-in-cpt-or-hcpcs",
+    "bodyMd": "",
+    "answerMd": "**HCPCS Level II.**",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6143d352",
+    "topicId": "top_mc_8938fd4f",
+    "title": "11. Are drugs ever coded in HCPCS?",
+    "slug": "mc-hcpcs-coding-115-are-drugs-ever-coded-in-hcpcs",
+    "bodyMd": "",
+    "answerMd": "Yes – certain injectable drugs use Level II codes.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_02bb330a",
+    "topicId": "top_mc_933ee081",
+    "title": "01. Practical Coding Scenarios — Overview",
+    "slug": "mc-practical-coding-scenarios-overview",
+    "bodyMd": "",
+    "answerMd": "> **Golden rule:** Never assign a definitive code when documentation is **insufficient or unclear**. The correct action is usually to **query the provider** or follow the official guideline — not to guess.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_e75f29a1",
+    "topicId": "top_mc_933ee081",
+    "title": "02. Headache, no diagnosis",
+    "slug": "mc-practical-coding-scenarios-s1-headache-no-diagnosis",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Notes say \"patient reports headache\"; no cause confirmed.\n_Question:_ How do you code this?\n_Reasoning:_ No confirmed diagnosis, so code the **symptom** (headache).\n_Next step:_ Assign the symptom code; do not assume a cause.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_4d59fe36",
+    "topicId": "top_mc_933ee081",
+    "title": "03. Unclear physician documentation",
+    "slug": "mc-practical-coding-scenarios-s2-unclear-physician-documentation",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ The diagnosis is written ambiguously.\n_Reasoning:_ Coders cannot guess clinical intent.\n_Next step:_ **Query the provider** for clarification before coding.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7e0761c3",
+    "topicId": "top_mc_933ee081",
+    "title": "04. Missing information",
+    "slug": "mc-practical-coding-scenarios-s3-missing-information",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Laterality (right/left) is required but not documented.\n_Reasoning:_ Can't assume the side.\n_Next step:_ Query the provider; code the unspecified option only if a query isn't possible and guidelines allow.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_db633fc4",
+    "topicId": "top_mc_933ee081",
+    "title": "05. Conflicting information",
+    "slug": "mc-practical-coding-scenarios-s4-conflicting-information",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ The record lists two different diagnoses in different places.\n_Reasoning:_ Conflicts must be resolved by the provider.\n_Next step:_ Query the provider to confirm the correct diagnosis.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_ddee3621",
+    "topicId": "top_mc_933ee081",
+    "title": "06. Acute vs chronic",
+    "slug": "mc-practical-coding-scenarios-s5-acute-vs-chronic",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Documentation says \"acute on chronic bronchitis.\"\n_Reasoning:_ Both may be coded; sequencing follows guidelines (acute often first).\n_Next step:_ Code both per guidelines and verify in the Tabular List.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5e449538",
+    "topicId": "top_mc_933ee081",
+    "title": "07. Multiple diagnoses",
+    "slug": "mc-practical-coding-scenarios-s6-multiple-diagnoses",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Several conditions documented.\n_Reasoning:_ The **main reason** for the visit is primary; others are secondary.\n_Next step:_ Sequence the primary first, then secondaries.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3eb975db",
+    "topicId": "top_mc_933ee081",
+    "title": "08. Combination code available",
+    "slug": "mc-practical-coding-scenarios-s7-combination-code-available",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ A diagnosis plus a related complication is documented.\n_Reasoning:_ A single **combination code** may capture both.\n_Next step:_ Use the combination code if the index/tabular supports it.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f2b611e7",
+    "topicId": "top_mc_933ee081",
+    "title": "09. Laterality documented",
+    "slug": "mc-practical-coding-scenarios-s8-laterality-documented",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ \"Fracture of right wrist.\"\n_Reasoning:_ Choose the **right-sided** code.\n_Next step:_ Select the laterality-specific code and verify.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_70bd465b",
+    "topicId": "top_mc_933ee081",
+    "title": "10. Encounter character needed",
+    "slug": "mc-practical-coding-scenarios-s9-encounter-character-needed",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Injury code requires a 7th character; it's the first active treatment.\n_Reasoning:_ Use the **initial encounter** character (often `A`).\n_Next step:_ Confirm the category's required 7th-character values.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_bcc9290a",
+    "topicId": "top_mc_933ee081",
+    "title": "11. Guideline conflict",
+    "slug": "mc-practical-coding-scenarios-s10-guideline-conflict",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Two guidelines seem to apply.\n_Reasoning:_ Official guidelines have a hierarchy.\n_Next step:_ Follow the **ICD-10-CM Official Guidelines** order of priority.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7ef657cb",
+    "topicId": "top_mc_933ee081",
+    "title": "12. Possible upcoding",
+    "slug": "mc-practical-coding-scenarios-s11-possible-upcoding",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ A code suggests a more severe condition than documented.\n_Reasoning:_ Coding beyond documentation is **upcoding** (non-compliant).\n_Next step:_ Code only what is **supported**; query if unsure.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_1bb99cfd",
+    "topicId": "top_mc_933ee081",
+    "title": "13. Possible unbundling",
+    "slug": "mc-practical-coding-scenarios-s12-possible-unbundling",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Separate codes billed for steps that belong to one bundled procedure.\n_Reasoning:_ **Unbundling** is non-compliant.\n_Next step:_ Use the correct comprehensive/bundled code.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_593fc001",
+    "topicId": "top_mc_933ee081",
+    "title": "14. Missing supporting documentation",
+    "slug": "mc-practical-coding-scenarios-s13-missing-supporting-documentation",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ A procedure is billed but not documented.\n_Reasoning:_ \"Not documented = not done.\"\n_Next step:_ Do not code it; request documentation.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_617d61ec",
+    "topicId": "top_mc_933ee081",
+    "title": "15. Provider clarification needed",
+    "slug": "mc-practical-coding-scenarios-s14-provider-clarification-needed",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ The diagnosis statement is incomplete.\n_Next step:_ Raise a **provider query** following facility policy.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_31aa2a17",
+    "topicId": "top_mc_933ee081",
+    "title": "16. Code verification",
+    "slug": "mc-practical-coding-scenarios-s15-code-verification",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ A code was found in the Index.\n_Next step:_ **Verify in the Tabular List** before finalizing.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3d0b0839",
+    "topicId": "top_mc_933ee081",
+    "title": "17. Symptom integral to a disease",
+    "slug": "mc-practical-coding-scenarios-s16-symptom-integral-to-a-disease",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ A symptom that is a normal part of a confirmed disease is documented.\n_Reasoning:_ Don't separately code symptoms that are **integral** to the confirmed condition.\n_Next step:_ Code the condition only.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6b36535e",
+    "topicId": "top_mc_933ee081",
+    "title": "18. Suspected/probable diagnosis (outpatient)",
+    "slug": "mc-practical-coding-scenarios-s17-suspected-probable-diagnosis-outpatient",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ \"Probable pneumonia.\"\n_Reasoning:_ In **outpatient** coding, do **not** code \"probable/suspected\" as confirmed.\n_Next step:_ Code the **symptoms** instead.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_39fe4468",
+    "topicId": "top_mc_933ee081",
+    "title": "19. Chronic condition managed long term",
+    "slug": "mc-practical-coding-scenarios-s18-chronic-condition-managed-long-term",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Diabetes documented as ongoing.\n_Reasoning:_ Chronic conditions are coded as long as they affect care.\n_Next step:_ Code the chronic condition; add related complications if documented.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_2cc06f3e",
+    "topicId": "top_mc_933ee081",
+    "title": "20. Two codes both seem correct",
+    "slug": "mc-practical-coding-scenarios-s19-two-codes-both-seem-correct",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Two codes appear appropriate.\n_Reasoning:_ Choose the **most specific** that matches documentation; follow Excludes notes.\n_Next step:_ Verify in Tabular List; query if still ambiguous.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_58af0dce",
+    "topicId": "top_mc_933ee081",
+    "title": "21. Follow-up visit after treatment",
+    "slug": "mc-practical-coding-scenarios-s20-follow-up-visit-after-treatment",
+    "bodyMd": "",
+    "answerMd": "_Situation:_ Patient returns for healing check of a fracture.\n_Reasoning:_ This is a **subsequent encounter**.\n_Next step:_ Use the subsequent-encounter 7th character (often `D`).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8b93c716",
+    "topicId": "top_mc_e671dac3",
+    "title": "01. Quality & Compliance — Overview",
+    "slug": "mc-quality-and-compliance-overview",
+    "bodyMd": "",
+    "answerMd": "- **Upcoding:** Assigning a code for a **more severe/expensive** service than documented. Illegal.\n- **Downcoding:** Assigning a **lower** code than documented (under-reporting). Causes revenue loss and inaccuracy.\n- **Overcoding:** Reporting **more codes** than supported.\n- **Undercoding:** Missing codes that **should** be reported.\n- **Medical necessity:** Services must be **reasonable and necessary** for the diagnosis; payers deny services that aren't.\n- **Coding audit:** A **review** of coded records for accuracy and compliance.\n- **Quality assurance (QA):** Ongoing checks to maintain **accuracy standards** (often 95%+).\n- **Claim denial:** Payer refuses payment (e.g., wrong code, missing info, no medical necessity).\n- **Patient confidentiality:** Protecting personal health information (**PHI**).\n- **HIPAA:** US law (**Health Insurance Portability and Accountability Act**) that protects patient data and privacy.\n- **Compliance/ethics:** Always code to **documentation**, follow official guidelines, never falsify.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9537318c",
+    "topicId": "top_mc_e671dac3",
+    "title": "02. What is upcoding?",
+    "slug": "mc-quality-and-compliance-116-what-is-upcoding",
+    "bodyMd": "",
+    "answerMd": "Coding a more severe/expensive service than documented (fraud).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a8e14593",
+    "topicId": "top_mc_e671dac3",
+    "title": "03. What is downcoding?",
+    "slug": "mc-quality-and-compliance-117-what-is-downcoding",
+    "bodyMd": "",
+    "answerMd": "Coding a lower-level service than documented.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_4dc3dc64",
+    "topicId": "top_mc_e671dac3",
+    "title": "04. What is overcoding?",
+    "slug": "mc-quality-and-compliance-118-what-is-overcoding",
+    "bodyMd": "",
+    "answerMd": "Reporting more codes than supported.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_c658bce9",
+    "topicId": "top_mc_e671dac3",
+    "title": "05. What is undercoding?",
+    "slug": "mc-quality-and-compliance-119-what-is-undercoding",
+    "bodyMd": "",
+    "answerMd": "Failing to report codes that should be reported.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_bac46e8f",
+    "topicId": "top_mc_e671dac3",
+    "title": "06. What is medical necessity?",
+    "slug": "mc-quality-and-compliance-120-what-is-medical-necessity",
+    "bodyMd": "",
+    "answerMd": "The service must be reasonable and necessary for the condition.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_27722fa8",
+    "topicId": "top_mc_e671dac3",
+    "title": "07. What is a coding audit?",
+    "slug": "mc-quality-and-compliance-121-what-is-a-coding-audit",
+    "bodyMd": "",
+    "answerMd": "A review of codes for accuracy and compliance.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3db3d418",
+    "topicId": "top_mc_e671dac3",
+    "title": "08. Why is QA important?",
+    "slug": "mc-quality-and-compliance-122-why-is-qa-important",
+    "bodyMd": "",
+    "answerMd": "It maintains accuracy, prevents denials, and ensures compliance.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_cee4c8c0",
+    "topicId": "top_mc_e671dac3",
+    "title": "09. How do you avoid coding errors?",
+    "slug": "mc-quality-and-compliance-123-how-do-you-avoid-coding-errors",
+    "bodyMd": "",
+    "answerMd": "Read fully, follow guidelines, verify in Tabular List, query when unclear, stay updated.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5167aa65",
+    "topicId": "top_mc_e671dac3",
+    "title": "10. How do you maintain patient confidentiality?",
+    "slug": "mc-quality-and-compliance-124-how-do-you-maintain-patient-confidentiality",
+    "bodyMd": "",
+    "answerMd": "Follow **HIPAA**, access only what's needed, never share PHI.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_2efd7c34",
+    "topicId": "top_mc_e671dac3",
+    "title": "11. What is HIPAA?",
+    "slug": "mc-quality-and-compliance-125-what-is-hipaa",
+    "bodyMd": "",
+    "answerMd": "US privacy law protecting patient health information.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f9ef3ee2",
+    "topicId": "top_mc_e671dac3",
+    "title": "12. Difference between EHR and EMR?",
+    "slug": "mc-quality-and-compliance-126-difference-between-ehr-and-emr",
+    "bodyMd": "",
+    "answerMd": "See [Section 11](#11-important-differences-comparison-tables).",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8aab96ec",
+    "topicId": "top_mc_e671dac3",
+    "title": "13. What is a claim denial?",
+    "slug": "mc-quality-and-compliance-127-what-is-a-claim-denial",
+    "bodyMd": "",
+    "answerMd": "Payer's refusal to pay a claim.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_2d77eaff",
+    "topicId": "top_mc_e671dac3",
+    "title": "14. Role of a coder in preventing denials?",
+    "slug": "mc-quality-and-compliance-128-role-of-a-coder-in-preventing-denials",
+    "bodyMd": "",
+    "answerMd": "Accurate, specific, documentation-supported codes with medical necessity.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_aff7dfba",
+    "topicId": "top_mc_e671dac3",
+    "title": "15. Why follow official coding guidelines?",
+    "slug": "mc-quality-and-compliance-129-why-follow-official-coding-guidelines",
+    "bodyMd": "",
+    "answerMd": "For consistency, accuracy, and legal compliance.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_15d14c80",
+    "topicId": "top_mc_e671dac3",
+    "title": "16. How do you stay updated?",
+    "slug": "mc-quality-and-compliance-130-how-do-you-stay-updated",
+    "bodyMd": "",
+    "answerMd": "Follow annual **ICD-10-CM/CPT/HCPCS updates**, newsletters, CMS/AMA/CDC bulletins, and employer training.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_782083a2",
+    "topicId": "top_mc_3b4d329b",
+    "title": "01. Medical Records & Abbreviations — Overview",
+    "slug": "mc-medical-records-and-abbreviations-overview",
+    "bodyMd": "",
+    "answerMd": "### Record Concepts\n\n- **EHR (Electronic Health Record):** A **shareable**, comprehensive digital record across providers.\n- **EMR (Electronic Medical Record):** A **single clinic's** digital chart (less shareable).\n- **SOAP note:** **S**ubjective (patient says), **O**bjective (exam/tests), **A**ssessment (diagnosis), **P**lan (treatment).\n- **Chief complaint (CC):** The main reason the patient came.\n- **History of present illness (HPI):** Details about the current problem.\n- **Past medical history (PMH):** Previous illnesses/surgeries.\n- **Physical examination (PE):** The provider's exam findings.\n- **Assessment and plan (A/P):** Diagnosis and treatment plan.\n- **Discharge summary:** Summary at the end of a hospital stay.\n- **Physician documentation:** The source the coder relies on; must support every code.\n\n### Common Medical Abbreviations (40)\n\n| Abbr.    | Meaning                               | Abbr.       | Meaning                     |\n| -------- | ------------------------------------- | ----------- | --------------------------- |\n| **Dx**   | Diagnosis                             | **Tx**      | Treatment                   |\n| **Hx**   | History                               | **Sx**      | Symptoms/Surgery (context)  |\n| **Rx**   | Prescription                          | **Px**      | Prognosis                   |\n| **CC**   | Chief complaint                       | **HPI**     | History of present illness  |\n| **PMH**  | Past medical history                  | **ROS**     | Review of systems           |\n| **PE**   | Physical examination                  | **A/P**     | Assessment and plan         |\n| **BP**   | Blood pressure                        | **HR**      | Heart rate                  |\n| **RR**   | Respiratory rate                      | **Temp**    | Temperature                 |\n| **HTN**  | Hypertension                          | **DM**      | Diabetes mellitus           |\n| **MI**   | Myocardial infarction                 | **CHF**     | Congestive heart failure    |\n| **COPD** | Chronic obstructive pulmonary disease | **CAD**     | Coronary artery disease     |\n| **UTI**  | Urinary tract infection               | **URI**     | Upper respiratory infection |\n| **CA**   | Cancer/Carcinoma                      | **Fx**      | Fracture                    |\n| **CBC**  | Complete blood count                  | **BMP**     | Basic metabolic panel       |\n| **CT**   | Computed tomography                   | **MRI**     | Magnetic resonance imaging  |\n| **CXR**  | Chest X-ray                           | **ECG/EKG** | Electrocardiogram           |\n| **IV**   | Intravenous                           | **IM**      | Intramuscular               |\n| **PO**   | By mouth                              | **PRN**     | As needed                   |\n| **BID**  | Twice a day                           | **TID**     | Three times a day           |\n| **NPO**  | Nothing by mouth                      | **WNL**     | Within normal limits        |\n\n> **Caution:** Abbreviations must be read **in context**. Some are ambiguous (e.g., \"Sx\" can mean symptoms or surgery). If unclear, **query** rather than assume.\n\n---",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7af90fb1",
+    "topicId": "top_mc_4af090e9",
+    "title": "01. HR Interview Questions — Overview",
+    "slug": "mc-hr-interview-questions-overview",
+    "bodyMd": "",
+    "answerMd": "> Keep answers honest, professional, and specific to **you**. Do not claim certifications or experience you don't have.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_9c18c242",
+    "topicId": "top_mc_4af090e9",
+    "title": "02. Tell me about yourself.",
+    "slug": "mc-hr-interview-questions-1-tell-me-about-yourself",
+    "bodyMd": "",
+    "answerMd": "I'm a fresher with a background in [your education]. I'm interested in medical coding because it combines healthcare knowledge with analytical work. I've learned the basics of ICD-10-CM, CPT, and HCPCS, medical terminology, and anatomy, and I'm keen to apply these in a professional setting.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_7eb3838c",
+    "topicId": "top_mc_4af090e9",
+    "title": "03. Why do you want to become a medical coder?",
+    "slug": "mc-hr-interview-questions-2-why-do-you-want-to-become-a-medical-coder",
+    "bodyMd": "",
+    "answerMd": "I enjoy detail-oriented work and healthcare. Coding lets me contribute to patient care indirectly while building a stable, growing career.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_cae66133",
+    "topicId": "top_mc_4af090e9",
+    "title": "04. Why did you choose medical coding as a career?",
+    "slug": "mc-hr-interview-questions-3-why-did-you-choose-medical-coding-as-a-career",
+    "bodyMd": "",
+    "answerMd": "It has strong demand, clear growth paths, and lets me use medical knowledge without direct patient care. It also rewards accuracy, which suits me.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_18aa8449",
+    "topicId": "top_mc_4af090e9",
+    "title": "05. What do you know about our company?",
+    "slug": "mc-hr-interview-questions-4-what-do-you-know-about-our-company",
+    "bodyMd": "",
+    "answerMd": "You're a healthcare BPO working with US medical records, providing coding/billing services to US clients. You value accuracy, compliance, and quality.\"_ (Adapt to the specific company.)",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5405acb1",
+    "topicId": "top_mc_4af090e9",
+    "title": "06. What are your strengths and weaknesses?",
+    "slug": "mc-hr-interview-questions-5-what-are-your-strengths-and-weaknesses",
+    "bodyMd": "",
+    "answerMd": "Strengths: attention to detail, consistency, willingness to learn. Weakness: I'm still building speed, but my accuracy is strong and my speed is improving with practice.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_a45eba10",
+    "topicId": "top_mc_4af090e9",
+    "title": "07. Why should we hire you?",
+    "slug": "mc-hr-interview-questions-6-why-should-we-hire-you",
+    "bodyMd": "",
+    "answerMd": "I have solid fundamentals, I'm quick to learn guidelines, and I'm committed to accuracy and compliance — which is exactly what quality coding needs.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_395df706",
+    "topicId": "top_mc_4af090e9",
+    "title": "08. Are you comfortable working night shifts?",
+    "slug": "mc-hr-interview-questions-7-are-you-comfortable-working-night-shifts",
+    "bodyMd": "",
+    "answerMd": "Yes. I understand US clients require shift work, and I'm prepared for it.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_96e6e704",
+    "topicId": "top_mc_4af090e9",
+    "title": "09. Are you comfortable working under pressure?",
+    "slug": "mc-hr-interview-questions-8-are-you-comfortable-working-under-pressure",
+    "bodyMd": "",
+    "answerMd": "Yes. I stay organized and focus on accuracy first, which helps me meet targets without mistakes.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_601a358f",
+    "topicId": "top_mc_4af090e9",
+    "title": "10. How do you manage repetitive tasks?",
+    "slug": "mc-hr-interview-questions-9-how-do-you-manage-repetitive-tasks",
+    "bodyMd": "",
+    "answerMd": "I stay focused by maintaining a steady routine and taking short mental resets, while keeping accuracy constant.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_8542d883",
+    "topicId": "top_mc_4af090e9",
+    "title": "11. How do you handle mistakes?",
+    "slug": "mc-hr-interview-questions-10-how-do-you-handle-mistakes",
+    "bodyMd": "",
+    "answerMd": "I accept feedback, correct the error, understand the root cause, and make sure it doesn't repeat.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_6f4753f5",
+    "topicId": "top_mc_4af090e9",
+    "title": "12. Are you willing to learn new coding guidelines?",
+    "slug": "mc-hr-interview-questions-11-are-you-willing-to-learn-new-coding-guidelines",
+    "bodyMd": "",
+    "answerMd": "Absolutely. Guidelines update yearly, and staying current is part of the job.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_4e6b1416",
+    "topicId": "top_mc_4af090e9",
+    "title": "13. What are your short-term and long-term goals?",
+    "slug": "mc-hr-interview-questions-12-what-are-your-short-term-and-long-term-goals",
+    "bodyMd": "",
+    "answerMd": "Short term: become accurate and productive, and earn a coding certification (e.g., CPC). Long term: grow into a senior coder/auditor or QA role.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_4c4b4eb0",
+    "topicId": "top_mc_4af090e9",
+    "title": "14. Do you have any experience in medical coding?",
+    "slug": "mc-hr-interview-questions-13-do-you-have-any-experience-in-medical-coding",
+    "bodyMd": "",
+    "answerMd": "As a fresher, I don't have professional experience yet, but I've studied the fundamentals and I'm eager to apply and build them here.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_422c8907",
+    "topicId": "top_mc_4af090e9",
+    "title": "15. How will you contribute as a fresher?",
+    "slug": "mc-hr-interview-questions-14-how-will-you-contribute-as-a-fresher",
+    "bodyMd": "",
+    "answerMd": "With strong fundamentals, accuracy, and a fast learning curve. I'll follow guidelines closely and ask for clarification when needed.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_09385ccf",
+    "topicId": "top_mc_4af090e9",
+    "title": "16. Do you have any questions for the interviewer?",
+    "slug": "mc-hr-interview-questions-15-do-you-have-any-questions-for-the-interviewer",
+    "bodyMd": "",
+    "answerMd": "Yes — what does the training program look like, and how is coder accuracy measured here?",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_5e3ca345",
+    "topicId": "top_mc_4af090e9",
+    "title": "17. How do you handle unclear documentation?",
+    "slug": "mc-hr-interview-questions-16-how-do-you-handle-unclear-documentation",
+    "bodyMd": "",
+    "answerMd": "I never guess. I raise a provider query or follow the facility's clarification process.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_3727abcf",
+    "topicId": "top_mc_4af090e9",
+    "title": "18. Why does patient confidentiality matter?",
+    "slug": "mc-hr-interview-questions-17-why-does-patient-confidentiality-matter",
+    "bodyMd": "",
+    "answerMd": "Patient data is protected by HIPAA. Protecting it is a legal and ethical duty and builds client trust.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_eee4c33e",
+    "topicId": "top_mc_4af090e9",
+    "title": "19. How will you learn our coding guidelines?",
+    "slug": "mc-hr-interview-questions-18-how-will-you-learn-our-coding-guidelines",
+    "bodyMd": "",
+    "answerMd": "Through company training, official guideline documents, and feedback from QA/seniors.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_45537695",
+    "topicId": "top_mc_4af090e9",
+    "title": "20. How do you maintain accuracy and speed together?",
+    "slug": "mc-hr-interview-questions-19-how-do-you-maintain-accuracy-and-speed-together",
+    "bodyMd": "",
+    "answerMd": "Accuracy first; speed grows with practice. I use checklists and verify codes in the Tabular List.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_19fe669d",
+    "topicId": "top_mc_4af090e9",
+    "title": "21. Where do you see yourself in 3 years?",
+    "slug": "mc-hr-interview-questions-20-where-do-you-see-yourself-in-3-years",
+    "bodyMd": "",
+    "answerMd": "As a certified, reliable coder trusted with complex cases, moving toward QA or specialty coding.",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_855bb84c",
+    "topicId": "top_mc_c53e81ad",
+    "title": "01. Key Differences (Tables) — Overview",
+    "slug": "mc-key-differences-tables-overview",
+    "bodyMd": "",
+    "answerMd": "### Medical Coding vs Medical Billing\n\n| Aspect | Medical Coding                 | Medical Billing                              |\n| ------ | ------------------------------ | -------------------------------------------- |\n| Work   | Turns documentation into codes | Turns codes into claims and collects payment |\n| Output | ICD-10-CM/CPT/HCPCS codes      | Claims, payments, follow-ups                 |\n| Order  | First                          | After coding                                 |\n\n### ICD-10-CM vs CPT vs HCPCS\n\n| Feature    | ICD-10-CM          | CPT                      | HCPCS Level II           |\n| ---------- | ------------------ | ------------------------ | ------------------------ |\n| Describes  | Diagnosis (why)    | Procedure/service (what) | Supplies/equipment/drugs |\n| Owner      | CDC/NCHS           | AMA                      | CMS                      |\n| Characters | 3–7 (alphanumeric) | 5                        | Letter + 4 digits        |\n\n### Anatomy vs Physiology\n\n| Anatomy              | Physiology        |\n| -------------------- | ----------------- |\n| Body **structure**   | Body **function** |\n| What/where parts are | How parts work    |\n\n### Signs vs Symptoms\n\n| Signs                                      | Symptoms                                 |\n| ------------------------------------------ | ---------------------------------------- |\n| **Observed** by others (e.g., fever, rash) | **Felt** by patient (e.g., pain, nausea) |\n\n### Acute vs Chronic\n\n| Acute              | Chronic               |\n| ------------------ | --------------------- |\n| Sudden, short-term | Long-lasting, ongoing |\n\n### Benign vs Malignant\n\n| Benign                        | Malignant                           |\n| ----------------------------- | ----------------------------------- |\n| Non-cancerous, doesn't spread | Cancerous, can spread (metastasize) |\n\n### EHR vs EMR\n\n| EHR                        | EMR                             |\n| -------------------------- | ------------------------------- |\n| Shareable across providers | Single practice's digital chart |\n| Broader, comprehensive     | Narrower scope                  |\n\n### Upcoding vs Downcoding\n\n| Upcoding                    | Downcoding                   |\n| --------------------------- | ---------------------------- |\n| Higher code than documented | Lower code than documented   |\n| Over-reports (fraud)        | Under-reports (revenue loss) |\n\n### Excludes1 vs Excludes2\n\n| Excludes1           | Excludes2                         |\n| ------------------- | --------------------------------- |\n| \"NOT coded here\"    | \"Not included here\"               |\n| Never code together | May code together if both present |\n\n### Initial vs Subsequent vs Sequela\n\n| Initial (A)      | Subsequent (D)   | Sequela (S)               |\n| ---------------- | ---------------- | ------------------------- |\n| Active treatment | Healing/recovery | Late effect after healing |\n\n---",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "q_mc_f2b7f192",
+    "topicId": "top_mc_3045ebe1",
+    "title": "01. Quick Revision Notes — Overview",
+    "slug": "mc-quick-revision-notes-overview",
+    "bodyMd": "",
+    "answerMd": "### Must-Know Definitions\n\n- **Medical coding:** documentation → standard codes.\n- **ICD-10-CM:** diagnosis (3–7 chars, CDC/NCHS).\n- **CPT:** procedures (5 chars, AMA).\n- **HCPCS Level II:** supplies/DME/drugs (CMS).\n- **HIPAA:** US patient-privacy law.\n\n### Prefixes/Suffixes to Memorize\n\n- **hypo-** low, **hyper-** high, **tachy-** fast, **brady-** slow, **peri-** around, **dys-** difficult.\n- **-itis** inflammation, **-ectomy** removal, **-ology** study, **-emia** blood, **-oma** tumor, **-pathy** disease.\n\n### Key Differences to Memorize\n\n- Coding vs billing; ICD vs CPT vs HCPCS; signs vs symptoms; acute vs chronic; benign vs malignant; Excludes1 vs Excludes2; initial vs subsequent vs sequela; upcoding vs downcoding; EHR vs EMR.\n\n### Coding Workflow (quick)\n\n1. Read documentation → 2. Index lookup → 3. Verify in Tabular List → 4. Assign code(s) → 5. Sequence correctly → 6. Pass to billing.\n\n### Documentation Rules\n\n- Code only what is **documented**.\n- \"**Not documented = not done.**\"\n- **Query** the provider when unclear; never guess.\n- Outpatient: don't code \"probable/suspected\" as confirmed.\n\n### Important Abbreviations\n\nDx, Tx, Hx, Rx, CC, HPI, PMH, PE, A/P, HTN, DM, MI, COPD, UTI, Fx, CBC, CT, MRI, IV, PRN, BID, NPO, WNL.\n\n### 25 Must-Remember Interview Questions\n\n1. What is medical coding? 2. Coding vs billing? 3. What is ICD-10-CM? 4. What is CPT? 5. What is HCPCS?\n2. ICD-10-CM code length? 7. CPT code length? 8. Index vs Tabular? 9. Excludes1 vs Excludes2? 10. What is a combination code?\n3. Laterality? 12. 7th character / encounter types? 13. Primary vs secondary diagnosis? 14. When to code symptoms? 15. What is a modifier?\n4. Bundling vs unbundling? 17. HCPCS Level II examples? 18. Upcoding vs downcoding? 19. Medical necessity? 20. What is HIPAA?\n5. EHR vs EMR? 22. Handling unclear documentation? 23. Acute vs chronic? 24. Benign vs malignant? 25. Why is accurate documentation important?\n\n### One-Day Interview Prep Checklist\n\n- [ ] Revise definitions of coding, billing, ICD-10-CM, CPT, HCPCS.\n- [ ] Memorize common prefixes/suffixes and 20+ abbreviations.\n- [ ] Review the 11 body systems and their functions.\n- [ ] Practice \"code the symptom / query provider\" scenario logic.\n- [ ] Review Excludes1 vs Excludes2 and encounter characters.\n- [ ] Prepare answers to the 25 must-remember questions aloud.\n- [ ] Prepare HR answers (about yourself, strengths, night shifts, goals).\n- [ ] Prepare 1–2 questions to ask the interviewer.\n\n---",
+    "difficulty": "Easy",
+    "tags": [
+      "medical-coding",
+      "notes"
+    ],
+    "isPremium": false,
+    "status": "Published",
+    "views": 0,
+    "createdAt": "2026-10-16T08:08:20.055Z",
+    "updatedAt": "2026-10-16T08:08:20.055Z"
   }
 ]

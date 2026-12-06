@@ -5,7 +5,9 @@
     "role": "Admin",
     "avatarUrl": "",
     "id": "u_0d2d2975",
-    "createdAt": "2026-09-06T03:43:12.470Z"
+    "createdAt": "2026-09-06T03:43:12.470Z",
+    "passwordHash": "6474bdf79c24bad24d096d15247ebd9e:bc3ed0844aaa2b0c192a551557439392dcf9a662585478e10334895075b0b75f4c40467d143f0d93ac4dcfd632fad692bed520276f36fd8e70d9863f1a5c6479",
+    "lastLoginAt": "2026-11-03T14:53:06.371Z"
   },
   {
     "name": "Sample Learner",
@@ -13,7 +15,8 @@
     "role": "Learner",
     "avatarUrl": "",
     "id": "u_eb0cc20b",
-    "createdAt": "2026-09-06T03:43:12.516Z"
+    "createdAt": "2026-09-06T03:43:12.516Z",
+    "passwordHash": "fb4c4b2cf289791ac7c57ba9f500d2c4:1d0421f16e64bc28c64d2bbea4ca80e54b8e91a05cb6d01996278ce1c3f01ee494762b0dc3ec75724ee979ff50b9a6ee6971f4f26f6cc8d3448f57e4ed457703"
   },
   {
     "name": "Sample Pro",
@@ -21,6 +24,149 @@
     "role": "Pro",
     "avatarUrl": "",
     "id": "u_fc9bf87b",
-    "createdAt": "2026-09-06T03:43:12.539Z"
+    "createdAt": "2026-09-06T03:43:12.539Z",
+    "passwordHash": "2c724c69e9b7860f942af2f8275a7e8c:6a36f3e3ee95ac67e969b0fab8e80a4aa371a7a8b2f1ae19d03a81b4571a3b06bd1299713e90a51e14633e0f43334586d186864764e1cfad805d9f7ab9222f49"
+  },
+  {
+    "name": "rohit wazarkar",
+    "email": "rohitwazarkar18@gmail.com",
+    "role": "Learner",
+    "lastLoginAt": "2026-10-29T15:03:31.311Z",
+    "gender": "Male",
+    "qualification": "HighSchool",
+    "institute": "CDAC Mumbai",
+    "fieldOfStudy": "CS",
+    "graduationYear": 2024,
+    "currentStatus": "Working",
+    "experienceLevel": "Advanced",
+    "city": "mumbai",
+    "state": "mah",
+    "country": "india",
+    "domain": "it",
+    "subjects": [
+      "dotnet",
+      "dbms",
+      "dsa",
+      "genai-dev",
+      "logic-building",
+      "javascript",
+      "gen-ai-development",
+      "react-node"
+    ],
+    "interests": [
+      "tutorials",
+      "interview",
+      "mcq",
+      "resume"
+    ],
+    "agreedToTerms": true,
+    "marketingOptIn": true,
+    "emailVerified": true,
+    "heardFrom": "instagram",
+    "id": "u_7b934d65",
+    "createdAt": "2026-10-19T06:38:17.065Z",
+    "passwordHash": "07878f90107fd0350e5a3a51f1db600a:9a2864c5db63c4d1008529703a1dd302737a2212bd3fa88a333dfa4316495aba6c400ec31f0bf11091c03a86fc4527ed4d415bfa103e5b4c38e429cf71f99519"
+  },
+  {
+    "name": "Aarti Vaidya",
+    "email": "vaidyaaarti@gmail.com",
+    "role": "Learner",
+    "lastLoginAt": "2026-11-03T17:50:13.856Z",
+    "gender": "Female",
+    "qualification": "Masters",
+    "institute": "BAMU University",
+    "fieldOfStudy": "MSC Chrmistry",
+    "graduationYear": 2025,
+    "currentStatus": "Fresher",
+    "experienceLevel": "Beginner",
+    "city": "jalna",
+    "state": "maharshtra",
+    "country": "india",
+    "domain": "medical-coding",
+    "subjects": [
+      "medical-coding-prep"
+    ],
+    "interests": [
+      "interview",
+      "mcq",
+      "tutorials"
+    ],
+    "agreedToTerms": true,
+    "marketingOptIn": true,
+    "emailVerified": true,
+    "heardFrom": "instagram",
+    "id": "u_702770c8",
+    "createdAt": "2026-10-19T06:56:26.150Z",
+    "passwordHash": "5aeecbdb96e0ce3d43d42c0b4a1168b6:56700c74a654c0262a32cd024d3d5080e3b1b1a9c1271682f333833b540e47c57b4aff45a3e2934a7ab18f7e07377703abe15e3a20dbe82185de977c45957381"
+  },
+  {
+    "name": "Datta Ghodekar",
+    "email": "dattaghodekar@gmail.com",
+    "role": "Learner",
+    "lastLoginAt": "2026-10-19T09:58:27.310Z",
+    "gender": "Male",
+    "qualification": "Bachelors",
+    "institute": "SPPU University",
+    "fieldOfStudy": "CS",
+    "graduationYear": 2020,
+    "currentStatus": "Working",
+    "experienceLevel": "Advanced",
+    "city": "Daund",
+    "state": "Maharshtra",
+    "country": "ind",
+    "domain": "it",
+    "subjects": [
+      "genai-dev",
+      "gen-ai-development"
+    ],
+    "interests": [
+      "interview",
+      "tutorials"
+    ],
+    "agreedToTerms": true,
+    "marketingOptIn": true,
+    "emailVerified": true,
+    "heardFrom": "instagram",
+    "id": "u_f3c33ddb",
+    "createdAt": "2026-10-19T09:58:27.320Z",
+    "passwordHash": "993096e3ec5fc2a078ffd6e4424b7abf:d6eccd7cdc07f577baefd80b88761c029664d3138190c4f0dc9ab19469e00ebc85ed86aa49b1ca09c4b5a62141c594fdef0d21fa97dedce828574ed56753fbdb"
+  },
+  {
+    "name": "rohit wazarkar",
+    "email": "rohitwazarkar17899@gmail.com",
+    "role": "Learner",
+    "lastLoginAt": "2026-10-21T11:17:05.864Z",
+    "passwordHash": "ba381b24260723544fb2acf1ac5202b5:29f0a653568183565b9bfb89fb42b43d2378ee9fb4e14dcd1f8985ab5e1b08a140714d99bc3eb42936cef8397204cc1670face74544138ebefd6d1fce69698d3",
+    "gender": "Male",
+    "qualification": "Masters",
+    "institute": "SPPU University",
+    "fieldOfStudy": "CS",
+    "graduationYear": 2023,
+    "currentStatus": "Working",
+    "experienceLevel": "Beginner",
+    "city": "Aurangabad",
+    "state": "Maharashtra",
+    "country": "India",
+    "domain": "it",
+    "subjects": [
+      "dotnet",
+      "dbms",
+      "dsa",
+      "genai-dev",
+      "logic-building",
+      "javascript",
+      "gen-ai-development",
+      "react-node"
+    ],
+    "interests": [
+      "interview",
+      "mcq",
+      "tutorials"
+    ],
+    "agreedToTerms": true,
+    "marketingOptIn": true,
+    "emailVerified": true,
+    "id": "u_cb1b801b",
+    "createdAt": "2026-10-21T06:53:56.391Z"
   }
 ]

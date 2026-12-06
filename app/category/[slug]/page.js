@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { getCategoryBySlug } from "@/lib/queries";
+import { notFound, redirect } from "next/navigation";
+import { getCategoryBySlug, getDomainSlugForCategory } from "@/lib/queries";
+import { requireUser } from "@/lib/auth";
 import { LinkCard } from "@/components/Card";
 import { SITE } from "@/lib/site";
 
@@ -31,6 +32,18 @@ export default async function CategoryPage({ params }) {
   const category = await getCategoryBySlug(slug);
 
   if (!category) notFound();
+
+  // Must be logged in; also scope to the user's domain (a Medical Coding user
+  // can't open an IT subject and vice versa). Only enforced for interview-
+  // section subjects; other sections are open.
+  const user = await requireUser();
+  if (user?.domain) {
+    const catDomain = await getDomainSlugForCategory(category);
+    const isInterviewSubject = (category.sectionId ?? "sec_interview") === "sec_interview";
+    if (isInterviewSubject && catDomain && catDomain !== user.domain) {
+      redirect(`/interview/${user.domain}`);
+    }
+  }
 
   // Split topics into a "Practice Solved Queries" section (the SQL g1..g11
   // practice track, slug prefix "dbms-sql-g") and everything else. This keeps

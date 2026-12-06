@@ -8,6 +8,7 @@ import {
   CheckSquareIcon,
   GaugeIcon,
   PlayCircleIcon,
+  BookIcon,
   ArrowRightIcon,
 } from "./icons";
 
@@ -27,13 +28,12 @@ const FEATURES = [
   {
     key: "mcq",
     title: "MCQ Mock Tests",
-    description: "Timed multiple-choice tests to check your readiness.",
+    description: "Timed multiple-choice tests assigned to you. Take them here.",
     icon: CheckSquareIcon,
     tone: "violet",
     image: "/mcq_mock_test_card_image_for_website.jpg",
-    href: "/section/mcq",
+    href: "/exams",
     ready: true,
-    soon: true,
   },
   {
     key: "resume",
@@ -66,6 +66,15 @@ const FEATURES = [
     ready: true,
     soon: true,
   },
+  {
+    key: "learn",
+    title: "Course Materials",
+    description: "Open slide decks and PDFs by subject — starting with .NET. Study right in your browser.",
+    icon: BookIcon,
+    tone: "emerald",
+    href: "/learn",
+    ready: true,
+  },
 ];
 
 const TONES = {
@@ -76,7 +85,16 @@ const TONES = {
   rose: "bg-rose-100 text-rose-600 dark:bg-rose-950 dark:text-rose-400",
 };
 
-export function FeatureGrid() {
+// Which feature keys each "interest" (section slug) maps to. The signup
+// interests are section slugs; some map 1:1 to a feature card.
+const INTEREST_TO_FEATURE = {
+  interview: "interview",
+  mcq: "mcq",
+  resume: "resume",
+  tutorials: "tutorials",
+};
+
+export function FeatureGrid({ prefs }) {
   const router = useRouter();
   const toast = useToast();
 
@@ -92,19 +110,46 @@ export function FeatureGrid() {
     }
   };
 
+  // Personalize: pin features matching the user's interests to the front and
+  // flag them so we can show a "For you" badge. Everything stays visible.
+  const interests = prefs?.interests ?? [];
+  const pinnedKeys = new Set(
+    interests.map((slug) => INTEREST_TO_FEATURE[slug]).filter(Boolean)
+  );
+
+  const ordered = [...FEATURES]
+    .map((f, idx) => ({ f, idx }))
+    .sort((a, b) => {
+      const ap = pinnedKeys.has(a.f.key) ? 0 : 1;
+      const bp = pinnedKeys.has(b.f.key) ? 0 : 1;
+      if (ap !== bp) return ap - bp; // pinned first
+      return a.idx - b.idx; // otherwise keep original order
+    })
+    .map((x) => x.f);
+
   return (
     <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {FEATURES.map((f, i) => {
+      {ordered.map((f, i) => {
         const Icon = f.icon;
+        const forYou = pinnedKeys.has(f.key);
         return (
           <button
             key={f.key}
             type="button"
             onClick={() => handleClick(f)}
             style={{ animationDelay: `${i * 70}ms` }}
-            className="animate-in group relative flex flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 hover:shadow-lg hover:shadow-emerald-500/10 active:scale-[0.98] dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-emerald-700"
+            className={`animate-in group relative flex flex-col overflow-hidden rounded-2xl border bg-white text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 hover:shadow-lg hover:shadow-emerald-500/10 active:scale-[0.98] dark:bg-zinc-900 dark:hover:border-emerald-700 ${
+              forYou
+                ? "border-emerald-300 ring-1 ring-emerald-200 dark:border-emerald-800 dark:ring-emerald-900/50"
+                : "border-zinc-200 dark:border-zinc-800"
+            }`}
           >
-            {/* "Soon" ribbon for features whose content is still in progress */}
+            {/* "For you" badge for personalized picks; else "Soon" ribbon. */}
+            {forYou ? (
+              <span className="absolute left-3 top-3 z-10 inline-flex items-center gap-1 rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white shadow-sm">
+                For you
+              </span>
+            ) : null}
             {(f.soon || !f.ready) && (
               <span className="absolute right-3 top-3 z-10 rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-zinc-600 shadow-sm backdrop-blur dark:bg-zinc-900/80 dark:text-zinc-300">
                 Soon

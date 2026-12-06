@@ -4,6 +4,7 @@ import { AppShell } from "@/components/AppShell";
 import { Footer } from "@/components/Footer";
 import { ToastProvider } from "@/components/Toast";
 import { getNavTree, getNavTreeAllSections, getDomainsForSection, INTERVIEW_SECTION_ID } from "@/lib/queries";
+import { getCurrentUser } from "@/lib/auth";
 import { SITE, getSiteUrl } from "@/lib/site";
 
 const geistSans = Geist({
@@ -56,11 +57,22 @@ export const metadata = {
 export const dynamic = "force-dynamic";
 
 export default async function RootLayout({ children }) {
-  const [nav, navAll, domains] = await Promise.all([
+  const [nav, navAll, domains, user] = await Promise.all([
     getNavTree(),
     getNavTreeAllSections(),
     getDomainsForSection(INTERVIEW_SECTION_ID),
+    getCurrentUser(),
   ]);
+
+  // Only pass safe, serializable fields to the client shell.
+  const safeUser = user
+    ? {
+        id: user.id,
+        name: user.name,
+        email: user.email,
+        domain: user.domain ?? null,
+      }
+    : null;
 
   return (
     <html
@@ -69,7 +81,7 @@ export default async function RootLayout({ children }) {
     >
       <body className="min-h-full bg-zinc-50 text-zinc-900 dark:bg-black dark:text-zinc-100">
         <ToastProvider>
-          <AppShell nav={nav} navAll={navAll} domains={domains}>
+          <AppShell nav={nav} navAll={navAll} domains={domains} user={safeUser}>
             {children}
             <Footer />
           </AppShell>

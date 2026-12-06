@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getPracticeCategories } from "@/lib/queries";
+import { requireUser } from "@/lib/auth";
 import { ListIcon, HelpIcon, ArrowRightIcon, LayersIcon } from "@/components/icons";
 
 export const metadata = {
@@ -29,6 +30,7 @@ const CATEGORY_IMAGES = {
 };
 
 export default async function PracticePage() {
+  await requireUser();
   const categories = await getPracticeCategories();
 
   return (

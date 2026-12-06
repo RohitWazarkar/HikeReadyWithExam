@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getDomainBySlug, getCategoriesForDomain } from "@/lib/queries";
+import { requireUser } from "@/lib/auth";
 import { ListIcon, HelpIcon, ArrowRightIcon, LayersIcon, SparkleIcon } from "@/components/icons";
 
 export async function generateMetadata({ params }) {
@@ -28,9 +29,17 @@ const SUBJECT_IMAGES = {
 };
 
 export default async function DomainPage({ params }) {
+  const user = await requireUser();
+
   const { domain } = await params;
   const d = await getDomainBySlug(domain);
   if (!d) notFound();
+
+  // Scope to the logged-in user's domain: if a user has a domain and tries to
+  // open a different one, send them to their own.
+  if (user?.domain && user.domain !== d.slug) {
+    redirect(`/interview/${user.domain}`);
+  }
 
   const subjects = await getCategoriesForDomain(d.id);
 

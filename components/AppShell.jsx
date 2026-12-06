@@ -2,18 +2,20 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { SidebarContent } from "./Sidebar";
-import { MenuIcon, CloseIcon, MountainIcon } from "./icons";
+import { MenuIcon, CloseIcon, MountainIcon, UserIcon } from "./icons";
 import { SearchBar } from "./SearchBar";
 import { NavigationLoader } from "./NavigationLoader";
 import { ChatWidget } from "./ChatWidget";
+import { useToast } from "./Toast";
 
 const SIDEBAR_KEY = "hikeready:sidebar-open";
 
 // The interactive app shell: sticky header, a collapsible desktop sidebar, a
 // slide-in mobile drawer, and the page content area. Receives the nav tree from
 // the server layout so all data access stays on the server.
-export function AppShell({ nav, navAll, domains, children }) {
+export function AppShell({ nav, navAll, domains, user, children }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   // Desktop sidebar open/closed. Defaults to open; remembers the user's choice.
   const [desktopOpen, setDesktopOpen] = useState(true);
@@ -93,11 +95,9 @@ export function AppShell({ nav, navAll, domains, children }) {
             <SearchBar />
           </div>
 
-          {/* Right side */}
+          {/* Right side: auth controls */}
           <div className="flex shrink-0 items-center gap-2">
-            <span className="hidden rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700 md:inline-block dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-              Interview prep
-            </span>
+            <HeaderAuth user={user} />
           </div>
         </div>
       </header>
@@ -115,7 +115,7 @@ export function AppShell({ nav, navAll, domains, children }) {
         >
           {/* Fixed-width inner keeps content from reflowing while collapsing. */}
           <div className="h-full w-64 overflow-y-auto p-4">
-            <SidebarContent nav={nav} navAll={navAll} domains={domains} />
+            <SidebarContent nav={nav} navAll={navAll} domains={domains} userDomain={user?.domain ?? null} isAuthed={!!user} />
           </div>
         </aside>
 
@@ -151,10 +151,104 @@ export function AppShell({ nav, navAll, domains, children }) {
               </button>
             </div>
             <div className="flex-1 overflow-y-auto">
-              <SidebarContent nav={nav} navAll={navAll} domains={domains} onNavigate={closeMobile} />
+              <SidebarContent nav={nav} navAll={navAll} domains={domains} userDomain={user?.domain ?? null} isAuthed={!!user} onNavigate={closeMobile} />
             </div>
           </div>
         </div>
+      )}
+    </div>
+  );
+}
+
+// Header auth area: Login / Sign Up when logged out; a user chip with a logout
+// menu when logged in.
+function HeaderAuth({ user }) {
+  const router = useRouter();
+  const toast = useToast();
+  const [open, setOpen] = useState(false);
+  const [busy, setBusy] = useState(false);
+
+  async function logout() {
+    setBusy(true);
+    try {
+      await fetch("/api/auth/logout", { method: "POST" });
+      toast.success("Logged out", "See you soon!");
+      setOpen(false);
+      router.push("/");
+      router.refresh();
+    } catch {
+      toast.error("Couldn't log out", "Please try again.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (!user) {
+    return (
+      <div className="flex items-center gap-2">
+        <Link
+          href="/login"
+          className="rounded-lg px-3 py-1.5 text-sm font-medium text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-emerald-700 dark:text-zinc-300 dark:hover:bg-zinc-800 dark:hover:text-emerald-300"
+        >
+          Log in
+        </Link>
+        <Link
+          href="/signup"
+          className="rounded-lg bg-emerald-600 px-3.5 py-1.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-emerald-700 active:scale-95"
+        >
+          Sign up
+        </Link>
+      </div>
+    );
+  }
+
+  const firstName = (user.name || "").trim().split(/\s+/)[0] || "You";
+  const initial = firstName.charAt(0).toUpperCase();
+
+  return (
+    <div className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        className="flex items-center gap-2 rounded-full border border-zinc-200 py-1 pl-1 pr-3 text-sm font-medium text-zinc-700 transition-colors hover:border-emerald-300 hover:bg-emerald-50 dark:border-zinc-700 dark:text-zinc-200 dark:hover:border-emerald-800 dark:hover:bg-emerald-950/40"
+        aria-haspopup="menu"
+        aria-expanded={open}
+      >
+        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-emerald-600 text-xs font-bold text-white">
+          {initial}
+        </span>
+        <span className="hidden sm:inline">{firstName}</span>
+      </button>
+
+      {open && (
+        <>
+          {/* Click-away backdrop */}
+          <div className="fixed inset-0 z-40" onClick={() => setOpen(false)} aria-hidden="true" />
+          <div
+            role="menu"
+            className="absolute right-0 z-50 mt-2 w-56 overflow-hidden rounded-xl border border-zinc-200 bg-white shadow-lg dark:border-zinc-800 dark:bg-zinc-900"
+          >
+            <div className="border-b border-zinc-100 px-4 py-3 dark:border-zinc-800">
+              <p className="truncate text-sm font-semibold text-zinc-900 dark:text-white">{user.name}</p>
+              <p className="truncate text-xs text-zinc-500 dark:text-zinc-400">{user.email}</p>
+            </div>
+            <Link
+              href="/settings"
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 px-4 py-2.5 text-sm text-zinc-700 hover:bg-zinc-100 dark:text-zinc-200 dark:hover:bg-zinc-800"
+            >
+              <UserIcon className="h-4 w-4" /> Settings
+            </Link>
+            <button
+              type="button"
+              onClick={logout}
+              disabled={busy}
+              className="flex w-full items-center gap-2 px-4 py-2.5 text-left text-sm text-rose-600 hover:bg-rose-50 disabled:opacity-50 dark:text-rose-400 dark:hover:bg-rose-950/40"
+            >
+              {busy ? "Logging out…" : "Log out"}
+            </button>
+          </div>
+        </>
       )}
     </div>
   );

@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getSectionBySlug, getCategoriesForSection } from "@/lib/queries";
+import { requireUser } from "@/lib/auth";
 import { ListIcon, HelpIcon, ArrowRightIcon, LayersIcon, SparkleIcon } from "@/components/icons";
 
 export async function generateMetadata({ params }) {
@@ -30,7 +31,12 @@ const SUBJECT_IMAGES = {
 };
 
 export default async function SectionPage({ params }) {
+  await requireUser();
   const { slug } = await params;
+
+  // MCQ Mock Tests are delivered through the student exam engine ("My Exams").
+  if (slug === "mcq") redirect("/exams");
+
   const section = await getSectionBySlug(slug);
   if (!section) notFound();
 

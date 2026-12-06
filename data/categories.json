@@ -69,5 +69,14 @@
     "sectionId": "sec_tutorials",
     "id": "cat_420837a1",
     "createdAt": "2026-09-16T13:30:29.809Z"
+  },
+  {
+    "id": "cat_medcoding",
+    "name": "Medical Coding",
+    "slug": "medical-coding-prep",
+    "description": "Medical coding interview preparation for freshers — ICD-10-CM, CPT, HCPCS, anatomy, terminology, scenarios, compliance, and HR questions.",
+    "sectionId": "sec_interview",
+    "domainId": "dom_medical_coding",
+    "createdAt": "2026-10-16T08:07:22.055Z"
   }
 ]

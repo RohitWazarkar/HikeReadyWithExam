@@ -20,7 +20,10 @@
     "react-markdown": "^10.1.0",
     "rehype-highlight": "^7.0.2",
     "remark-gfm": "^4.0.1",
-    "resend": "^6.26.0"
+    "resend": "^6.26.0",
+    "three": "^0.134.0",
+    "vanta": "^0.5.24",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

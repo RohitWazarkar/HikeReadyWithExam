@@ -38,22 +38,10 @@ enum Difficulty {
   Hard
 }
 
-enum QuestionStatus {
-  Draft
-  Published
-  Archived
-}
-
 enum UserRole {
   Learner
   Pro
   Admin
-}
-
-enum ProgressState {
-  Solved
-  Attempted
-  ToReview
 }
 
 enum SubscriptionStatus {
@@ -70,138 +58,30 @@ enum PaymentStatus {
   Refunded
 }
 
-// ---------------------------------------------------------------------------
-// Content: Category -> Topic -> Question
-// ---------------------------------------------------------------------------
-model Category {
-  id          String   @id @default(cuid())
-  name        String   @unique
-  slug        String   @unique
-  description String?
-  createdAt   DateTime @default(now())
-
-  topics Topic[]
-
-  @@index([slug])
-}
-
-model Topic {
-  id         String   @id @default(cuid())
-  name       String
-  slug       String   @unique
-  createdAt  DateTime @default(now())
-
-  categoryId String
-  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
-
-  questions Question[]
-
-  @@index([categoryId])
-  @@index([slug])
-}
-
-model Question {
-  id         String         @id @default(cuid())
-  title      String
-  slug       String         @unique
-  bodyMd     String         @default("")
-  answerMd   String         @default("")
-  difficulty Difficulty     @default(Easy)
-  tags       String[]       @default([])
-  isPremium  Boolean        @default(false)
-  status     QuestionStatus @default(Draft)
-  views      Int            @default(0)
-  createdAt  DateTime       @default(now())
-  updatedAt  DateTime       @updatedAt
-
-  topicId String
-  topic   Topic  @relation(fields: [topicId], references: [id], onDelete: Cascade)
-
-  bookmarks Bookmark[]
-  progress  Progress[]
-  comments  Comment[]
-
-  @@index([topicId])
-  @@index([slug])
-  @@index([status])
-  @@index([difficulty])
-  // Common gating filter: published + premium/difficulty.
-  @@index([status, isPremium])
-}
+// NOTE: Category / Topic / Question (and Bookmark / Progress / Comment) were
+// removed from the DB — interview-prep content is served from JSON files
+// (see lib/db.js CONTENT_COLLECTIONS), so those tables were unused dead weight.
 
 // ---------------------------------------------------------------------------
 // Users & auth
 // ---------------------------------------------------------------------------
 model User {
-  id         String   @id @default(cuid())
+  id          String    @id @default(cuid())
   // Links to the Supabase Auth user (auth.users.id). Set on first login.
-  supabaseId String?  @unique
-  name       String
-  email      String   @unique
-  role       UserRole @default(Learner)
-  avatarUrl  String?
-  createdAt  DateTime @default(now())
+  supabaseId  String?   @unique
+  name        String
+  email       String    @unique
+  role        UserRole  @default(Learner)
+  avatarUrl   String?
+  createdAt   DateTime  @default(now())
   lastLoginAt DateTime?
 
-  bookmarks     Bookmark[]
-  progress      Progress[]
-  comments      Comment[]
   subscriptions Subscription[]
   payments      Payment[]
 
   @@index([email])
   @@index([role])
   @@index([supabaseId])
-}
-
-// ---------------------------------------------------------------------------
-// User activity
-// ---------------------------------------------------------------------------
-model Bookmark {
-  id         String   @id @default(cuid())
-  createdAt  DateTime @default(now())
-
-  userId     String
-  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  questionId String
-  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
-
-  // A user can bookmark a question only once.
-  @@unique([userId, questionId])
-  @@index([userId])
-  @@index([questionId])
-}
-
-model Progress {
-  id         String        @id @default(cuid())
-  state      ProgressState
-  createdAt  DateTime      @default(now())
-  updatedAt  DateTime      @updatedAt
-
-  userId     String
-  user       User          @relation(fields: [userId], references: [id], onDelete: Cascade)
-  questionId String
-  question   Question      @relation(fields: [questionId], references: [id], onDelete: Cascade)
-
-  // One progress row per user+question.
-  @@unique([userId, questionId])
-  @@index([userId])
-  @@index([questionId])
-  @@index([state])
-}
-
-model Comment {
-  id         String   @id @default(cuid())
-  body       String
-  createdAt  DateTime @default(now())
-
-  userId     String
-  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  questionId String
-  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
-
-  @@index([userId])
-  @@index([questionId])
 }
 
 // ---------------------------------------------------------------------------
@@ -255,4 +135,184 @@ model Payment {
   @@index([orderId])
   @@index([paymentId])
   @@index([status])
+}
+
+// ===========================================================================
+// ONLINE EXAMINATION MODULE  (additive — does not touch the models above)
+// ===========================================================================
+// Independent exam engine. All models are prefixed `Exam*` so they never
+// collide with the content `Question` model above.
+//
+// NOTE on user references: students/admins live in the JSON user store today,
+// so `studentId` / `createdBy` here are plain string ids (the JSON user id),
+// NOT Prisma relations. Existence/role is validated in server code. If users
+// move into Postgres later, these can become real relations in one migration.
+//
+// Correctness constraints that matter under concurrency (e.g. 30 students at
+// once) are enforced with @@unique below — see each model.
+
+enum ExamStatus {
+  Draft
+  Published
+  Closed
+}
+
+enum ExamAttemptStatus {
+  InProgress
+  Submitted
+  Expired
+}
+
+enum ExamResultsReleaseMode {
+  AfterSubmit // show result immediately after submission
+  AfterEnd // show result only after the exam's end time
+  Manual // admin releases results manually
+}
+
+// --- Question bank ---------------------------------------------------------
+model ExamQuestionBank {
+  id          String     @id @default(cuid())
+  text        String
+  subject     String?
+  topic       String?
+  difficulty  Difficulty @default(Easy)
+  explanation String? // shown only after submission / when review is enabled
+  status      String     @default("Active") // "Active" | "Archived"
+  createdBy   String // admin user id (JSON user store)
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  options   ExamOption[]
+  examLinks ExamQuestion[]
+
+  @@index([subject, topic])
+  @@index([difficulty])
+  @@index([status])
+}
+
+model ExamOption {
+  id        String  @id @default(cuid())
+  text      String
+  order     Int // 1..n display order
+  isCorrect Boolean @default(false) // NEVER exposed to students
+
+  questionId String
+  question   ExamQuestionBank @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  answers ExamStudentAnswer[]
+
+  @@index([questionId])
+}
+
+// --- Exam ------------------------------------------------------------------
+model Exam {
+  id                  String                 @id @default(cuid())
+  title               String
+  description         String?
+  instructions        String?
+  durationMinutes     Int
+  passingMarks        Int                    @default(0)
+  negativeMarking     Boolean                @default(false)
+  startAt             DateTime?
+  endAt               DateTime?
+  maxAttempts         Int                    @default(1)
+  randomizeQuestions  Boolean                @default(false)
+  randomizeOptions    Boolean                @default(false)
+  resultsReleaseMode  ExamResultsReleaseMode @default(AfterSubmit)
+  answerReviewEnabled Boolean                @default(true)
+  status              ExamStatus             @default(Draft)
+  createdBy           String // admin user id (JSON user store)
+  createdAt           DateTime               @default(now())
+  updatedAt           DateTime               @updatedAt
+
+  questions   ExamQuestion[]
+  assignments ExamAssignment[]
+  attempts    ExamAttempt[]
+
+  @@index([status])
+}
+
+// Join: which bank questions are in an exam, with per-exam marks + order.
+model ExamQuestion {
+  id            String @id @default(cuid())
+  marks         Int    @default(1)
+  negativeMarks Int    @default(0)
+  timeSeconds   Int    @default(0) // per-question time budget (0 = use exam duration only)
+  order         Int
+
+  examId     String
+  exam       Exam             @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questionId String
+  question   ExamQuestionBank @relation(fields: [questionId], references: [id])
+
+  answers ExamStudentAnswer[]
+
+  // A question can appear at most once per exam.
+  @@unique([examId, questionId])
+  @@index([examId])
+  @@index([questionId])
+}
+
+// --- Assignment: who may take which exam (also the access gate) ------------
+model ExamAssignment {
+  id         String   @id @default(cuid())
+  status     String   @default("Assigned") // Assigned | Started | Submitted | Expired
+  assignedAt DateTime @default(now())
+
+  examId    String
+  exam      Exam   @relation(fields: [examId], references: [id], onDelete: Cascade)
+  studentId String // JSON user id
+
+  // No duplicate assignment of the same student to the same exam.
+  @@unique([examId, studentId])
+  @@index([studentId])
+}
+
+// --- Attempt: one student's run at an exam ---------------------------------
+model ExamAttempt {
+  id              String            @id @default(cuid())
+  attemptNumber   Int               @default(1)
+  status          ExamAttemptStatus @default(InProgress)
+  startedAt       DateTime          @default(now())
+  deadlineAt      DateTime // server-authoritative timer
+  submittedAt     DateTime?
+  score           Int?
+  percentage      Float?
+  totalMarks      Int?
+  correctCount    Int?
+  incorrectCount  Int?
+  unansweredCount Int?
+
+  examId    String
+  exam      Exam   @relation(fields: [examId], references: [id])
+  studentId String // JSON user id
+
+  answers ExamStudentAnswer[]
+
+  // One attempt row per (exam, student, attemptNumber) — prevents duplicate
+  // concurrent attempts racing into existence.
+  @@unique([examId, studentId, attemptNumber])
+  @@index([studentId])
+  @@index([status])
+}
+
+// --- Each saved answer within an attempt -----------------------------------
+model ExamStudentAnswer {
+  id              String   @id @default(cuid())
+  markedForReview Boolean  @default(false)
+  isCorrect       Boolean? // filled at grading time
+  marksAwarded    Int? // filled at grading time
+  answeredAt      DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  attemptId        String
+  attempt          ExamAttempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  examQuestionId   String
+  examQuestion     ExamQuestion @relation(fields: [examQuestionId], references: [id])
+  selectedOptionId String? // null = unanswered
+  selectedOption   ExamOption?  @relation(fields: [selectedOptionId], references: [id])
+
+  // Exactly one current answer per question per attempt (saves = upsert here).
+  @@unique([attemptId, examQuestionId])
+  @@index([attemptId])
 }

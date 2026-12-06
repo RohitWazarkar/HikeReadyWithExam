@@ -285,5 +285,96 @@
     "slug": "genai-prompt-engineering",
     "id": "top_ada2c8c9",
     "createdAt": "2026-09-16T13:30:29.825Z"
+  },
+  {
+    "id": "top_mc_ae1b4c41",
+    "categoryId": "cat_medcoding",
+    "name": "Introduction to Medical Coding",
+    "slug": "mc-introduction-to-medical-coding",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_4b6f2b92",
+    "categoryId": "cat_medcoding",
+    "name": "Human Anatomy & Physiology",
+    "slug": "mc-human-anatomy-and-physiology",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_3abd173a",
+    "categoryId": "cat_medcoding",
+    "name": "Medical Terminology",
+    "slug": "mc-medical-terminology",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_9bc20af3",
+    "categoryId": "cat_medcoding",
+    "name": "ICD-10-CM",
+    "slug": "mc-icd-10-cm",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_f6c30a79",
+    "categoryId": "cat_medcoding",
+    "name": "ICD-10-CM Official Guidelines",
+    "slug": "mc-icd-10-cm-official-guidelines",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_8b579435",
+    "categoryId": "cat_medcoding",
+    "name": "CPT Coding",
+    "slug": "mc-cpt-coding",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_8938fd4f",
+    "categoryId": "cat_medcoding",
+    "name": "HCPCS Coding",
+    "slug": "mc-hcpcs-coding",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_933ee081",
+    "categoryId": "cat_medcoding",
+    "name": "Practical Coding Scenarios",
+    "slug": "mc-practical-coding-scenarios",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_e671dac3",
+    "categoryId": "cat_medcoding",
+    "name": "Quality & Compliance",
+    "slug": "mc-quality-and-compliance",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_3b4d329b",
+    "categoryId": "cat_medcoding",
+    "name": "Medical Records & Abbreviations",
+    "slug": "mc-medical-records-and-abbreviations",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_4af090e9",
+    "categoryId": "cat_medcoding",
+    "name": "HR Interview Questions",
+    "slug": "mc-hr-interview-questions",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_c53e81ad",
+    "categoryId": "cat_medcoding",
+    "name": "Key Differences (Tables)",
+    "slug": "mc-key-differences-tables",
+    "createdAt": "2026-10-16T08:08:20.055Z"
+  },
+  {
+    "id": "top_mc_3045ebe1",
+    "categoryId": "cat_medcoding",
+    "name": "Quick Revision Notes",
+    "slug": "mc-quick-revision-notes",
+    "createdAt": "2026-10-16T08:08:20.055Z"
   }
 ]

@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useToast } from "./Toast";
-import { ArrowRightIcon, CheckSquareIcon, UserIcon, LayersIcon, SparkleIcon } from "./icons";
+import { ArrowRightIcon, CheckSquareIcon, UserIcon, LayersIcon } from "./icons";
 
 const GENDERS = [
   { v: "Male", l: "Male" },
@@ -39,14 +39,13 @@ const labelCls = "mb-1.5 block text-sm font-medium text-zinc-700 dark:text-zinc-
 export function SignupWizard({ options }) {
   const router = useRouter();
   const toast = useToast();
-  const [step, setStep] = useState(0); // 0 account, 1 education, 2 interests, 3 otp
+  const [step, setStep] = useState(0); // 0 account, 1 education, 2 interests
   const [busy, setBusy] = useState(false);
-  const [devCode, setDevCode] = useState(null);
-  const [otp, setOtp] = useState("");
 
   const [f, setF] = useState({
     name: "",
     email: "",
+    password: "",
     gender: "",
     qualification: "",
     institute: "",
@@ -81,6 +80,7 @@ export function SignupWizard({ options }) {
     if (step === 0) {
       if (f.name.trim().length < 2) return toast.warn("Enter your full name.");
       if (!emailOk) return toast.warn("Enter a valid email.");
+      if (f.password.length < 6) return toast.warn("Password must be at least 6 characters.");
     }
     setStep((s) => s + 1);
   }
@@ -104,31 +104,6 @@ export function SignupWizard({ options }) {
         toast.error("Couldn't sign up", data.error || "Try again.");
         return;
       }
-      setDevCode(data.devCode || null);
-      setStep(3);
-      if (data.emailSent) toast.success("Code sent", "Check your email for the 6-digit code.");
-      else toast.info("Code generated", "Email sending is off in dev — use the code shown.");
-    } catch {
-      toast.error("Network error", "Please try again.");
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  async function verify() {
-    if (otp.trim().length !== 6) return toast.warn("Enter the 6-digit code.");
-    setBusy(true);
-    try {
-      const res = await fetch("/api/auth/verify-otp", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: f.email, code: otp.trim() }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
-        toast.error("Verification failed", data.error || "Try again.");
-        return;
-      }
       toast.success("Welcome to HikeReady!", "Your account is ready.");
       router.push("/");
       router.refresh();
@@ -139,10 +114,10 @@ export function SignupWizard({ options }) {
     }
   }
 
-  const steps = ["Account", "Education", "Interests", "Verify"];
+  const steps = ["Account", "Education", "Interests"];
 
   return (
-    <div className="animate-in rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8 dark:border-zinc-800 dark:bg-zinc-900">
+    <div className="animate-in rounded-2xl border border-zinc-200/80 bg-white/80 p-6 shadow-xl backdrop-blur-md sm:p-8 dark:border-zinc-700/70 dark:bg-zinc-900/75">
       {/* Stepper */}
       <div className="mb-6 flex items-center gap-2">
         {steps.map((label, i) => (
@@ -174,6 +149,10 @@ export function SignupWizard({ options }) {
           <div>
             <label className={labelCls}>Email</label>
             <input type="email" className={inputCls} value={f.email} onChange={(e) => set("email", e.target.value)} placeholder="you@example.com" />
+          </div>
+          <div>
+            <label className={labelCls}>Password</label>
+            <input type="password" className={inputCls} value={f.password} onChange={(e) => set("password", e.target.value)} placeholder="At least 6 characters" autoComplete="new-password" />
           </div>
           <div>
             <label className={labelCls}>Gender</label>
@@ -358,29 +337,9 @@ export function SignupWizard({ options }) {
         </div>
       )}
 
-      {/* Step 3: OTP */}
-      {step === 3 && (
-        <div className="space-y-4 text-center">
-          <StepTitle icon={SparkleIcon} title="Verify your email" subtitle={`We sent a 6-digit code to ${f.email}.`} center />
-          {devCode && (
-            <p className="mx-auto max-w-xs rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-700 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300">
-              Dev mode (email off): your code is <strong>{devCode}</strong>
-            </p>
-          )}
-          <input
-            inputMode="numeric"
-            maxLength={6}
-            value={otp}
-            onChange={(e) => setOtp(e.target.value.replace(/\D/g, ""))}
-            placeholder="••••••"
-            className="mx-auto block w-48 rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-3 text-center text-2xl font-bold tracking-[0.5em] text-zinc-900 outline-none focus:border-emerald-400 dark:border-zinc-700 dark:bg-zinc-950 dark:text-white"
-          />
-        </div>
-      )}
-
       {/* Nav buttons */}
       <div className="mt-8 flex items-center justify-between gap-3">
-        {step > 0 && step < 3 ? (
+        {step > 0 ? (
           <button type="button" onClick={back} className="rounded-xl px-4 py-2.5 text-sm font-medium text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800">
             Back
           </button>
@@ -393,12 +352,7 @@ export function SignupWizard({ options }) {
         )}
         {step === 2 && (
           <button type="button" onClick={submitRegister} disabled={busy} className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-emerald-700 active:scale-95 disabled:opacity-50">
-            {busy ? "Sending code…" : "Create account"} <ArrowRightIcon className="h-4 w-4" />
-          </button>
-        )}
-        {step === 3 && (
-          <button type="button" onClick={verify} disabled={busy} className="ml-auto inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-emerald-700 active:scale-95 disabled:opacity-50">
-            {busy ? "Verifying…" : "Verify & finish"}
+            {busy ? "Creating account…" : "Create account"} <ArrowRightIcon className="h-4 w-4" />
           </button>
         )}
       </div>

@@ -1,0 +1,1271 @@
+[
+  {
+    "text": "Which anatomical term describes a position closer to the midline of the body?",
+    "subject": "Medical Coding",
+    "topic": "Basic Organization of Human Body",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Medial means toward the midline; lateral means away from it.",
+    "options": ["Lateral", "Medial", "Distal", "Superficial"],
+    "correct": "B"
+  },
+  {
+    "text": "The term 'distal' refers to a location that is:",
+    "subject": "Medical Coding",
+    "topic": "Basic Organization of Human Body",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Distal = farther from the point of attachment or trunk; proximal = nearer to it.",
+    "options": [
+      "Nearer to the trunk",
+      "Farther from the point of attachment",
+      "Toward the head",
+      "Toward the front"
+    ],
+    "correct": "B"
+  },
+  {
+    "text": "A patient lying face-up is described as being in which position?",
+    "subject": "Medical Coding",
+    "topic": "Basic Organization of Human Body",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Supine = lying face up; prone = lying face down.",
+    "options": ["Prone", "Supine", "Lateral recumbent", "Fowler's"],
+    "correct": "B"
+  },
+  {
+    "text": "Which body cavity contains the heart, lungs, and major vessels?",
+    "subject": "Medical Coding",
+    "topic": "Body Cavities",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The thoracic cavity houses the heart and lungs.",
+    "options": ["Abdominal cavity", "Thoracic cavity", "Pelvic cavity", "Cranial cavity"],
+    "correct": "B"
+  },
+  {
+    "text": "The diaphragm separates which two cavities?",
+    "subject": "Medical Coding",
+    "topic": "Body Cavities",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The diaphragm divides the thoracic cavity from the abdominal cavity.",
+    "options": ["Cranial and spinal", "Thoracic and abdominal", "Abdominal and pelvic", "Dorsal and ventral"],
+    "correct": "B"
+  },
+  {
+    "text": "The mediastinum is located within which cavity?",
+    "subject": "Medical Coding",
+    "topic": "Body Cavities",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The mediastinum is the central compartment of the thoracic cavity.",
+    "options": ["Abdominal", "Thoracic", "Pelvic", "Cranial"],
+    "correct": "B"
+  },
+  {
+    "text": "Which abdominopelvic quadrant contains the appendix in most patients?",
+    "subject": "Medical Coding",
+    "topic": "Abdominopelvic Regions & Quadrants",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The appendix is typically in the right lower quadrant (RLQ).",
+    "options": ["RUQ", "LUQ", "RLQ", "LLQ"],
+    "correct": "C"
+  },
+  {
+    "text": "The liver is located primarily in which abdominal quadrant?",
+    "subject": "Medical Coding",
+    "topic": "Abdominopelvic Regions & Quadrants",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The liver occupies mostly the right upper quadrant (RUQ).",
+    "options": ["RUQ", "LUQ", "RLQ", "LLQ"],
+    "correct": "A"
+  },
+  {
+    "text": "The umbilical region is located in which part of the abdomen?",
+    "subject": "Medical Coding",
+    "topic": "Abdominopelvic Regions & Quadrants",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The umbilical region is the central region around the navel.",
+    "options": ["Upper center (epigastric)", "Central (around the navel)", "Lower center (hypogastric)", "Right side (lumbar)"],
+    "correct": "B"
+  },
+  {
+    "text": "The region directly superior to the umbilical region is the:",
+    "subject": "Medical Coding",
+    "topic": "Abdominopelvic Regions & Quadrants",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The epigastric region lies above the umbilical region.",
+    "options": ["Hypogastric", "Epigastric", "Iliac", "Lumbar"],
+    "correct": "B"
+  },
+  {
+    "text": "Which organ system includes the skin and is the body's first line of defense?",
+    "subject": "Medical Coding",
+    "topic": "Human Body Systems Interrelationship",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The integumentary system protects against infection and regulates temperature.",
+    "options": ["Lymphatic system", "Integumentary system", "Endocrine system", "Nervous system"],
+    "correct": "B"
+  },
+  {
+    "text": "The exchange of oxygen and carbon dioxide between blood and air occurs in the:",
+    "subject": "Medical Coding",
+    "topic": "Respiratory System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Gas exchange occurs in the alveoli of the lungs.",
+    "options": ["Bronchi", "Trachea", "Alveoli", "Pharynx"],
+    "correct": "C"
+  },
+  {
+    "text": "Which structure is commonly called the 'windpipe'?",
+    "subject": "Medical Coding",
+    "topic": "Respiratory System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The trachea is the windpipe.",
+    "options": ["Esophagus", "Larynx", "Trachea", "Pharynx"],
+    "correct": "C"
+  },
+  {
+    "text": "The combining form 'pneum/o' refers to:",
+    "subject": "Medical Coding",
+    "topic": "Respiratory System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "pneum/o refers to lung/air.",
+    "options": ["Heart", "Lung/air", "Kidney", "Liver"],
+    "correct": "B"
+  },
+  {
+    "text": "COPD stands for:",
+    "subject": "Medical Coding",
+    "topic": "Respiratory System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "COPD = Chronic Obstructive Pulmonary Disease.",
+    "options": ["Chronic Obstructive Pulmonary Disease", "Congestive Obstructive Pulmonary Disorder", "Chronic Oxygen Pressure Deficiency", "Cardiac Output Pulmonary Disease"],
+    "correct": "A"
+  },
+  {
+    "text": "Which organ produces bile that aids in fat digestion?",
+    "subject": "Medical Coding",
+    "topic": "Digestive System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The liver produces bile; the gallbladder stores it.",
+    "options": ["Pancreas", "Liver", "Spleen", "Stomach"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'gastr/o' refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Digestive System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "gastr/o = stomach.",
+    "options": ["Liver", "Stomach", "Intestine", "Gallbladder"],
+    "correct": "B"
+  },
+  {
+    "text": "In what order does food pass through the digestive tract?",
+    "subject": "Medical Coding",
+    "topic": "Digestive System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Mouth to esophagus to stomach to small intestine to large intestine.",
+    "options": ["Mouth, stomach, esophagus, intestines", "Mouth, esophagus, stomach, small intestine, large intestine", "Esophagus, mouth, stomach, intestines", "Mouth, esophagus, small intestine, stomach"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'hepat/o' refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Digestive System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "hepat/o = liver.",
+    "options": ["Liver", "Pancreas", "Stomach", "Colon"],
+    "correct": "A"
+  },
+  {
+    "text": "The basic functional cell of the nervous system is the:",
+    "subject": "Medical Coding",
+    "topic": "Nervous System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The neuron is the basic signaling cell.",
+    "options": ["Nephron", "Neuron", "Hepatocyte", "Alveolus"],
+    "correct": "B"
+  },
+  {
+    "text": "The central nervous system (CNS) consists of the:",
+    "subject": "Medical Coding",
+    "topic": "Nervous System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The CNS is the brain and spinal cord.",
+    "options": ["Brain and spinal cord", "Peripheral nerves only", "Brain and heart", "Spinal cord and muscles"],
+    "correct": "A"
+  },
+  {
+    "text": "The combining form 'encephal/o' refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Nervous System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "encephal/o = brain.",
+    "options": ["Nerve", "Brain", "Spinal cord", "Cerebellum"],
+    "correct": "B"
+  },
+  {
+    "text": "A 'cerebrovascular accident' (CVA) is commonly known as a:",
+    "subject": "Medical Coding",
+    "topic": "Nervous System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "A CVA is a stroke.",
+    "options": ["Heart attack", "Stroke", "Seizure", "Migraine"],
+    "correct": "B"
+  },
+  {
+    "text": "Which organ filters blood to form urine?",
+    "subject": "Medical Coding",
+    "topic": "Urinary System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The kidneys filter blood and produce urine.",
+    "options": ["Bladder", "Kidney", "Ureter", "Urethra"],
+    "correct": "B"
+  },
+  {
+    "text": "The functional filtering unit of the kidney is the:",
+    "subject": "Medical Coding",
+    "topic": "Urinary System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The nephron is the kidney's functional unit.",
+    "options": ["Neuron", "Nephron", "Alveolus", "Villus"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'cyst/o' most commonly refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Urinary System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "cyst/o = urinary bladder.",
+    "options": ["Kidney", "Bladder", "Ureter", "Urethra"],
+    "correct": "B"
+  },
+  {
+    "text": "Which tube carries urine from the kidney to the bladder?",
+    "subject": "Medical Coding",
+    "topic": "Urinary System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The ureter carries urine from kidney to bladder.",
+    "options": ["Urethra", "Ureter", "Bronchus", "Bile duct"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'oste/o' refers to:",
+    "subject": "Medical Coding",
+    "topic": "Musculoskeletal System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "oste/o = bone.",
+    "options": ["Muscle", "Joint", "Bone", "Cartilage"],
+    "correct": "C"
+  },
+  {
+    "text": "The combining form 'arthr/o' refers to:",
+    "subject": "Medical Coding",
+    "topic": "Musculoskeletal System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "arthr/o = joint.",
+    "options": ["Bone", "Joint", "Muscle", "Tendon"],
+    "correct": "B"
+  },
+  {
+    "text": "Which tissue connects muscle to bone?",
+    "subject": "Medical Coding",
+    "topic": "Musculoskeletal System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Tendons connect muscle to bone; ligaments connect bone to bone.",
+    "options": ["Ligament", "Tendon", "Cartilage", "Fascia"],
+    "correct": "B"
+  },
+  {
+    "text": "A fracture documented as 'closed' means the:",
+    "subject": "Medical Coding",
+    "topic": "Musculoskeletal System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "A closed fracture does not break the skin.",
+    "options": ["Bone pierces the skin", "Skin remains intact over the fracture", "Fracture has healed", "Fracture requires surgery"],
+    "correct": "B"
+  },
+  {
+    "text": "Which gland regulates metabolism and is coded in hypothyroidism?",
+    "subject": "Medical Coding",
+    "topic": "Endocrine System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The thyroid gland regulates metabolism.",
+    "options": ["Adrenal", "Thyroid", "Pineal", "Thymus"],
+    "correct": "B"
+  },
+  {
+    "text": "Diabetes mellitus results from problems with which hormone?",
+    "subject": "Medical Coding",
+    "topic": "Endocrine System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Diabetes mellitus involves insulin deficiency or resistance.",
+    "options": ["Thyroxine", "Insulin", "Cortisol", "Adrenaline"],
+    "correct": "B"
+  },
+  {
+    "text": "The pancreas's endocrine role is to:",
+    "subject": "Medical Coding",
+    "topic": "Endocrine System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The pancreatic islets secrete insulin and glucagon.",
+    "options": ["Produce digestive enzymes", "Produce insulin and glucagon", "Filter blood", "Store bile"],
+    "correct": "B"
+  },
+  {
+    "text": "Which gland is often called the 'master gland'?",
+    "subject": "Medical Coding",
+    "topic": "Endocrine System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The pituitary gland controls many other endocrine glands.",
+    "options": ["Thyroid", "Pituitary", "Adrenal", "Parathyroid"],
+    "correct": "B"
+  },
+  {
+    "text": "Which chamber of the heart pumps oxygenated blood to the body?",
+    "subject": "Medical Coding",
+    "topic": "Cardiovascular System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The left ventricle pumps oxygenated blood into the aorta.",
+    "options": ["Right atrium", "Right ventricle", "Left atrium", "Left ventricle"],
+    "correct": "D"
+  },
+  {
+    "text": "Blood vessels that carry blood AWAY from the heart are called:",
+    "subject": "Medical Coding",
+    "topic": "Cardiovascular System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Arteries carry blood away from the heart.",
+    "options": ["Veins", "Arteries", "Capillaries", "Venules"],
+    "correct": "B"
+  },
+  {
+    "text": "A 'myocardial infarction' refers to:",
+    "subject": "Medical Coding",
+    "topic": "Cardiovascular System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "MI = heart attack (myocardial = heart muscle, infarction = tissue death).",
+    "options": ["Stroke", "Heart attack", "Irregular heartbeat", "High blood pressure"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'cardi/o' refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Cardiovascular System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "cardi/o = heart.",
+    "options": ["Lung", "Heart", "Vessel", "Blood"],
+    "correct": "B"
+  },
+  {
+    "text": "The term for abnormally high blood pressure is:",
+    "subject": "Medical Coding",
+    "topic": "Cardiovascular System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Hypertension = high blood pressure.",
+    "options": ["Hypotension", "Hypertension", "Tachycardia", "Bradycardia"],
+    "correct": "B"
+  },
+  {
+    "text": "Which blood cells are primarily responsible for carrying oxygen?",
+    "subject": "Medical Coding",
+    "topic": "Blood and Blood-Forming Organs",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Red blood cells carry oxygen via hemoglobin.",
+    "options": ["White blood cells", "Red blood cells", "Platelets", "Plasma cells"],
+    "correct": "B"
+  },
+  {
+    "text": "A low level of red blood cells or hemoglobin is called:",
+    "subject": "Medical Coding",
+    "topic": "Blood and Blood-Forming Organs",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Anemia = deficiency of red cells/hemoglobin.",
+    "options": ["Leukemia", "Anemia", "Thrombosis", "Polycythemia"],
+    "correct": "B"
+  },
+  {
+    "text": "Which blood component is essential for clotting?",
+    "subject": "Medical Coding",
+    "topic": "Blood and Blood-Forming Organs",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Platelets (thrombocytes) are essential for clot formation.",
+    "options": ["Red blood cells", "Platelets", "Plasma", "Lymph"],
+    "correct": "B"
+  },
+  {
+    "text": "The suffix '-emia' refers to a condition of the:",
+    "subject": "Medical Coding",
+    "topic": "Blood and Blood-Forming Organs",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "-emia = blood condition.",
+    "options": ["Urine", "Blood", "Bone", "Skin"],
+    "correct": "B"
+  },
+  {
+    "text": "Which organ of the lymphatic system filters blood and recycles old red blood cells?",
+    "subject": "Medical Coding",
+    "topic": "Lymphatic System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The spleen filters blood and removes aged red blood cells.",
+    "options": ["Thymus", "Spleen", "Tonsils", "Appendix"],
+    "correct": "B"
+  },
+  {
+    "text": "Small structures that filter lymph and trap pathogens are called:",
+    "subject": "Medical Coding",
+    "topic": "Lymphatic System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Lymph nodes filter lymph and house immune cells.",
+    "options": ["Lymph nodes", "Alveoli", "Nephrons", "Villi"],
+    "correct": "A"
+  },
+  {
+    "text": "A malignant tumor arising in lymphatic tissue is called:",
+    "subject": "Medical Coding",
+    "topic": "Lymphatic System",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Lymphoma is a malignancy of lymphatic tissue.",
+    "options": ["Leukemia", "Lymphoma", "Carcinoma", "Sarcoma"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'hyster/o' refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Reproductive Systems",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "hyster/o = uterus.",
+    "options": ["Ovary", "Uterus", "Cervix", "Vagina"],
+    "correct": "B"
+  },
+  {
+    "text": "Which male organ produces sperm and testosterone?",
+    "subject": "Medical Coding",
+    "topic": "Reproductive Systems",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The testes produce sperm and testosterone.",
+    "options": ["Prostate", "Testes", "Epididymis", "Penis"],
+    "correct": "B"
+  },
+  {
+    "text": "The combining form 'oophor/o' refers to the:",
+    "subject": "Medical Coding",
+    "topic": "Reproductive Systems",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "oophor/o = ovary; salping/o = fallopian tube.",
+    "options": ["Uterus", "Ovary", "Cervix", "Fallopian tube"],
+    "correct": "B"
+  },
+  {
+    "text": "CPC PREP (set added 2026-10-06). Which CPT code category is reported with a 5-digit numeric code for an office visit?",
+    "subject": "Medical Coding",
+    "topic": "CPC - CPT Basics",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Evaluation and Management (E/M) office-visit codes are Category I, 5-digit numeric CPT codes.",
+    "options": ["Category I (E/M)", "Category II", "Category III", "HCPCS Level II"],
+    "correct": "A"
+  },
+  {
+    "text": "In CPT, which symbol indicates a code is a modifier -51 exempt code?",
+    "subject": "Medical Coding",
+    "topic": "CPC - CPT Conventions",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The circle with a slash symbol marks modifier -51 exempt codes in CPT.",
+    "options": ["A bullet", "A triangle", "A circle with a slash", "A plus sign"],
+    "correct": "C"
+  },
+  {
+    "text": "In CPT, the '+' (plus) symbol before a code indicates:",
+    "subject": "Medical Coding",
+    "topic": "CPC - CPT Conventions",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The plus sign denotes an add-on code, reported in addition to a primary procedure and never alone.",
+    "options": ["A new code", "An add-on code", "A revised code", "A deleted code"],
+    "correct": "B"
+  },
+  {
+    "text": "Modifier -25 is appended to indicate:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -25 = a significant, separately identifiable E/M service by the same provider on the same day as a procedure.",
+    "options": [
+      "A significant, separately identifiable E/M on the same day as a procedure",
+      "A bilateral procedure",
+      "A staged procedure",
+      "A reduced service"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "Modifier -50 is used to report:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -50 indicates a bilateral procedure performed on both sides in the same session.",
+    "options": ["Bilateral procedure", "Repeat procedure", "Discontinued procedure", "Assistant surgeon"],
+    "correct": "A"
+  },
+  {
+    "text": "Modifier -59 is used to indicate a:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -59 identifies a distinct procedural service not normally reported together, when appropriate.",
+    "options": ["Distinct procedural service", "Bilateral service", "Postoperative service", "Mandated service"],
+    "correct": "A"
+  },
+  {
+    "text": "Which modifier reports the professional component of a radiology service?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -26 reports the professional (physician) component; -TC reports the technical component.",
+    "options": ["-26", "-TC", "-50", "-51"],
+    "correct": "A"
+  },
+  {
+    "text": "The CPT surgical package (global surgery) generally includes:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Surgery Guidelines",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The global package includes the operation plus routine pre-operative and post-operative care for the defined period.",
+    "options": [
+      "Only the operation itself",
+      "The operation plus routine pre-op and post-op care",
+      "Only post-op care",
+      "Anesthesia only"
+    ],
+    "correct": "B"
+  },
+  {
+    "text": "A code labeled 'separate procedure' in CPT should be reported only when:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Surgery Guidelines",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "A 'separate procedure' is billed only when it is the only service done, not when part of a larger procedure.",
+    "options": [
+      "It is the only procedure performed",
+      "It is part of a larger procedure",
+      "A modifier -51 is used",
+      "It is always reported"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "Which CPT section includes codes for X-ray, CT, MRI, and ultrasound?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Radiology",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The Radiology section (70000 series) covers imaging services.",
+    "options": ["Surgery", "Radiology", "Pathology and Laboratory", "Medicine"],
+    "correct": "B"
+  },
+  {
+    "text": "E/M code selection based on medical decision making considers all EXCEPT:",
+    "subject": "Medical Coding",
+    "topic": "CPC - E/M",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "MDM considers the number/complexity of problems, amount/complexity of data, and risk — not the patient's insurance type.",
+    "options": [
+      "Number and complexity of problems",
+      "Amount and complexity of data reviewed",
+      "Risk of complications",
+      "The patient's insurance type"
+    ],
+    "correct": "D"
+  },
+  {
+    "text": "A new patient for E/M purposes is one who has NOT received professional services from the provider (or same-specialty group) within the past:",
+    "subject": "Medical Coding",
+    "topic": "CPC - E/M",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "New patient = not seen by the provider/same-specialty group practice within the prior 3 years.",
+    "options": ["1 year", "2 years", "3 years", "5 years"],
+    "correct": "C"
+  },
+  {
+    "text": "In the CPT index, procedures can be located by all of the following EXCEPT:",
+    "subject": "Medical Coding",
+    "topic": "CPC - CPT Basics",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "CPT index entries are by procedure/service, organ/anatomic site, condition, and synonyms/eponyms — not by the patient's name.",
+    "options": [
+      "Procedure or service",
+      "Anatomic site or organ",
+      "Condition",
+      "Patient's name"
+    ],
+    "correct": "D"
+  },
+  {
+    "text": "HCPCS Level II 'J' codes are primarily used to report:",
+    "subject": "Medical Coding",
+    "topic": "CPC - HCPCS",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "J codes report drugs administered other than oral method (e.g., injectables).",
+    "options": ["Durable medical equipment", "Injectable/administered drugs", "Ambulance services", "Dental procedures"],
+    "correct": "B"
+  },
+  {
+    "text": "Which code set would a coder use to report a wheelchair supplied to a patient?",
+    "subject": "Medical Coding",
+    "topic": "CPC - HCPCS",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Durable medical equipment (DME) like wheelchairs is reported with HCPCS Level II codes.",
+    "options": ["CPT Category I", "HCPCS Level II", "ICD-10-CM", "ICD-10-PCS"],
+    "correct": "B"
+  },
+  {
+    "text": "In ICD-10-CM, the main term for locating a code in the Alphabetic Index is usually the:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "You look up the condition/disease main term (noun), not the body site, in the Alphabetic Index.",
+    "options": ["Anatomic site", "Condition or disease", "Provider name", "Procedure"],
+    "correct": "B"
+  },
+  {
+    "text": "In ICD-10-CM, 'NOS' is equivalent to:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "NOS (Not Otherwise Specified) = unspecified.",
+    "options": ["Other specified", "Unspecified", "Not elsewhere classifiable", "See also"],
+    "correct": "B"
+  },
+  {
+    "text": "In ICD-10-CM, 'NEC' is equivalent to:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "NEC (Not Elsewhere Classifiable) = other specified — the documentation is specific but no exact code exists.",
+    "options": ["Unspecified", "Other specified (no exact code)", "Combination code", "See condition"],
+    "correct": "B"
+  },
+  {
+    "text": "Brackets [ ] in the ICD-10-CM Tabular List are used to enclose:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM Conventions",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Brackets enclose synonyms, alternative wording, or explanatory phrases (manifestation codes in the Tabular).",
+    "options": [
+      "Synonyms or alternative terms",
+      "Mandatory additional codes",
+      "The first-listed diagnosis",
+      "Procedure codes"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "Parentheses ( ) in ICD-10-CM enclose:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM Conventions",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Parentheses enclose nonessential modifiers — words that may be present but do not affect code assignment.",
+    "options": [
+      "Nonessential modifiers",
+      "Required 7th characters",
+      "Excludes1 notes",
+      "Place of service"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "A 'code also' note in ICD-10-CM indicates that:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM Guidelines",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "'Code also' signals that two codes may be required; sequencing depends on the encounter circumstances.",
+    "options": [
+      "Two codes may be required",
+      "No additional code is needed",
+      "The code is invalid",
+      "Only one code is ever used"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "When coding an outpatient encounter, the first-listed diagnosis is:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM Guidelines",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "In outpatient coding there is no 'principal diagnosis'; the first-listed is the main reason for the encounter.",
+    "options": [
+      "The main reason for the encounter",
+      "The most severe chronic condition",
+      "Any suspected condition",
+      "The admitting diagnosis"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "For outpatient coding, a diagnosis documented as 'rule out' should be:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM Guidelines",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "In outpatient coding, do not code 'rule out/probable/suspected' as confirmed; code the signs/symptoms.",
+    "options": [
+      "Coded as confirmed",
+      "Coded as signs/symptoms instead",
+      "Not coded at all",
+      "Queried to the payer"
+    ],
+    "correct": "B"
+  },
+  {
+    "text": "Which modifier indicates a procedure was discontinued after anesthesia but before completion in a facility setting?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -74 is used in the facility/ASC setting for a procedure discontinued after anesthesia administration.",
+    "options": ["-52", "-53", "-73", "-74"],
+    "correct": "D"
+  },
+  {
+    "text": "Modifier -52 is used to report a service that was:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -52 indicates reduced services — partially reduced or eliminated at the provider's discretion.",
+    "options": ["Reduced services", "Repeat by another physician", "Mandated", "Unusual anesthesia"],
+    "correct": "A"
+  },
+  {
+    "text": "Which CPT section's codes begin with the digit range 00100–01999?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Anesthesia",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Anesthesia codes fall in the 00100–01999 range.",
+    "options": ["Surgery", "Anesthesia", "Pathology", "Medicine"],
+    "correct": "B"
+  },
+  {
+    "text": "Anesthesia time generally begins when the anesthesiologist:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Anesthesia",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Anesthesia time starts when the provider begins preparing the patient for induction and ends when they are no longer in personal attendance.",
+    "options": [
+      "Begins preparing the patient for induction",
+      "Enters the hospital",
+      "Reviews the chart the day before",
+      "Signs the operative report"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "Which of the following is reported with ICD-10-PCS rather than CPT?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Code Sets",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "ICD-10-PCS is used for inpatient hospital procedures; CPT is used for physician/outpatient procedures.",
+    "options": [
+      "A physician office excision of a lesion",
+      "An inpatient hospital surgical procedure",
+      "An outpatient X-ray",
+      "A flu vaccine in a clinic"
+    ],
+    "correct": "B"
+  },
+  {
+    "text": "A bullet (filled circle) before a CPT code indicates the code is:",
+    "subject": "Medical Coding",
+    "topic": "CPC - CPT Conventions",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "A bullet marks a new code for that edition of CPT; a triangle marks a revised code.",
+    "options": ["New", "Revised", "Add-on", "Deleted"],
+    "correct": "A"
+  },
+  {
+    "text": "Pathology and Laboratory CPT codes are found in which numeric range?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Pathology/Lab",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Pathology and Laboratory codes are in the 80000 series.",
+    "options": ["70000 series", "80000 series", "90000 series", "99000 series"],
+    "correct": "B"
+  },
+  {
+    "text": "Immunization administration and vaccine codes are generally found in which CPT section?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Medicine",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Vaccines/immunizations are in the Medicine section (90000 series).",
+    "options": ["Surgery", "Radiology", "Medicine", "Anesthesia"],
+    "correct": "C"
+  },
+  {
+    "text": "When a laceration repair is documented, the coder must know all EXCEPT:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Integumentary",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Repair coding needs length (cm), complexity (simple/intermediate/complex), and site — not the patient's age by itself.",
+    "options": [
+      "Length of the repair in cm",
+      "Complexity (simple/intermediate/complex)",
+      "Anatomic site",
+      "The patient's age alone"
+    ],
+    "correct": "D"
+  },
+  {
+    "text": "Multiple laceration repairs of the same classification and anatomic group are coded by:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Integumentary",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Add the lengths of repairs in the same classification and anatomic site group, then report one code for the total.",
+    "options": [
+      "Adding the lengths together within the same classification/site group",
+      "Coding each separately always",
+      "Reporting only the longest",
+      "Reporting only the shortest"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "An excision of a lesion is coded based on the lesion's:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Integumentary",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Lesion excision is coded by the excised diameter (lesion size plus margins) and whether it's benign or malignant.",
+    "options": [
+      "Excised diameter and benign/malignant status",
+      "Patient's weight",
+      "Time of day",
+      "Number of staff present"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "When reporting an evaluation and management service with a minor procedure on the same day, which modifier is typically appended to the E/M?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -25 on the E/M signals a significant, separately identifiable service beyond the procedure's inherent E/M.",
+    "options": ["-25", "-57", "-59", "-24"],
+    "correct": "A"
+  },
+  {
+    "text": "Modifier -57 (decision for surgery) is appended to an E/M when:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -57 indicates the E/M resulted in the initial decision to perform a major surgery (typically 90-day global).",
+    "options": [
+      "The E/M led to the decision for major surgery",
+      "The procedure was bilateral",
+      "A reduced service was performed",
+      "An assistant surgeon was used"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "The abbreviation 'RVU' used in physician reimbursement stands for:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Reimbursement",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "RVU = Relative Value Unit, the basis of the Medicare physician fee schedule.",
+    "options": ["Relative Value Unit", "Routine Visit Unit", "Required Verification Update", "Rapid Visit Utilization"],
+    "correct": "A"
+  },
+  {
+    "text": "The three components of an RVU in the Medicare fee schedule are work, malpractice, and:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Reimbursement",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "RVUs are composed of physician work, practice expense, and malpractice components.",
+    "options": ["Practice expense", "Patient copay", "Facility profit", "Drug cost"],
+    "correct": "A"
+  },
+  {
+    "text": "An ABN (Advance Beneficiary Notice) is given to a Medicare patient when:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Compliance",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "An ABN notifies the patient that Medicare may not pay for a service, so they may be responsible for the cost.",
+    "options": [
+      "Medicare may deny the service as not medically necessary",
+      "The patient has no insurance",
+      "A referral is required",
+      "The service is always covered"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "The federal law that protects patient health information is:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Compliance",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "HIPAA governs protection and privacy of patient health information.",
+    "options": ["HIPAA", "EMTALA", "COBRA", "OSHA"],
+    "correct": "A"
+  },
+  {
+    "text": "Under CPT, a 'consultation' requires all of the following EXCEPT:",
+    "subject": "Medical Coding",
+    "topic": "CPC - E/M",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Consultations require a request, a reason, and a written report back (the '3 Rs') — not transfer of care for the whole patient.",
+    "options": [
+      "A request from another provider",
+      "A reason/opinion sought",
+      "A written report back to the requester",
+      "Permanent transfer of total patient care"
+    ],
+    "correct": "D"
+  },
+  {
+    "text": "Which code is used to report a 'significant, separately identifiable' service is NOT applicable; instead, to report a staged or related procedure during the postoperative period, use modifier:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -58 indicates a staged or related procedure by the same physician during the postoperative period.",
+    "options": ["-58", "-78", "-79", "-25"],
+    "correct": "A"
+  },
+  {
+    "text": "Modifier -78 is used for an:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -78 = unplanned return to the OR for a related procedure during the postoperative period.",
+    "options": [
+      "Unplanned return to the OR for a related procedure",
+      "Unrelated procedure during postop",
+      "Staged procedure",
+      "Reduced service"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "Modifier -79 is used for a procedure during the postoperative period that is:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Modifiers",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Modifier -79 = an unrelated procedure by the same physician during the postoperative period.",
+    "options": ["Unrelated to the original surgery", "A staged procedure", "A reduced service", "Bilateral"],
+    "correct": "A"
+  },
+  {
+    "text": "The ICD-10-CM 7th character 'D' for an injury most often indicates:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "'D' = subsequent encounter (routine healing/recovery phase).",
+    "options": ["Initial encounter", "Subsequent encounter", "Sequela", "Deleted code"],
+    "correct": "B"
+  },
+  {
+    "text": "Which is TRUE about reporting signs and symptoms in ICD-10-CM?",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM Guidelines",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Do not code signs/symptoms that are integral to a confirmed condition; do code those not routinely associated.",
+    "options": [
+      "Code symptoms integral to a confirmed diagnosis separately",
+      "Do not separately code symptoms integral to a confirmed diagnosis",
+      "Always code every symptom",
+      "Never code symptoms under any circumstance"
+    ],
+    "correct": "B"
+  },
+  {
+    "text": "A 'Z code' in ICD-10-CM is generally used to report:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Z codes report factors influencing health status and contact with health services (e.g., exams, screenings, aftercare).",
+    "options": [
+      "Factors influencing health status / reasons for encounter",
+      "External causes of injury",
+      "Neoplasms only",
+      "Procedures"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "External cause codes in ICD-10-CM (V, W, X, Y) are:",
+    "subject": "Medical Coding",
+    "topic": "CPC - ICD-10-CM",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "External cause codes are secondary codes describing how an injury happened; they are never the first-listed/principal diagnosis.",
+    "options": [
+      "Always sequenced first",
+      "Secondary codes, never first-listed",
+      "Used only for neoplasms",
+      "Procedure codes"
+    ],
+    "correct": "B"
+  },
+  {
+    "text": "When coding a neoplasm, the ICD-10-CM Table of Neoplasms requires knowing the site and whether the neoplasm is:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Neoplasms",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The Neoplasm Table is organized by site and behavior: malignant (primary/secondary/CIS), benign, uncertain, or unspecified.",
+    "options": [
+      "Benign, malignant, uncertain, or unspecified",
+      "Acute or chronic only",
+      "Left or right only",
+      "Billable to Medicare or not"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "For a malignant neoplasm that has spread, the secondary (metastatic) site is coded as:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Neoplasms",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The site to which cancer has spread is the secondary (metastatic) malignant neoplasm.",
+    "options": ["Primary malignancy", "Secondary (metastatic) malignancy", "Benign neoplasm", "Carcinoma in situ"],
+    "correct": "B"
+  },
+  {
+    "text": "The POS (Place of Service) code 11 on a professional claim represents:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Claims",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "POS 11 = physician's office; POS 21 = inpatient hospital, 22 = outpatient hospital, 23 = emergency room.",
+    "options": ["Office", "Inpatient hospital", "Emergency room", "Home"],
+    "correct": "A"
+  },
+  {
+    "text": "The professional (physician) claim form is the:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Claims",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "CMS-1500 is the professional/physician claim form; UB-04 (CMS-1450) is for facilities.",
+    "options": ["CMS-1500", "UB-04", "ABN form", "CMS-1450"],
+    "correct": "A"
+  },
+  {
+    "text": "Which best describes 'medical necessity' for reimbursement?",
+    "subject": "Medical Coding",
+    "topic": "CPC - Reimbursement",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "The service must be reasonable and necessary for the diagnosis, supported by an appropriate ICD-10-CM code linking it.",
+    "options": [
+      "Service is reasonable and necessary for the diagnosis",
+      "Service is the most expensive available",
+      "Patient requested the service",
+      "Provider prefers the service"
+    ],
+    "correct": "A"
+  },
+  {
+    "text": "Linking the CPT/procedure code to the correct ICD-10-CM diagnosis on a claim establishes:",
+    "subject": "Medical Coding",
+    "topic": "CPC - Claims",
+    "difficulty": "Medium",
+    "marks": 1,
+    "time_seconds": 120,
+    "explanation": "Diagnosis-to-procedure linkage demonstrates medical necessity to the payer.",
+    "options": ["Medical necessity", "The place of service", "The modifier", "The global period"],
+    "correct": "A"
+  }
+]

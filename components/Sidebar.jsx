@@ -12,6 +12,7 @@ import {
   UserIcon,
   InfoIcon,
   LayersIcon,
+  HelpIcon,
 } from "./icons";
 
 // A single collapsible category group with its topics nested underneath.
@@ -102,8 +103,31 @@ function MenuLink({ href, icon: Icon, label, active, onNavigate }) {
 //   - Home                         -> general menu (Contact / About / Settings / Sign up)
 //   - /interview (domain picker)   -> domain menu (IT / Medical Coding)
 //   - inside a domain/category/topic -> the browse tree (subjects + topics)
-export function SidebarContent({ nav, navAll, domains = [], onNavigate }) {
+export function SidebarContent({ nav, navAll, domains = [], userDomain = null, isAuthed = false, onNavigate }) {
   const pathname = usePathname();
+
+  // Logged out: the app is gated behind login, so the sidebar only offers the
+  // public entry points — no content/browse options.
+  if (!isAuthed) {
+    return (
+      <nav className="flex h-full flex-col">
+        <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-zinc-400">
+          Menu
+        </p>
+        <ul className="space-y-1">
+          <MenuLink href="/" icon={HomeIcon} label="Home" active={pathname === "/"} onNavigate={onNavigate} />
+          <MenuLink href="/login" icon={UserIcon} label="Log In" active={pathname === "/login"} onNavigate={onNavigate} />
+          <MenuLink href="/signup" icon={UserIcon} label="Sign Up" active={pathname === "/signup"} onNavigate={onNavigate} />
+          <MenuLink href="/contact" icon={MailIcon} label="Contact Us" active={pathname === "/contact"} onNavigate={onNavigate} />
+        </ul>
+        <div className="mt-auto pt-3 px-3">
+          <p className="rounded-lg border border-emerald-100 bg-emerald-50 px-3 py-2 text-xs text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/40 dark:text-emerald-300">
+            Log in to access interview questions, courses, and practice.
+          </p>
+        </div>
+      </nav>
+    );
+  }
 
   // Decide the sidebar "mode" from the path.
   const isHome = pathname === "/";
@@ -139,6 +163,15 @@ export function SidebarContent({ nav, navAll, domains = [], onNavigate }) {
 
     if (sectionSlug) {
       browseNav = all.filter((c) => c.sectionSlug === sectionSlug);
+      // Scope to the logged-in user's domain (e.g. a Medical Coding user only
+      // sees Medical Coding subjects, not IT). Only applies to the interview
+      // section, where domains exist; other sections are unaffected. Categories
+      // without a domainSlug stay visible so nothing disappears unexpectedly.
+      if (userDomain && sectionSlug === "interview") {
+        browseNav = browseNav.filter(
+          (c) => !c.domainSlug || c.domainSlug === userDomain
+        );
+      }
     }
   }
 
@@ -152,6 +185,8 @@ export function SidebarContent({ nav, navAll, domains = [], onNavigate }) {
         <ul className="space-y-1">
           <MenuLink href="/" icon={HomeIcon} label="Home" active={pathname === "/"} onNavigate={onNavigate} />
           <MenuLink href="/interview" icon={LayersIcon} label="Interview Questions" active={false} onNavigate={onNavigate} />
+          <MenuLink href="/learn" icon={BookIcon} label="Learn" active={pathname === "/learn" || pathname.startsWith("/learn/")} onNavigate={onNavigate} />
+          <MenuLink href="/exams" icon={HelpIcon} label="My Exams" active={pathname === "/exams" || pathname.startsWith("/exams/")} onNavigate={onNavigate} />
           <MenuLink href="/about" icon={InfoIcon} label="About Us" active={pathname === "/about"} onNavigate={onNavigate} />
           <MenuLink href="/contact" icon={MailIcon} label="Contact Us" active={pathname === "/contact"} onNavigate={onNavigate} />
           <MenuLink href="/signup" icon={UserIcon} label="Sign Up" active={pathname === "/signup"} onNavigate={onNavigate} />
@@ -165,13 +200,17 @@ export function SidebarContent({ nav, navAll, domains = [], onNavigate }) {
 
   // --- Interview domain picker: list domains --------------------------------
   if (isDomainPicker) {
+    // Scope to the user's domain if they have one.
+    const visibleDomains = userDomain
+      ? domains.filter((d) => d.slug === userDomain)
+      : domains;
     return (
       <nav className="flex h-full flex-col">
         <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-zinc-400">
           Domains
         </p>
         <ul className="space-y-1">
-          {domains.map((d) => (
+          {visibleDomains.map((d) => (
             <MenuLink
               key={d.id}
               href={`/interview/${d.slug}`}
